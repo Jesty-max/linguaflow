@@ -1,0 +1,136 @@
+{
+  "unit": "a1-u11",
+  "title": "Family, Celebrations & Connectors",
+  "grammarFocus": "Possessive articles (mein/dein/sein/ihr/unser), connectors (aber, denn, weil, deshalb)",
+  "words": [
+    { "id": "a1-0567", "de": "Eltern", "en": "parents", "pos": "noun", "article": "die", "plural": "Eltern", "tags": ["family"], "exampleDe": "Meine Eltern wohnen in Stuttgart.", "exampleEn": "My parents live in Stuttgart." },
+    { "id": "a1-0568", "de": "Mutter", "en": "mother", "pos": "noun", "article": "die", "plural": "Mütter", "tags": ["family"], "exampleDe": "Meine Mutter kocht sehr gern.", "exampleEn": "My mother really likes cooking." },
+    { "id": "a1-0569", "de": "Vater", "en": "father", "pos": "noun", "article": "der", "plural": "Väter", "tags": ["family"], "exampleDe": "Mein Vater arbeitet als Arzt.", "exampleEn": "My father works as a doctor." },
+    { "id": "a1-0570", "de": "Bruder", "en": "brother", "pos": "noun", "article": "der", "plural": "Brüder", "tags": ["family"], "exampleDe": "Mein Bruder studiert in Bonn.", "exampleEn": "My brother studies in Bonn." },
+    { "id": "a1-0571", "de": "Schwester", "en": "sister", "pos": "noun", "article": "die", "plural": "Schwestern", "tags": ["family"], "exampleDe": "Seine Schwester spielt Klavier.", "exampleEn": "His sister plays piano." },
+    { "id": "a1-0572", "de": "Sohn", "en": "son", "pos": "noun", "article": "der", "plural": "Söhne", "tags": ["family"], "exampleDe": "Ihr Sohn geht schon in die Schule.", "exampleEn": "Her son already goes to school." },
+    { "id": "a1-0573", "de": "Tochter", "en": "daughter", "pos": "noun", "article": "die", "plural": "Töchter", "tags": ["family"], "exampleDe": "Unsere Tochter lernt Englisch.", "exampleEn": "Our daughter is learning English." },
+    { "id": "a1-0574", "de": "Oma", "en": "grandma", "pos": "noun", "article": "die", "plural": "Omas", "tags": ["family"], "exampleDe": "Am Sonntag besuchen wir Oma.", "exampleEn": "On Sunday we visit Grandma." },
+    { "id": "a1-0575", "de": "Opa", "en": "grandpa", "pos": "noun", "article": "der", "plural": "Opas", "tags": ["family"], "exampleDe": "Opa erzählt gern alte Geschichten.", "exampleEn": "Grandpa likes telling old stories." },
+    { "id": "a1-0576", "de": "Ehemann", "en": "husband", "pos": "noun", "article": "der", "plural": "Ehemänner", "tags": ["family"], "exampleDe": "Ihr Ehemann kommt aus der Schweiz.", "exampleEn": "Her husband comes from Switzerland." },
+    { "id": "a1-0577", "de": "Ehefrau", "en": "wife", "pos": "noun", "article": "die", "plural": "Ehefrauen", "tags": ["family"], "exampleDe": "Seine Ehefrau arbeitet im Krankenhaus.", "exampleEn": "His wife works in the hospital." },
+    { "id": "a1-0578", "de": "Baby", "en": "baby", "pos": "noun", "article": "das", "plural": "Babys", "tags": ["family"], "exampleDe": "Das Baby schläft ruhig im Bett.", "exampleEn": "The baby is sleeping quietly in bed." },
+    { "id": "a1-0579", "de": "Geburtstag", "en": "birthday", "pos": "noun", "article": "der", "plural": "Geburtstage", "tags": ["celebration", "time"], "exampleDe": "Alles Gute zum Geburtstag!", "exampleEn": "Happy birthday!" },
+    { "id": "a1-0580", "de": "Party", "en": "party", "pos": "noun", "article": "die", "plural": "Partys", "tags": ["celebration", "social"], "exampleDe": "Wir machen am Samstag eine Party.", "exampleEn": "We are throwing a party on Saturday." },
+    { "id": "a1-0581", "de": "Fest", "en": "celebration / festival", "pos": "noun", "article": "das", "plural": "Feste", "tags": ["celebration"], "exampleDe": "Im Sommer gibt es ein großes Fest.", "exampleEn": "In summer there is a big festival." },
+    { "id": "a1-0582", "de": "Geschenk", "en": "gift / present", "pos": "noun", "article": "das", "plural": "Geschenke", "tags": ["celebration"], "exampleDe": "Vielen Dank für das schöne Geschenk!", "exampleEn": "Many thanks for the lovely gift!" },
+    { "id": "a1-0583", "de": "Einladung", "en": "invitation", "pos": "noun", "article": "die", "plural": "Einladungen", "tags": ["celebration", "social"], "exampleDe": "Danke für die Einladung zur Party.", "exampleEn": "Thanks for the invitation to the party." },
+    { "id": "a1-0584", "de": "Gast", "en": "guest", "pos": "noun", "article": "der", "plural": "Gäste", "tags": ["celebration", "people"], "exampleDe": "Heute kommen zehn Gäste.", "exampleEn": "Today ten guests are coming." },
+    { "id": "a1-0585", "de": "Glückwunsch", "en": "congratulations / good wish", "pos": "noun", "article": "der", "plural": "Glückwünsche", "tags": ["celebration"], "exampleDe": "Herzlichen Glückwunsch zur Prüfung!", "exampleEn": "Hearty congratulations on the exam!" },
+    { "id": "a1-0586", "de": "Glück", "en": "luck / happiness", "pos": "noun", "article": "das", "plural": "Glücke", "tags": ["feelings"], "exampleDe": "Ich wünsche dir viel Glück!", "exampleEn": "I wish you lots of luck!" },
+    { "id": "a1-0587", "de": "Spaß", "en": "fun", "pos": "noun", "article": "der", "plural": "Späße", "tags": ["feelings"], "exampleDe": "Viel Spaß am Wochenende!", "exampleEn": "Have lots of fun on the weekend!" },
+    { "id": "a1-0588", "de": "Freude", "en": "joy / pleasure", "pos": "noun", "article": "die", "plural": "Freuden", "tags": ["feelings"], "exampleDe": "Das macht mir große Freude.", "exampleEn": "That brings me great joy." },
+    { "id": "a1-0589", "de": "Liebe", "en": "love", "pos": "noun", "article": "die", "plural": "Lieben", "tags": ["feelings"], "exampleDe": "Liebe und Gesundheit sind wichtig.", "exampleEn": "Love and health are important." },
+    { "id": "a1-0590", "de": "feiern", "en": "to celebrate", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "celebration"], "exampleDe": "Wir feiern deinen Geburtstag im Garten.", "exampleEn": "We are celebrating your birthday in the garden." },
+    { "id": "a1-0591", "de": "gratulieren", "en": "to congratulate (+ Dative)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "dative", "celebration"], "exampleDe": "Wir gratulieren dir herzlich!", "exampleEn": "We congratulate you warmly!" },
+    { "id": "a1-0592", "de": "schenken", "en": "to give (as a gift)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "celebration"], "exampleDe": "Ich schenke meiner Mutter Blumen.", "exampleEn": "I am giving my mother flowers." },
+    { "id": "a1-0593", "de": "heiraten", "en": "to marry", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "family"], "exampleDe": "Im Juli heiraten meine Freunde.", "exampleEn": "In July my friends are getting married." },
+    { "id": "a1-0594", "de": "lieben", "en": "to love", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "feelings"], "exampleDe": "Ich liebe meine Familie.", "exampleEn": "I love my family." },
+    { "id": "a1-0595", "de": "mögen", "en": "to like", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "core"], "exampleDe": "Magst du Schokolade?", "exampleEn": "Do you like chocolate?" },
+    { "id": "a1-0596", "de": "freuen", "en": "to be glad / look forward", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "feelings"], "exampleDe": "Ich freue mich sehr auf das Fest!", "exampleEn": "I am really looking forward to the party!" },
+    { "id": "a1-0597", "de": "leben", "en": "to live (be alive / reside)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "core"], "exampleDe": "Unsere Großeltern leben auf dem Land.", "exampleEn": "Our grandparents live in the countryside." },
+    { "id": "a1-0598", "de": "geboren", "en": "born", "pos": "adj", "article": null, "plural": null, "tags": ["family"], "exampleDe": "Ich bin in Leipzig geboren.", "exampleEn": "I was born in Leipzig." },
+    { "id": "a1-0599", "de": "jung", "en": "young", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "people"], "exampleDe": "Mein Bruder ist noch sehr jung.", "exampleEn": "My brother is still very young." },
+    { "id": "a1-0600", "de": "verheiratet", "en": "married", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "family"], "exampleDe": "Sind Sie verheiratet?", "exampleEn": "Are you married?" },
+    { "id": "a1-0601", "de": "ledig", "en": "single / unmarried", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "family"], "exampleDe": "Mein Kollege ist noch ledig.", "exampleEn": "My colleague is still single." },
+    { "id": "a1-0602", "de": "gemeinsam", "en": "together / in common", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "social"], "exampleDe": "Wir verbringen den Abend gemeinsam.", "exampleEn": "We spend the evening together." },
+    { "id": "a1-0603", "de": "wunderbar", "en": "wonderful", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Die Feier war einfach wunderbar!", "exampleEn": "The celebration was simply wonderful!" },
+    { "id": "a1-0604", "de": "herzlich", "en": "warm / heartfelt", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "politeness"], "exampleDe": "Herzlichen Dank für alles!", "exampleEn": "Warm thanks for everything!" },
+    { "id": "a1-0605", "de": "mein", "en": "my", "pos": "pron", "article": null, "plural": null, "tags": ["possessive"], "exampleDe": "Das ist mein Vater.", "exampleEn": "That is my father." },
+    { "id": "a1-0606", "de": "dein", "en": "your (informal)", "pos": "pron", "article": null, "plural": null, "tags": ["possessive"], "exampleDe": "Wie heißt deine Schwester?", "exampleEn": "What is your sister's name?" },
+    { "id": "a1-0607", "de": "sein (Possessiv)", "en": "his / its", "pos": "pron", "article": null, "plural": null, "tags": ["possessive"], "exampleDe": "Sein Bruder wohnt in Bremen.", "exampleEn": "His brother lives in Bremen." },
+    { "id": "a1-0608", "de": "ihr", "en": "her / their / your (pl.)", "pos": "pron", "article": null, "plural": null, "tags": ["possessive"], "exampleDe": "Ihre Familie feiert heute.", "exampleEn": "Her family is celebrating today." },
+    { "id": "a1-0609", "de": "unser", "en": "our", "pos": "pron", "article": null, "plural": null, "tags": ["possessive"], "exampleDe": "Unser Haus hat einen Garten.", "exampleEn": "Our house has a garden." },
+    { "id": "a1-0610", "de": "aber", "en": "but", "pos": "conj", "article": null, "plural": null, "tags": ["conjunction"], "exampleDe": "Ich möchte kommen, aber ich muss arbeiten.", "exampleEn": "I would like to come, but I have to work." },
+    { "id": "a1-0611", "de": "denn", "en": "because / for (V2)", "pos": "conj", "article": null, "plural": null, "tags": ["conjunction"], "exampleDe": "Wir bleiben zu Hause, denn es regnet.", "exampleEn": "We are staying home because it is raining." },
+    { "id": "a1-0612", "de": "weil", "en": "because (verb at end)", "pos": "conj", "article": null, "plural": null, "tags": ["conjunction"], "exampleDe": "Ich lerne Deutsch, weil ich in Berlin arbeite.", "exampleEn": "I am learning German because I work in Berlin." },
+    { "id": "a1-0613", "de": "dass", "en": "that (conjunction)", "pos": "conj", "article": null, "plural": null, "tags": ["conjunction"], "exampleDe": "Ich freue mich, dass du kommst!", "exampleEn": "I am glad that you are coming!" },
+    { "id": "a1-0614", "de": "wenn", "en": "when / if", "pos": "conj", "article": null, "plural": null, "tags": ["conjunction"], "exampleDe": "Wenn die Sonne scheint, gehen wir raus.", "exampleEn": "When the sun shines, we go outside." },
+    { "id": "a1-0615", "de": "deshalb", "en": "therefore / that's why", "pos": "adv", "article": null, "plural": null, "tags": ["conjunction", "sequence"], "exampleDe": "Es regnet, deshalb nehme ich den Bus.", "exampleEn": "It is raining, therefore I am taking the bus." },
+    { "id": "a1-0616", "de": "vielleicht", "en": "maybe / perhaps", "pos": "adv", "article": null, "plural": null, "tags": ["essentials"], "exampleDe": "Vielleicht komme ich morgen vorbei.", "exampleEn": "Maybe I will stop by tomorrow." },
+    { "id": "a1-0617", "de": "sicher", "en": "sure / safe", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Bist du sicher, dass die Party heute ist?", "exampleEn": "Are you sure that the party is today?" },
+    { "id": "a1-0618", "de": "wahrscheinlich", "en": "probably", "pos": "adv", "article": null, "plural": null, "tags": ["essentials"], "exampleDe": "Er kommt wahrscheinlich um acht.", "exampleEn": "He is probably coming at eight." },
+    { "id": "a1-0619", "de": "besonders", "en": "especially", "pos": "adv", "article": null, "plural": null, "tags": ["essentials"], "exampleDe": "Besonders mag ich den Schokoladenkuchen.", "exampleEn": "I especially like the chocolate cake." },
+    { "id": "a1-0620", "de": "wirklich", "en": "really", "pos": "adv", "article": null, "plural": null, "tags": ["essentials"], "exampleDe": "Das Fest war wirklich toll!", "exampleEn": "The party was really great!" },
+    { "id": "a1-0621", "de": "toll", "en": "great / awesome", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Das ist eine tolle Idee!", "exampleEn": "That is a great idea!" },
+    { "id": "a1-0622", "de": "Mensch", "en": "human / person", "pos": "noun", "article": "der", "plural": "Menschen", "tags": ["people"], "exampleDe": "Viele Menschen feiern auf dem Platz.", "exampleEn": "Many people are celebrating on the square." },
+    { "id": "a1-0623", "de": "Leute", "en": "people (plural only)", "pos": "noun", "article": "die", "plural": "Leute", "tags": ["people"], "exampleDe": "Die Leute hier sind sehr freundlich.", "exampleEn": "The people here are very friendly." },
+    { "id": "a1-0624", "de": "Nachname", "en": "last name / surname", "pos": "noun", "article": "der", "plural": "Nachnamen", "tags": ["introductions"], "exampleDe": "Wie ist Ihr Nachname, bitte?", "exampleEn": "What is your last name, please?" },
+    { "id": "a1-0625", "de": "Vorname", "en": "first name", "pos": "noun", "article": "der", "plural": "Vornamen", "tags": ["introductions"], "exampleDe": "Mein Vorname ist Sofia.", "exampleEn": "My first name is Sofia." },
+    { "id": "a1-0626", "de": "Alter", "en": "age", "pos": "noun", "article": "das", "plural": "Alter", "tags": ["people"], "exampleDe": "Das Alter spielt keine Rolle.", "exampleEn": "Age does not matter." },
+    { "id": "a1-0627", "de": "Wunsch", "en": "wish", "pos": "noun", "article": "der", "plural": "Wünsche", "tags": ["celebration"], "exampleDe": "Ich habe nur einen kleinen Wunsch.", "exampleEn": "I only have one small wish." },
+    { "id": "a1-0628", "de": "Blumenstrauß", "en": "bouquet of flowers", "pos": "noun", "article": "der", "plural": "Blumensträuße", "tags": ["celebration"], "exampleDe": "Er bringt einen schönen Blumenstrauß mit.", "exampleEn": "He brings along a lovely bouquet of flowers." },
+    { "id": "a1-0629", "de": "Geschichte", "en": "story / history", "pos": "noun", "article": "die", "plural": "Geschichten", "tags": ["study", "family"], "exampleDe": "Oma liest dem Kind eine Geschichte vor.", "exampleEn": "Grandma reads a story aloud to the child." },
+    { "id": "a1-0630", "de": "Foto", "en": "photo", "pos": "noun", "article": "das", "plural": "Fotos", "tags": ["hobby", "celebration"], "exampleDe": "Wir machen ein Foto von der Familie.", "exampleEn": "We are taking a photo of the family." },
+    { "id": "a1-0631", "de": "Lied", "en": "song", "pos": "noun", "article": "das", "plural": "Lieder", "tags": ["hobby", "celebration"], "exampleDe": "Alle singen das Geburtstagslied.", "exampleEn": "Everyone sings the birthday song." },
+    { "id": "a1-0632", "de": "verbringen", "en": "to spend (time)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "time"], "exampleDe": "Wir verbringen Weihnachten bei Oma.", "exampleEn": "We spend Christmas at Grandma's." },
+    { "id": "a1-0633", "de": "erzählen", "en": "to tell / narrate", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "social"], "exampleDe": "Erzähl mir von deinem Wochenende!", "exampleEn": "Tell me about your weekend!" }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u11-l1",
+      "title": "Close Family Members",
+      "wordIds": ["a1-0567", "a1-0568", "a1-0569", "a1-0570", "a1-0571", "a1-0572", "a1-0573", "a1-0574", "a1-0575", "a1-0576", "a1-0577"],
+      "grammarNote": "Notice 'die Eltern' (parents) is plural-only! Family nouns take umlauts in many plurals: der Vater → die Väter, die Mutter → die Mütter, der Bruder → die Brüder, die Tochter → die Töchter.",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Hast du Geschwister, Lukas?", "en": "Do you have siblings, Lukas?" },
+        { "speaker": "Lukas", "de": "Ja, einen Bruder und eine Schwester. Meine Eltern wohnen in Köln.", "en": "Yes, a brother and a sister. My parents live in Cologne." }
+      ]
+    },
+    {
+      "id": "a1-u11-l2",
+      "title": "Birthdays, Parties & Gifts",
+      "wordIds": ["a1-0578", "a1-0579", "a1-0580", "a1-0581", "a1-0582", "a1-0583", "a1-0584", "a1-0585", "a1-0586", "a1-0587", "a1-0588"],
+      "grammarNote": "Useful celebration phrases: 'Alles Gute zum Geburtstag!' (Happy birthday!), 'Herzlichen Glückwunsch!' (Congratulations!), 'Viel Spaß!' (Have fun!).",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Alles Gute zum Geburtstag, Max! Hier ist dein Geschenk.", "en": "Happy birthday, Max! Here is your gift." },
+        { "speaker": "Max", "de": "Vielen Dank! Komm rein, die anderen Gäste sind schon im Garten.", "en": "Thank you very much! Come in, the other guests are already in the garden." }
+      ]
+    },
+    {
+      "id": "a1-u11-l3",
+      "title": "Celebrating, Gifting & Feelings",
+      "wordIds": ["a1-0589", "a1-0590", "a1-0591", "a1-0592", "a1-0593", "a1-0594", "a1-0595", "a1-0596", "a1-0597", "a1-0598", "a1-0599"],
+      "grammarNote": "Both 'gratulieren' (congratulate) and 'schenken' (gift to someone) use Dative for the person: Ich schenke meiner Mutter Blumen. Ich gratuliere dir!",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Ich freue mich sehr, dass wir zusammen feiern!", "en": "I am very glad that we are celebrating together!" },
+        { "speaker": "Lukas", "de": "Ich auch! Wir gratulieren dir von Herzen.", "en": "Me too! We congratulate you from the heart." }
+      ]
+    },
+    {
+      "id": "a1-u11-l4",
+      "title": "Possessive Articles (mein, dein, sein, ihr, unser)",
+      "wordIds": ["a1-0600", "a1-0601", "a1-0602", "a1-0603", "a1-0604", "a1-0605", "a1-0606", "a1-0607", "a1-0608", "a1-0609", "a1-0610"],
+      "grammarNote": "Possessives follow the exact same endings as 'ein/eine': mein Bruder (der), meine Schwester (die), mein Kind (das), meine Eltern (plural). For accusative masculine: meinen Bruder.",
+      "dialogue": [
+        { "speaker": "Max", "de": "Das ist mein Vater, und das ist unsere Oma.", "en": "That is my father, and that is our grandma." },
+        { "speaker": "Sofia", "de": "Eure Familie ist wirklich herzlich!", "en": "Your family is really warm!" }
+      ]
+    },
+    {
+      "id": "a1-u11-l5",
+      "title": "Connectors & Word Order (denn vs. weil)",
+      "wordIds": ["a1-0611", "a1-0612", "a1-0613", "a1-0614", "a1-0615", "a1-0616", "a1-0617", "a1-0618", "a1-0619", "a1-0620", "a1-0621"],
+      "grammarNote": "Big word-order rule: 'aber' and 'denn' keep normal V2 order (denn es regnet). 'weil', 'dass', and 'wenn' kick the conjugated verb to the VERY END (weil ich in Berlin arbeite)! 'deshalb' acts as Vorfeld, pulling the verb right after it.",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Warum kommst du heute später?", "en": "Why are you coming later today?" },
+        { "speaker": "Lukas", "de": "Ich komme später, weil mein Zug Verspätung hat.", "en": "I am coming later because my train has a delay." }
+      ]
+    },
+    {
+      "id": "a1-u11-l6",
+      "title": "People, Names & Stories",
+      "wordIds": ["a1-0622", "a1-0623", "a1-0624", "a1-0625", "a1-0626", "a1-0627", "a1-0628", "a1-0629", "a1-0630", "a1-0631", "a1-0632", "a1-0633"],
+      "grammarNote": "'die Leute' (people) is ALWAYS plural (die Leute sind freundlich). Note the polite form: der Vorname (first name), der Nachname (last name).",
+      "dialogue": [
+        { "speaker": "Oma", "de": "Soll ich euch eine alte Geschichte erzählen?", "en": "Should I tell you an old story?" },
+        { "speaker": "Anna", "de": "Ja! Und danach machen wir noch ein Familienfoto.", "en": "Yes! And afterward we will take a family photo." }
+      ]
+    }
+  ]
+}

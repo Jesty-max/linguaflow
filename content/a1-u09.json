@@ -1,0 +1,136 @@
+{
+  "unit": "a1-u09",
+  "title": "City Navigation, Transit & Dative Prepositions",
+  "grammarFocus": "Dative case (mit, nach, zu, bei, von, aus, seit), directions, public transport",
+  "words": [
+    { "id": "a1-0434", "de": "U-Bahn", "en": "subway / metro", "pos": "noun", "article": "die", "plural": "U-Bahnen", "tags": ["travel", "city"], "exampleDe": "Ich fahre mit der U-Bahn zur Arbeit.", "exampleEn": "I travel by subway to work." },
+    { "id": "a1-0435", "de": "S-Bahn", "en": "suburban train", "pos": "noun", "article": "die", "plural": "S-Bahnen", "tags": ["travel", "city"], "exampleDe": "Die S-Bahn hält am Hauptbahnhof.", "exampleEn": "The suburban train stops at the central station." },
+    { "id": "a1-0436", "de": "Straßenbahn", "en": "tram / streetcar", "pos": "noun", "article": "die", "plural": "Straßenbahnen", "tags": ["travel", "city"], "exampleDe": "Wir fahren mit der Straßenbahn.", "exampleEn": "We are taking the tram." },
+    { "id": "a1-0437", "de": "Haltestelle", "en": "bus/tram stop", "pos": "noun", "article": "die", "plural": "Haltestellen", "tags": ["travel", "city"], "exampleDe": "Die nächste Haltestelle ist am Markt.", "exampleEn": "The next stop is at the market." },
+    { "id": "a1-0438", "de": "Gleis", "en": "train platform / track", "pos": "noun", "article": "das", "plural": "Gleise", "tags": ["travel"], "exampleDe": "Der Zug fährt von Gleis vier ab.", "exampleEn": "The train departs from platform four." },
+    { "id": "a1-0439", "de": "Fahrkarte", "en": "transit ticket", "pos": "noun", "article": "die", "plural": "Fahrkarten", "tags": ["travel"], "exampleDe": "Haben Sie schon eine Fahrkarte?", "exampleEn": "Do you already have a ticket?" },
+    { "id": "a1-0440", "de": "Fahrplan", "en": "timetable / schedule", "pos": "noun", "article": "der", "plural": "Fahrpläne", "tags": ["travel"], "exampleDe": "Ich schaue auf den Fahrplan.", "exampleEn": "I am looking at the timetable." },
+    { "id": "a1-0441", "de": "Verspätung", "en": "delay", "pos": "noun", "article": "die", "plural": "Verspätungen", "tags": ["travel"], "exampleDe": "Der Zug hat zehn Minuten Verspätung.", "exampleEn": "The train has a ten-minute delay." },
+    { "id": "a1-0442", "de": "Ausgang", "en": "exit", "pos": "noun", "article": "der", "plural": "Ausgänge", "tags": ["places", "direction"], "exampleDe": "Wo ist der Ausgang?", "exampleEn": "Where is the exit?" },
+    { "id": "a1-0443", "de": "Eingang", "en": "entrance", "pos": "noun", "article": "der", "plural": "Eingänge", "tags": ["places", "direction"], "exampleDe": "Wir treffen uns vor dem Eingang.", "exampleEn": "We are meeting in front of the entrance." },
+    { "id": "a1-0444", "de": "Brücke", "en": "bridge", "pos": "noun", "article": "die", "plural": "Brücken", "tags": ["city"], "exampleDe": "Gehen Sie über die Brücke.", "exampleEn": "Go over the bridge." },
+    { "id": "a1-0445", "de": "Ampel", "en": "traffic light", "pos": "noun", "article": "die", "plural": "Ampeln", "tags": ["city", "direction"], "exampleDe": "An der Ampel biegen wir rechts ab.", "exampleEn": "At the traffic light we turn right." },
+    { "id": "a1-0446", "de": "Ecke", "en": "corner", "pos": "noun", "article": "die", "plural": "Ecken", "tags": ["city", "direction"], "exampleDe": "Das Café ist gleich um die Ecke.", "exampleEn": "The café is right around the corner." },
+    { "id": "a1-0447", "de": "Kreuzung", "en": "intersection", "pos": "noun", "article": "die", "plural": "Kreuzungen", "tags": ["city", "direction"], "exampleDe": "Nach der Kreuzung sehen Sie das Museum.", "exampleEn": "After the intersection you will see the museum." },
+    { "id": "a1-0448", "de": "Park", "en": "park", "pos": "noun", "article": "der", "plural": "Parks", "tags": ["places", "nature"], "exampleDe": "Am Sonntag spazieren wir im Park.", "exampleEn": "On Sunday we stroll in the park." },
+    { "id": "a1-0449", "de": "Museum", "en": "museum", "pos": "noun", "article": "das", "plural": "Museen", "tags": ["places", "city"], "exampleDe": "Das Museum liegt im Zentrum.", "exampleEn": "The museum is located in the center." },
+    { "id": "a1-0450", "de": "Kino", "en": "cinema / movie theater", "pos": "noun", "article": "das", "plural": "Kinos", "tags": ["places", "hobby"], "exampleDe": "Wir gehen heute Abend ins Kino.", "exampleEn": "We are going to the cinema tonight." },
+    { "id": "a1-0451", "de": "Theater", "en": "theater", "pos": "noun", "article": "das", "plural": "Theater", "tags": ["places", "hobby"], "exampleDe": "Das Theater ist sehr alt.", "exampleEn": "The theater is very old." },
+    { "id": "a1-0452", "de": "Restaurant", "en": "restaurant", "pos": "noun", "article": "das", "plural": "Restaurants", "tags": ["places", "food"], "exampleDe": "Dieses Restaurant hat gutes Essen.", "exampleEn": "This restaurant has good food." },
+    { "id": "a1-0453", "de": "Hotel", "en": "hotel", "pos": "noun", "article": "das", "plural": "Hotels", "tags": ["places", "travel"], "exampleDe": "Unser Hotel ist nah am Bahnhof.", "exampleEn": "Our hotel is close to the train station." },
+    { "id": "a1-0454", "de": "Post", "en": "post office / mail", "pos": "noun", "article": "die", "plural": "Postämter", "tags": ["places", "city"], "exampleDe": "Ich gehe schnell zur Post.", "exampleEn": "I am quickly going to the post office." },
+    { "id": "a1-0455", "de": "Bank", "en": "bank / bench", "pos": "noun", "article": "die", "plural": "Banken", "tags": ["places", "city"], "exampleDe": "Die Bank öffnet um neun Uhr.", "exampleEn": "The bank opens at nine o'clock." },
+    { "id": "a1-0456", "de": "Polizei", "en": "police", "pos": "noun", "article": "die", "plural": "Polizeien", "tags": ["places", "city"], "exampleDe": "Die Polizei hilft den Touristen.", "exampleEn": "The police help the tourists." },
+    { "id": "a1-0457", "de": "Zentrum", "en": "city center", "pos": "noun", "article": "das", "plural": "Zentren", "tags": ["places", "city"], "exampleDe": "Vom Bahnhof zum Zentrum sind es fünf Minuten.", "exampleEn": "From the station to the center it is five minutes." },
+    { "id": "a1-0458", "de": "Platz", "en": "square / seat / space", "pos": "noun", "article": "der", "plural": "Plätze", "tags": ["places", "city"], "exampleDe": "Ist dieser Platz noch frei?", "exampleEn": "Is this seat still free?" },
+    { "id": "a1-0459", "de": "Weg", "en": "way / path", "pos": "noun", "article": "der", "plural": "Wege", "tags": ["direction"], "exampleDe": "Kennen Sie den Weg zum Museum?", "exampleEn": "Do you know the way to the museum?" },
+    { "id": "a1-0460", "de": "Stadtplan", "en": "city map", "pos": "noun", "article": "der", "plural": "Stadtpläne", "tags": ["travel", "city"], "exampleDe": "Ohne Stadtplan finde ich das Hotel nicht.", "exampleEn": "Without a city map I cannot find the hotel." },
+    { "id": "a1-0461", "de": "aus", "en": "from / out of", "pos": "prep", "article": null, "plural": null, "tags": ["preposition", "dative"], "exampleDe": "Sie kommt aus der Schweiz.", "exampleEn": "She comes from Switzerland." },
+    { "id": "a1-0462", "de": "bei", "en": "at / near / with", "pos": "prep", "article": null, "plural": null, "tags": ["preposition", "dative"], "exampleDe": "Ich wohne noch bei meinen Eltern.", "exampleEn": "I still live with my parents." },
+    { "id": "a1-0463", "de": "seit", "en": "since / for (time)", "pos": "prep", "article": null, "plural": null, "tags": ["preposition", "dative"], "exampleDe": "Seit einem Jahr lerne ich Deutsch.", "exampleEn": "I have been learning German for a year." },
+    { "id": "a1-0464", "de": "von", "en": "from / of / by", "pos": "prep", "article": null, "plural": null, "tags": ["preposition", "dative"], "exampleDe": "Der Bus fährt vom Bahnhof ab.", "exampleEn": "The bus departs from the train station." },
+    { "id": "a1-0465", "de": "gegenüber", "en": "opposite / across from", "pos": "prep", "article": null, "plural": null, "tags": ["preposition", "dative"], "exampleDe": "Die Apotheke liegt dem Hotel gegenüber.", "exampleEn": "The pharmacy is across from the hotel." },
+    { "id": "a1-0466", "de": "abbiegen", "en": "to turn (direction)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "direction"], "exampleDe": "Biegen Sie hier links ab.", "exampleEn": "Turn left here." },
+    { "id": "a1-0467", "de": "halten", "en": "to stop / hold", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "travel"], "exampleDe": "Der Bus hält vor der Schule.", "exampleEn": "The bus stops in front of the school." },
+    { "id": "a1-0468", "de": "bleiben", "en": "to stay / remain", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "core"], "exampleDe": "Wie lange bleiben Sie in Berlin?", "exampleEn": "How long are you staying in Berlin?" },
+    { "id": "a1-0469", "de": "besuchen", "en": "to visit", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "social"], "exampleDe": "Am Sonntag besuche ich meine Familie.", "exampleEn": "On Sunday I am visiting my family." },
+    { "id": "a1-0470", "de": "kennen", "en": "to know (person/place)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "core"], "exampleDe": "Kennst du diese Stadt gut?", "exampleEn": "Do you know this city well?" },
+    { "id": "a1-0471", "de": "wissen", "en": "to know (a fact)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "core"], "exampleDe": "Ich weiß nicht, wann der Zug kommt.", "exampleEn": "I do not know when the train arrives." },
+    { "id": "a1-0472", "de": "fragen", "en": "to ask", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "core"], "exampleDe": "Darf ich Sie etwas fragen?", "exampleEn": "May I ask you something?" },
+    { "id": "a1-0473", "de": "antworten", "en": "to answer", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "core"], "exampleDe": "Er antwortet mir sehr schnell.", "exampleEn": "He answers me very quickly." },
+    { "id": "a1-0474", "de": "danken", "en": "to thank (+ Dative)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "dative"], "exampleDe": "Ich danke Ihnen für die Hilfe.", "exampleEn": "I thank you for the help." },
+    { "id": "a1-0475", "de": "gehören", "en": "to belong to (+ Dative)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "dative"], "exampleDe": "Gehört diese Tasche dir?", "exampleEn": "Does this bag belong to you?" },
+    { "id": "a1-0476", "de": "gefallen", "en": "to please / like (+ Dative)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "dative"], "exampleDe": "Die Stadt gefällt mir sehr gut.", "exampleEn": "I like the city very much." },
+    { "id": "a1-0477", "de": "nah", "en": "near / close", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "direction"], "exampleDe": "Die Haltestelle ist ganz nah.", "exampleEn": "The stop is very close." },
+    { "id": "a1-0478", "de": "vorn", "en": "in front / ahead", "pos": "adv", "article": null, "plural": null, "tags": ["direction"], "exampleDe": "Der Eingang ist gleich vorn.", "exampleEn": "The entrance is right up ahead." },
+    { "id": "a1-0479", "de": "hinten", "en": "in the back", "pos": "adv", "article": null, "plural": null, "tags": ["direction"], "exampleDe": "Die Plätze hinten sind noch frei.", "exampleEn": "The seats in the back are still free." },
+    { "id": "a1-0480", "de": "oben", "en": "upstairs / above", "pos": "adv", "article": null, "plural": null, "tags": ["direction"], "exampleDe": "Mein Zimmer ist oben.", "exampleEn": "My room is upstairs." },
+    { "id": "a1-0481", "de": "unten", "en": "downstairs / below", "pos": "adv", "article": null, "plural": null, "tags": ["direction"], "exampleDe": "Unten im Haus ist eine Bäckerei.", "exampleEn": "Downstairs in the building there is a bakery." },
+    { "id": "a1-0482", "de": "drinnen", "en": "inside", "pos": "adv", "article": null, "plural": null, "tags": ["direction"], "exampleDe": "Es regnet, wir bleiben drinnen.", "exampleEn": "It is raining, we are staying inside." },
+    { "id": "a1-0483", "de": "draußen", "en": "outside", "pos": "adv", "article": null, "plural": null, "tags": ["direction"], "exampleDe": "Bei Sonne sitzen wir draußen.", "exampleEn": "When it is sunny we sit outside." },
+    { "id": "a1-0484", "de": "überall", "en": "everywhere", "pos": "adv", "article": null, "plural": null, "tags": ["location"], "exampleDe": "Hier gibt es überall Cafés.", "exampleEn": "There are cafés everywhere here." },
+    { "id": "a1-0485", "de": "nirgends", "en": "nowhere", "pos": "adv", "article": null, "plural": null, "tags": ["location"], "exampleDe": "Ich finde meinen Schlüssel nirgends.", "exampleEn": "I cannot find my key anywhere." },
+    { "id": "a1-0486", "de": "Norden", "en": "north", "pos": "noun", "article": "der", "plural": "Norden", "tags": ["geography"], "exampleDe": "Hamburg liegt im Norden.", "exampleEn": "Hamburg is in the north." },
+    { "id": "a1-0487", "de": "Süden", "en": "south", "pos": "noun", "article": "der", "plural": "Süden", "tags": ["geography"], "exampleDe": "München liegt im Süden.", "exampleEn": "Munich is in the south." },
+    { "id": "a1-0488", "de": "Osten", "en": "east", "pos": "noun", "article": "der", "plural": "Osten", "tags": ["geography"], "exampleDe": "Berlin liegt im Osten Deutschlands.", "exampleEn": "Berlin is in the east of Germany." },
+    { "id": "a1-0489", "de": "Westen", "en": "west", "pos": "noun", "article": "der", "plural": "Westen", "tags": ["geography"], "exampleDe": "Köln liegt im Westen.", "exampleEn": "Cologne is in the west." },
+    { "id": "a1-0490", "de": "Fluss", "en": "river", "pos": "noun", "article": "der", "plural": "Flüsse", "tags": ["nature", "geography"], "exampleDe": "Die Brücke geht über den Fluss.", "exampleEn": "The bridge goes over the river." },
+    { "id": "a1-0491", "de": "See", "en": "lake", "pos": "noun", "article": "der", "plural": "Seen", "tags": ["nature"], "exampleDe": "Im Sommer schwimmen wir im See.", "exampleEn": "In summer we swim in the lake." },
+    { "id": "a1-0492", "de": "Berg", "en": "mountain", "pos": "noun", "article": "der", "plural": "Berge", "tags": ["nature"], "exampleDe": "In Österreich gibt es hohe Berge.", "exampleEn": "In Austria there are high mountains." },
+    { "id": "a1-0493", "de": "Wald", "en": "forest / woods", "pos": "noun", "article": "der", "plural": "Wälder", "tags": ["nature"], "exampleDe": "Wir wandern durch den Wald.", "exampleEn": "We are hiking through the forest." },
+    { "id": "a1-0494", "de": "Baum", "en": "tree", "pos": "noun", "article": "der", "plural": "Bäume", "tags": ["nature"], "exampleDe": "Im Garten steht ein alter Baum.", "exampleEn": "An old tree stands in the garden." },
+    { "id": "a1-0495", "de": "Blume", "en": "flower", "pos": "noun", "article": "die", "plural": "Blumen", "tags": ["nature"], "exampleDe": "Die Blumen sind bunt und schön.", "exampleEn": "The flowers are colorful and pretty." },
+    { "id": "a1-0496", "de": "Strand", "en": "beach", "pos": "noun", "article": "der", "plural": "Strände", "tags": ["nature", "travel"], "exampleDe": "Die Kinder spielen am Strand.", "exampleEn": "The children are playing on the beach." },
+    { "id": "a1-0497", "de": "Meer", "en": "sea / ocean", "pos": "noun", "article": "das", "plural": "Meere", "tags": ["nature", "travel"], "exampleDe": "Das Meer ist heute ruhig.", "exampleEn": "The sea is calm today." },
+    { "id": "a1-0498", "de": "Insel", "en": "island", "pos": "noun", "article": "die", "plural": "Inseln", "tags": ["nature", "travel"], "exampleDe": "Wir fahren auf eine kleine Insel.", "exampleEn": "We are traveling to a small island." },
+    { "id": "a1-0499", "de": "Ausflug", "en": "excursion / day trip", "pos": "noun", "article": "der", "plural": "Ausflüge", "tags": ["travel", "hobby"], "exampleDe": "Am Samstag machen wir einen Ausflug.", "exampleEn": "On Saturday we are taking a day trip." },
+    { "id": "a1-0500", "de": "Reise", "en": "trip / journey", "pos": "noun", "article": "die", "plural": "Reisen", "tags": ["travel"], "exampleDe": "Gute Reise!", "exampleEn": "Have a good trip!" }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u09-l1",
+      "title": "Public Transit & Train Stations",
+      "wordIds": ["a1-0434", "a1-0435", "a1-0436", "a1-0437", "a1-0438", "a1-0439", "a1-0440", "a1-0441", "a1-0442", "a1-0443", "a1-0444"],
+      "grammarNote": "Public transport modes ending in -bahn (die U-Bahn, die S-Bahn, die Straßenbahn) are feminine, so after mit (Dative!) die becomes der: mit der U-Bahn, mit der Straßenbahn.",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Fährst du mit der U-Bahn zum Bahnhof?", "en": "Are you taking the subway to the train station?" },
+        { "speaker": "Lukas", "de": "Ja! Mein Zug fährt von Gleis vier ab, aber er hat zehn Minuten Verspätung.", "en": "Yes! My train leaves from platform four, but it has a ten-minute delay." }
+      ]
+    },
+    {
+      "id": "a1-u09-l2",
+      "title": "Places Around the City",
+      "wordIds": ["a1-0445", "a1-0446", "a1-0447", "a1-0448", "a1-0449", "a1-0450", "a1-0451", "a1-0452", "a1-0453", "a1-0454", "a1-0455"],
+      "grammarNote": "Loanwords for buildings and venues are often neuter: das Museum, das Kino, das Theater, das Restaurant, das Hotel! Remember: in + das = ins (Wir gehen ins Kino).",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Wo ist das Museum?", "en": "Where is the museum?" },
+        { "speaker": "Max", "de": "Nach der Kreuzung links, gleich neben dem Park.", "en": "Left after the intersection, right next to the park." }
+      ]
+    },
+    {
+      "id": "a1-u09-l3",
+      "title": "Dative Prepositions (aus, bei, mit, nach, seit, von, zu)",
+      "wordIds": ["a1-0456", "a1-0457", "a1-0458", "a1-0459", "a1-0460", "a1-0461", "a1-0462", "a1-0463", "a1-0464", "a1-0465", "a1-0466"],
+      "grammarNote": "Memorize the Dative prepositions: aus, bei, mit, nach, seit, von, zu (plus gegenüber). After them: der/das → dem (vom Bahnhof = von dem Bahnhof), die → der (aus der Schweiz), plural → den (+n: mit den Freunden).",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Seit einem Jahr wohnst du hier — kennst du den Weg zur Post?", "en": "You have lived here for a year — do you know the way to the post office?" },
+        { "speaker": "Lukas", "de": "Klar! Sie liegt dem Hotel gegenüber.", "en": "Sure! It is across from the hotel." }
+      ]
+    },
+    {
+      "id": "a1-u09-l4",
+      "title": "Knowing, Asking & Dative Verbs",
+      "wordIds": ["a1-0467", "a1-0468", "a1-0469", "a1-0470", "a1-0471", "a1-0472", "a1-0473", "a1-0474", "a1-0475", "a1-0476", "a1-0477"],
+      "grammarNote": "wissen (to know a fact: Ich weiß es nicht) vs. kennen (to know a person/city: Ich kenne Berlin). Verbs like danken, helfen, gehören, and gefallen take a Dative object: Das gefällt mir (I like it)!",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Wie gefällt dir München?", "en": "How do you like Munich?" },
+        { "speaker": "Max", "de": "Die Stadt gefällt mir sehr gut! Ich danke dir für den Tipp.", "en": "I like the city very much! Thank you for the tip." }
+      ]
+    },
+    {
+      "id": "a1-u09-l5",
+      "title": "Position Adverbs & Directions",
+      "wordIds": ["a1-0478", "a1-0479", "a1-0480", "a1-0481", "a1-0482", "a1-0483", "a1-0484", "a1-0485", "a1-0486", "a1-0487", "a1-0488", "a1-0489"],
+      "grammarNote": "Compass directions are always masculine (der Norden, der Süden, der Osten, der Westen) and use 'im' (in dem): im Norden. Pair opposites for fast recall: oben/unten, vorn/hinten, drinnen/draußen.",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Ist der Platz oben oder unten?", "en": "Is the seat upstairs or downstairs?" },
+        { "speaker": "Lukas", "de": "Vorn unten, aber bei Sonne sitzen wir lieber draußen.", "en": "Downstairs in front, but when it is sunny we prefer sitting outside." }
+      ]
+    },
+    {
+      "id": "a1-u09-l6",
+      "title": "Nature & Trips",
+      "wordIds": ["a1-0490", "a1-0491", "a1-0492", "a1-0493", "a1-0494", "a1-0495", "a1-0496", "a1-0497", "a1-0498", "a1-0499", "a1-0500"],
+      "grammarNote": "Be careful with 'der See' (lake, masculine) vs. 'die See' (sea, feminine — though 'das Meer' is more common for ocean/sea). 'Im' + masculine = in the: im Wald, im See.",
+      "dialogue": [
+        { "speaker": "Max", "de": "Machen wir am Wochenende einen Ausflug an den See?", "en": "Shall we take a day trip to the lake this weekend?" },
+        { "speaker": "Sofia", "de": "Ja gern! Oder wir wandern durch den Wald auf den Berg.", "en": "Yes gladly! Or we can hike through the forest up the mountain." }
+      ]
+    }
+  ]
+}

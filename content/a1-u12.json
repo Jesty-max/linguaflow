@@ -1,0 +1,136 @@
+{
+  "unit": "a1-u12",
+  "title": "Services, Travel Bookings & A1 Review",
+  "grammarFocus": "Putting V2, Accusative, Dative, and basic Perfekt introductions together",
+  "words": [
+    { "id": "a1-0634", "de": "Reisepass", "en": "passport", "pos": "noun", "article": "der", "plural": "Reisepässe", "tags": ["travel"], "exampleDe": "Vergessen Sie Ihren Reisepass nicht!", "exampleEn": "Do not forget your passport!" },
+    { "id": "a1-0635", "de": "Ausweis", "en": "ID card", "pos": "noun", "article": "der", "plural": "Ausweise", "tags": ["travel", "official"], "exampleDe": "Kann ich bitte Ihren Ausweis sehen?", "exampleEn": "Can I please see your ID card?" },
+    { "id": "a1-0636", "de": "Koffer", "en": "suitcase", "pos": "noun", "article": "der", "plural": "Koffer", "tags": ["travel"], "exampleDe": "Mein Koffer ist ziemlich schwer.", "exampleEn": "My suitcase is quite heavy." },
+    { "id": "a1-0637", "de": "Gepäck", "en": "luggage / baggage", "pos": "noun", "article": "das", "plural": "Gepäckstücke", "tags": ["travel"], "exampleDe": "Wo bekommen wir unser Gepäck?", "exampleEn": "Where do we get our luggage?" },
+    { "id": "a1-0638", "de": "Flugzeug", "en": "airplane", "pos": "noun", "article": "das", "plural": "Flugzeuge", "tags": ["travel"], "exampleDe": "Das Flugzeug startet um zehn Uhr.", "exampleEn": "The airplane takes off at ten o'clock." },
+    { "id": "a1-0639", "de": "Flug", "en": "flight", "pos": "noun", "article": "der", "plural": "Flüge", "tags": ["travel"], "exampleDe": "Guten Flug nach Wien!", "exampleEn": "Have a good flight to Vienna!" },
+    { "id": "a1-0640", "de": "Urlaub", "en": "vacation / holiday", "pos": "noun", "article": "der", "plural": "Urlaube", "tags": ["travel"], "exampleDe": "Im August mache ich Urlaub.", "exampleEn": "In August I am taking a vacation." },
+    { "id": "a1-0641", "de": "Ferien", "en": "school holidays (plural)", "pos": "noun", "article": "die", "plural": "Ferien", "tags": ["travel", "study"], "exampleDe": "In den Ferien fahren wir ans Meer.", "exampleEn": "During the school holidays we go to the sea." },
+    { "id": "a1-0642", "de": "Rezeption", "en": "reception / front desk", "pos": "noun", "article": "die", "plural": "Rezeptionen", "tags": ["travel"], "exampleDe": "Den Zimmerschlüssel gibt es an der Rezeption.", "exampleEn": "The room key is at the reception desk." },
+    { "id": "a1-0643", "de": "Einzelzimmer", "en": "single room", "pos": "noun", "article": "das", "plural": "Einzelzimmer", "tags": ["travel"], "exampleDe": "Ich möchte ein Einzelzimmer für zwei Nächte.", "exampleEn": "I would like a single room for two nights." },
+    { "id": "a1-0644", "de": "Doppelzimmer", "en": "double room", "pos": "noun", "article": "das", "plural": "Doppelzimmer", "tags": ["travel"], "exampleDe": "Haben Sie noch ein Doppelzimmer frei?", "exampleEn": "Do you still have a double room available?" },
+    { "id": "a1-0645", "de": "Übernachtung", "en": "overnight stay", "pos": "noun", "article": "die", "plural": "Übernachtungen", "tags": ["travel"], "exampleDe": "Was kostet eine Übernachtung mit Frühstück?", "exampleEn": "How much does one overnight stay with breakfast cost?" },
+    { "id": "a1-0646", "de": "Formular", "en": "form (document)", "pos": "noun", "article": "das", "plural": "Formulare", "tags": ["official"], "exampleDe": "Bitte füllen Sie dieses Formular aus.", "exampleEn": "Please fill out this form." },
+    { "id": "a1-0647", "de": "Unterschrift", "en": "signature", "pos": "noun", "article": "die", "plural": "Unterschriften", "tags": ["official"], "exampleDe": "Hier fehlt noch Ihre Unterschrift.", "exampleEn": "Your signature is still missing here." },
+    { "id": "a1-0648", "de": "Adresse", "en": "address", "pos": "noun", "article": "die", "plural": "Adressen", "tags": ["official", "communication"], "exampleDe": "Schreiben Sie bitte Ihre Adresse auf.", "exampleEn": "Please write down your address." },
+    { "id": "a1-0649", "de": "Postleitzahl", "en": "postal / ZIP code", "pos": "noun", "article": "die", "plural": "Postleitzahlen", "tags": ["official"], "exampleDe": "Wie ist Ihre Postleitzahl?", "exampleEn": "What is your postal code?" },
+    { "id": "a1-0650", "de": "Telefonnummer", "en": "phone number", "pos": "noun", "article": "die", "plural": "Telefonnummern", "tags": ["communication"], "exampleDe": "Kann ich Ihre Telefonnummer haben?", "exampleEn": "Can I have your phone number?" },
+    { "id": "a1-0651", "de": "buchen", "en": "to book / reserve", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "travel"], "exampleDe": "Wir buchen das Hotel im Internet.", "exampleEn": "We are booking the hotel online." },
+    { "id": "a1-0652", "de": "reservieren", "en": "to reserve", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "travel", "cafe"], "exampleDe": "Ich möchte einen Tisch für vier Personen reservieren.", "exampleEn": "I would like to reserve a table for four people." },
+    { "id": "a1-0653", "de": "fliegen", "en": "to fly", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "travel"], "exampleDe": "Morgen fliegen wir nach Hamburg.", "exampleEn": "Tomorrow we are flying to Hamburg." },
+    { "id": "a1-0654", "de": "packen", "en": "to pack", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "travel"], "exampleDe": "Hast du deinen Koffer schon gepackt?", "exampleEn": "Have you packed your suitcase yet?" },
+    { "id": "a1-0655", "de": "ausfüllen", "en": "to fill out (a form)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "official"], "exampleDe": "Ich fülle das Formular sofort aus.", "exampleEn": "I will fill out the form right away." },
+    { "id": "a1-0656", "de": "unterschreiben", "en": "to sign", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "official"], "exampleDe": "Bitte unterschreiben Sie hier unten.", "exampleEn": "Please sign down here." },
+    { "id": "a1-0657", "de": "wechseln", "en": "to change / exchange", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "travel"], "exampleDe": "Am Flughafen kann man Geld wechseln.", "exampleEn": "At the airport you can exchange money." },
+    { "id": "a1-0658", "de": "verlieren", "en": "to lose", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "core"], "exampleDe": "Pass auf, verlier deine Fahrkarte nicht!", "exampleEn": "Careful, don't lose your ticket!" },
+    { "id": "a1-0659", "de": "reparieren", "en": "to repair / fix", "pos": "verb", "article": null, "plural": null, "tags": ["verb"], "exampleDe": "Kann man das Fahrrad reparieren?", "exampleEn": "Can the bicycle be repaired?" },
+    { "id": "a1-0660", "de": "kaputt", "en": "broken / out of order", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Der Aufzug ist leider kaputt.", "exampleEn": "The elevator is unfortunately broken." },
+    { "id": "a1-0661", "de": "frei", "en": "free / available", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Haben Sie am Samstag frei?", "exampleEn": "Are you off / free on Saturday?" },
+    { "id": "a1-0662", "de": "besetzt", "en": "occupied / busy", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Alle Tische sind leider besetzt.", "exampleEn": "All tables are unfortunately taken." },
+    { "id": "a1-0663", "de": "wichtiger", "en": "more important", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Gesundheit ist wichtiger als Geld.", "exampleEn": "Health is more important than money." },
+    { "id": "a1-0664", "de": "besser", "en": "better", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Heute fühle ich mich viel besser!", "exampleEn": "Today I feel much better!" },
+    { "id": "a1-0665", "de": "lieber", "en": "rather / prefer to", "pos": "adv", "article": null, "plural": null, "tags": ["essentials"], "exampleDe": "Ich trinke lieber Tee als Kaffee.", "exampleEn": "I prefer drinking tea over coffee." },
+    { "id": "a1-0666", "de": "Kreditkarte", "en": "credit card", "pos": "noun", "article": "die", "plural": "Kreditkarten", "tags": ["shopping", "travel"], "exampleDe": "Zahlen Sie mit Kreditkarte?", "exampleEn": "Are you paying by credit card?" },
+    { "id": "a1-0667", "de": "Anmeldung", "en": "registration", "pos": "noun", "article": "die", "plural": "Anmeldungen", "tags": ["official"], "exampleDe": "Für den Kurs braucht man eine Anmeldung.", "exampleEn": "For the course you need a registration." },
+    { "id": "a1-0668", "de": "Auskunft", "en": "information desk / info", "pos": "noun", "article": "die", "plural": "Auskünfte", "tags": ["travel", "official"], "exampleDe": "Fragen Sie bitte bei der Auskunft.", "exampleEn": "Please ask at the information desk." },
+    { "id": "a1-0669", "de": "Bestätigung", "en": "confirmation", "pos": "noun", "article": "die", "plural": "Bestätigungen", "tags": ["travel", "official"], "exampleDe": "Sie bekommen eine Bestätigung per E-Mail.", "exampleEn": "You will receive a confirmation by email." },
+    { "id": "a1-0670", "de": "Abfahrt", "en": "departure", "pos": "noun", "article": "die", "plural": "Abfahrten", "tags": ["travel"], "exampleDe": "Die Abfahrt ist um acht Uhr zehn.", "exampleEn": "Departure is at eight ten." },
+    { "id": "a1-0671", "de": "Ankunft", "en": "arrival", "pos": "noun", "article": "die", "plural": "Ankünfte", "tags": ["travel"], "exampleDe": "Die Ankunft in München ist um elf.", "exampleEn": "Arrival in Munich is at eleven." },
+    { "id": "a1-0672", "de": "Ausland", "en": "abroad / foreign countries", "pos": "noun", "article": "das", "plural": "Auslande", "tags": ["travel", "geography"], "exampleDe": "Im Sommer reise ich ins Ausland.", "exampleEn": "In summer I travel abroad." },
+    { "id": "a1-0673", "de": "Heimat", "en": "homeland / home", "pos": "noun", "article": "die", "plural": "Heimaten", "tags": ["geography"], "exampleDe": "Meine Heimat ist eine kleine Stadt.", "exampleEn": "My hometown is a small city." },
+    { "id": "a1-0674", "de": "Sprachexperte", "en": "language expert", "pos": "noun", "article": "der", "plural": "Sprachexperten", "tags": ["study"], "exampleDe": "Du wirst bald ein echter Sprachexperte!", "exampleEn": "You will soon become a real language expert!" },
+    { "id": "a1-0675", "de": "Erfolg", "en": "success", "pos": "noun", "article": "der", "plural": "Erfolge", "tags": ["study", "work"], "exampleDe": "Viel Erfolg bei der Prüfung!", "exampleEn": "Much success on the exam!" },
+    { "id": "a1-0676", "de": "Ziel", "en": "goal / destination", "pos": "noun", "article": "das", "plural": "Ziele", "tags": ["study", "travel"], "exampleDe": "Unser Ziel ist Berlin.", "exampleEn": "Our destination is Berlin." },
+    { "id": "a1-0677", "de": "Plan", "en": "plan / schedule", "pos": "noun", "article": "der", "plural": "Pläne", "tags": ["work", "travel"], "exampleDe": "Hast du einen Plan für morgen?", "exampleEn": "Do you have a plan for tomorrow?" },
+    { "id": "a1-0678", "de": "ändern", "en": "to change / alter", "pos": "verb", "article": null, "plural": null, "tags": ["verb"], "exampleDe": "Wir müssen den Plan leider ändern.", "exampleEn": "Unfortunately we have to change the plan." },
+    { "id": "a1-0679", "de": "prüfen", "en": "to check / test", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "study"], "exampleDe": "Bitte prüfen Sie Ihre Adresse.", "exampleEn": "Please check your address." },
+    { "id": "a1-0680", "de": "erreichen", "en": "to reach / catch (a train)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "travel"], "exampleDe": "Wir erreichen den Zug noch!", "exampleEn": "We will still catch the train!" },
+    { "id": "a1-0681", "de": "verpassen", "en": "to miss (a train/bus)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "travel"], "exampleDe": "Ich habe den Bus leider verpasst.", "exampleEn": "Unfortunately I missed the bus." },
+    { "id": "a1-0682", "de": "empfehlen", "en": "to recommend", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "politeness"], "exampleDe": "Welches Hotel können Sie empfehlen?", "exampleEn": "Which hotel can you recommend?" },
+    { "id": "a1-0683", "de": "bestätigen", "en": "to confirm", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "official"], "exampleDe": "Bitte bestätigen Sie den Termin.", "exampleEn": "Please confirm the appointment." },
+    { "id": "a1-0684", "de": "vorbereiten", "en": "to prepare", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "study"], "exampleDe": "Ich bereite die Reise gut vor.", "exampleEn": "I am preparing the trip well." },
+    { "id": "a1-0685", "de": "dauern", "en": "to last / take (time)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "time"], "exampleDe": "Wie lange dauert der Flug?", "exampleEn": "How long does the flight take?" },
+    { "id": "a1-0686", "de": "passieren", "en": "to happen", "pos": "verb", "article": null, "plural": null, "tags": ["verb"], "exampleDe": "Was ist passiert?", "exampleEn": "What happened?" },
+    { "id": "a1-0687", "de": "erlauben", "en": "to allow / permit", "pos": "verb", "article": null, "plural": null, "tags": ["verb"], "exampleDe": "Ist das Fotografieren hier erlaubt?", "exampleEn": "Is taking photos allowed here?" },
+    { "id": "a1-0688", "de": "verboten", "en": "forbidden / prohibited", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "official"], "exampleDe": "Hier ist das Parken verboten.", "exampleEn": "Parking is prohibited here." },
+    { "id": "a1-0689", "de": "möglich", "en": "possible", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Ist ein später Check-in möglich?", "exampleEn": "Is a late check-in possible?" },
+    { "id": "a1-0690", "de": "notwendig", "en": "necessary", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Ein Visum ist nicht notwendig.", "exampleEn": "A visa is not necessary." },
+    { "id": "a1-0691", "de": "bereit", "en": "ready", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Seid ihr bereit für die Reise?", "exampleEn": "Are you ready for the trip?" },
+    { "id": "a1-0692", "de": "zufrieden", "en": "satisfied / content", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "feelings"], "exampleDe": "Wir sind mit dem Hotel sehr zufrieden.", "exampleEn": "We are very satisfied with the hotel." },
+    { "id": "a1-0693", "de": "egal", "en": "doesn't matter / all the same", "pos": "adj", "article": null, "plural": null, "tags": ["essentials"], "exampleDe": "Mir ist es egal, wann wir fahren.", "exampleEn": "I don't mind when we leave." },
+    { "id": "a1-0694", "de": "viele", "en": "many", "pos": "pron", "article": null, "plural": null, "tags": ["quantity"], "exampleDe": "Viele Touristen besuchen Wien.", "exampleEn": "Many tourists visit Vienna." },
+    { "id": "a1-0695", "de": "alle", "en": "everyone / all", "pos": "pron", "article": null, "plural": null, "tags": ["quantity"], "exampleDe": "Alle sind pünktlich angekommen.", "exampleEn": "Everyone arrived on time." },
+    { "id": "a1-0696", "de": "jemand", "en": "someone / somebody", "pos": "pron", "article": null, "plural": null, "tags": ["pronoun"], "exampleDe": "Ist hier jemand an der Rezeption?", "exampleEn": "Is someone here at the reception desk?" },
+    { "id": "a1-0697", "de": "niemand", "en": "nobody / no one", "pos": "pron", "article": null, "plural": null, "tags": ["pronoun", "negation"], "exampleDe": "Niemand hat den Fehler bemerkt.", "exampleEn": "Nobody noticed the mistake." },
+    { "id": "a1-0698", "de": "bis", "en": "until / up to", "pos": "prep", "article": null, "plural": null, "tags": ["preposition", "accusative"], "exampleDe": "Ich bleibe bis Freitag in Basel.", "exampleEn": "I am staying in Basel until Friday." },
+    { "id": "a1-0699", "de": "vor", "en": "before / in front of / ago", "pos": "prep", "article": null, "plural": null, "tags": ["preposition"], "exampleDe": "Wir treffen uns vor dem Hotel.", "exampleEn": "We are meeting in front of the hotel." },
+    { "id": "a1-0700", "de": "nachdem", "en": "after (conjunction)", "pos": "conj", "article": null, "plural": null, "tags": ["conjunction"], "exampleDe": "Nachdem wir eingecheckt haben, gehen wir essen.", "exampleEn": "After we check in, we will go eat." }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u12-l1",
+      "title": "Airport, Luggage & Holidays",
+      "wordIds": ["a1-0634", "a1-0635", "a1-0636", "a1-0637", "a1-0638", "a1-0639", "a1-0640", "a1-0641", "a1-0642", "a1-0643", "a1-0644"],
+      "grammarNote": "Notice 'der Urlaub' (personal vacation/time off) vs. 'die Ferien' (plural-only, school/public break). Compound rooms: das Einzelzimmer (single room), das Doppelzimmer (double room) take the gender of das Zimmer.",
+      "dialogue": [
+        { "speaker": "Rezeptionist", "de": "Guten Tag! Haben Sie ein Einzelzimmer oder ein Doppelzimmer gebucht?", "en": "Hello! Did you book a single room or a double room?" },
+        { "speaker": "Anna", "de": "Ein Doppelzimmer für drei Nächte. Hier ist mein Reisepass.", "en": "A double room for three nights. Here is my passport." }
+      ]
+    },
+    {
+      "id": "a1-u12-l2",
+      "title": "Forms, Addresses & Bookings",
+      "wordIds": ["a1-0645", "a1-0646", "a1-0647", "a1-0648", "a1-0649", "a1-0650", "a1-0651", "a1-0652", "a1-0653", "a1-0654", "a1-0655"],
+      "grammarNote": "Separable verb 'ausfüllen' (fill out): Bitte füllen Sie das Formular aus! Notice 'die Unterschrift' (signature) and 'die Postleitzahl' (ZIP code, from die Zahl = number).",
+      "dialogue": [
+        { "speaker": "Lukas", "de": "Ich möchte einen Tisch für heute Abend reservieren.", "en": "I would like to reserve a table for this evening." },
+        { "speaker": "Mitarbeiter", "de": "Gern! Wie ist Ihre Telefonnummer für die Bestätigung?", "en": "Gladly! What is your phone number for the confirmation?" }
+      ]
+    },
+    {
+      "id": "a1-u12-l3",
+      "title": "Fixing Problems & Availability",
+      "wordIds": ["a1-0656", "a1-0657", "a1-0658", "a1-0659", "a1-0660", "a1-0661", "a1-0662", "a1-0663", "a1-0664", "a1-0665", "a1-0666"],
+      "grammarNote": "Irregular comparatives: gut → besser (better), viel → mehr (more), gern → lieber (prefer to: Ich trinke lieber Tee). Contrast: frei (free/available) vs. besetzt (occupied).",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Entschuldigung, der Fernseher im Zimmer ist kaputt.", "en": "Excuse me, the TV in the room is broken." },
+        { "speaker": "Rezeptionist", "de": "Tut mir leid! Wir lassen ihn sofort reparieren.", "en": "I am sorry! We will have it repaired right away." }
+      ]
+    },
+    {
+      "id": "a1-u12-l4",
+      "title": "Arrivals, Departures & Goals",
+      "wordIds": ["a1-0667", "a1-0668", "a1-0669", "a1-0670", "a1-0671", "a1-0672", "a1-0673", "a1-0674", "a1-0675", "a1-0676", "a1-0677"],
+      "grammarNote": "Verbs ending in -ung are ALWAYS feminine: die Anmeldung, die Bestätigung. Also feminine: die Abfahrt (departure), die Ankunft (arrival), die Auskunft (info desk).",
+      "dialogue": [
+        { "speaker": "Max", "de": "Wann ist die Abfahrt unseres Zuges?", "en": "When is our train's departure?" },
+        { "speaker": "Anna", "de": "Um neun Uhr, und die Ankunft in Wien ist um eins.", "en": "At nine o'clock, and arrival in Vienna is at one." }
+      ]
+    },
+    {
+      "id": "a1-u12-l5",
+      "title": "Catching Trains, Preparing & Permissions",
+      "wordIds": ["a1-0678", "a1-0679", "a1-0680", "a1-0681", "a1-0682", "a1-0683", "a1-0684", "a1-0685", "a1-0686", "a1-0687", "a1-0688"],
+      "grammarNote": "Notice 'vorbereiten' (prepare) is separable: Ich bereite die Reise vor. 'verpassen' (miss a train) and 'erreichen' (reach/catch) start with inseparable prefix ver-/er- (never split!).",
+      "dialogue": [
+        { "speaker": "Lukas", "de": "Wie lange dauert der Flug?", "en": "How long does the flight take?" },
+        { "speaker": "Sofia", "de": "Nur eine Stunde! Wenn wir uns beeilen, erreichen wir ihn leicht.", "en": "Only one hour! If we hurry, we will easily catch it." }
+      ]
+    },
+    {
+      "id": "a1-u12-l6",
+      "title": "A1 Wrap-Up: Indefinites & Time Links",
+      "wordIds": ["a1-0689", "a1-0690", "a1-0691", "a1-0692", "a1-0693", "a1-0694", "a1-0695", "a1-0696", "a1-0697", "a1-0698", "a1-0699", "a1-0700"],
+      "grammarNote": "Compare 'jemand' (someone) vs. 'niemand' (nobody), and 'bis' (until) vs. 'vor' (before / in front of). Congratulations on completing 700 core German words!",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Seid ihr bereit für das nächste Level?", "en": "Are you ready for the next level?" },
+        { "speaker": "Max", "de": "Ja! Wir sind mit unserem A1-Fortschritt wirklich zufrieden.", "en": "Yes! We are really satisfied with our A1 progress." }
+      ]
+    }
+  ]
+}

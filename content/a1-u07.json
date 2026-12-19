@@ -1,0 +1,135 @@
+{
+  "unit": "a1-u07",
+  "title": "Daily Routine & Separable Verbs",
+  "grammarFocus": "Separable prefix verbs (aufstehen, einkaufen, anrufen), time expressions",
+  "words": [
+    { "id": "a1-0301", "de": "aufstehen", "en": "to get up", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "daily"], "exampleDe": "Ich stehe um sieben Uhr auf.", "exampleEn": "I get up at seven o'clock." },
+    { "id": "a1-0302", "de": "aufwachen", "en": "to wake up", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "daily"], "exampleDe": "Am Wochenende wache ich spät auf.", "exampleEn": "On the weekend I wake up late." },
+    { "id": "a1-0303", "de": "duschen", "en": "to shower", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "daily"], "exampleDe": "Morgens dusche ich kurz.", "exampleEn": "In the morning I take a quick shower." },
+    { "id": "a1-0304", "de": "frühstücken", "en": "to eat breakfast", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "daily", "food"], "exampleDe": "Wir frühstücken um halb acht.", "exampleEn": "We eat breakfast at half past seven." },
+    { "id": "a1-0305", "de": "anfangen", "en": "to start / begin", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable"], "exampleDe": "Der Kurs fängt um neun Uhr an.", "exampleEn": "The course starts at nine o'clock." },
+    { "id": "a1-0306", "de": "aufhören", "en": "to stop / quit", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable"], "exampleDe": "Wann hörst du mit der Arbeit auf?", "exampleEn": "When do you stop working?" },
+    { "id": "a1-0307", "de": "einkaufen", "en": "to go grocery shopping", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "shopping"], "exampleDe": "Er kauft im Supermarkt ein.", "exampleEn": "He shops at the supermarket." },
+    { "id": "a1-0308", "de": "aufräumen", "en": "to tidy up", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "home"], "exampleDe": "Ich räume mein Zimmer auf.", "exampleEn": "I tidy up my room." },
+    { "id": "a1-0309", "de": "anrufen", "en": "to call (by phone)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "social"], "exampleDe": "Ich rufe dich heute Abend an.", "exampleEn": "I will call you this evening." },
+    { "id": "a1-0310", "de": "fernsehen", "en": "to watch TV", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "hobby"], "exampleDe": "Abends sieht mein Vater oft fern.", "exampleEn": "In the evening my father often watches TV." },
+    { "id": "a1-0311", "de": "mitkommen", "en": "to come along", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable"], "exampleDe": "Kommst du ins Kino mit?", "exampleEn": "Are you coming along to the cinema?" },
+    { "id": "a1-0312", "de": "mitnehmen", "en": "to take along", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable"], "exampleDe": "Ich nehme meinen Regenschirm mit.", "exampleEn": "I am taking my umbrella along." },
+    { "id": "a1-0313", "de": "zurückkommen", "en": "to come back", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable"], "exampleDe": "Sie kommt am Sonntag zurück.", "exampleEn": "She comes back on Sunday." },
+    { "id": "a1-0314", "de": "abfahren", "en": "to depart", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "travel"], "exampleDe": "Der Bus fährt pünktlich ab.", "exampleEn": "The bus departs on time." },
+    { "id": "a1-0315", "de": "ankommen", "en": "to arrive", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "travel"], "exampleDe": "Wir kommen um zehn Uhr an.", "exampleEn": "We arrive at ten o'clock." },
+    { "id": "a1-0316", "de": "einladen", "en": "to invite", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "social"], "exampleDe": "Ich lade meine Freunde ein.", "exampleEn": "I am inviting my friends." },
+    { "id": "a1-0317", "de": "einschlafen", "en": "to fall asleep", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "daily"], "exampleDe": "Das Kind schläft schnell ein.", "exampleEn": "The child falls asleep quickly." },
+    { "id": "a1-0318", "de": "Vormittag", "en": "late morning", "pos": "noun", "article": "der", "plural": "Vormittage", "tags": ["time"], "exampleDe": "Am Vormittag habe ich Unterricht.", "exampleEn": "In the late morning I have class." },
+    { "id": "a1-0319", "de": "Mittag", "en": "noon / midday", "pos": "noun", "article": "der", "plural": "Mittage", "tags": ["time"], "exampleDe": "Zu Mittag essen wir zusammen.", "exampleEn": "At noon we eat together." },
+    { "id": "a1-0320", "de": "Nachmittag", "en": "afternoon", "pos": "noun", "article": "der", "plural": "Nachmittage", "tags": ["time"], "exampleDe": "Am Nachmittag trinke ich Kaffee.", "exampleEn": "In the afternoon I drink coffee." },
+    { "id": "a1-0321", "de": "Abend", "en": "evening", "pos": "noun", "article": "der", "plural": "Abende", "tags": ["time"], "exampleDe": "Der Abend ist sehr ruhig.", "exampleEn": "The evening is very quiet." },
+    { "id": "a1-0322", "de": "Mittagessen", "en": "lunch", "pos": "noun", "article": "das", "plural": "Mittagessen", "tags": ["food", "daily"], "exampleDe": "Das Mittagessen ist um zwölf Uhr.", "exampleEn": "Lunch is at twelve o'clock." },
+    { "id": "a1-0323", "de": "Abendessen", "en": "dinner", "pos": "noun", "article": "das", "plural": "Abendessen", "tags": ["food", "daily"], "exampleDe": "Wir kochen das Abendessen.", "exampleEn": "We are cooking dinner." },
+    { "id": "a1-0324", "de": "Minute", "en": "minute", "pos": "noun", "article": "die", "plural": "Minuten", "tags": ["time"], "exampleDe": "Ich warte noch fünf Minuten.", "exampleEn": "I will wait five more minutes." },
+    { "id": "a1-0325", "de": "Sekunde", "en": "second", "pos": "noun", "article": "die", "plural": "Sekunden", "tags": ["time"], "exampleDe": "Bitte warte eine Sekunde!", "exampleEn": "Please wait a second!" },
+    { "id": "a1-0326", "de": "Alltag", "en": "everyday life", "pos": "noun", "article": "der", "plural": "Alltage", "tags": ["daily"], "exampleDe": "Mein Alltag ist ziemlich voll.", "exampleEn": "My everyday life is quite busy." },
+    { "id": "a1-0327", "de": "Wecker", "en": "alarm clock", "pos": "noun", "article": "der", "plural": "Wecker", "tags": ["objects", "daily"], "exampleDe": "Der Wecker klingelt um sechs.", "exampleEn": "The alarm clock rings at six." },
+    { "id": "a1-0328", "de": "Pause", "en": "break / pause", "pos": "noun", "article": "die", "plural": "Pausen", "tags": ["work", "daily"], "exampleDe": "Wir machen jetzt eine Pause.", "exampleEn": "We are taking a break now." },
+    { "id": "a1-0329", "de": "Feierabend", "en": "end of workday", "pos": "noun", "article": "der", "plural": "Feierabende", "tags": ["work", "daily"], "exampleDe": "Um fünf Uhr habe ich Feierabend.", "exampleEn": "At five o'clock I finish work." },
+    { "id": "a1-0330", "de": "Anruf", "en": "phone call", "pos": "noun", "article": "der", "plural": "Anrufe", "tags": ["social"], "exampleDe": "Danke für deinen Anruf!", "exampleEn": "Thank you for your call!" },
+    { "id": "a1-0331", "de": "früh", "en": "early", "pos": "adj", "article": null, "plural": null, "tags": ["time", "adjective"], "exampleDe": "Morgen stehe ich früh auf.", "exampleEn": "Tomorrow I am getting up early." },
+    { "id": "a1-0332", "de": "spät", "en": "late", "pos": "adj", "article": null, "plural": null, "tags": ["time", "adjective"], "exampleDe": "Es ist schon sehr spät.", "exampleEn": "It is already very late." },
+    { "id": "a1-0333", "de": "pünktlich", "en": "punctual / on time", "pos": "adj", "article": null, "plural": null, "tags": ["time", "adjective"], "exampleDe": "Der Zug ist heute pünktlich.", "exampleEn": "The train is on time today." },
+    { "id": "a1-0334", "de": "halb", "en": "half", "pos": "adj", "article": null, "plural": null, "tags": ["time"], "exampleDe": "Wir treffen uns um halb neun.", "exampleEn": "We meet at half past eight." },
+    { "id": "a1-0335", "de": "Viertel", "en": "quarter", "pos": "noun", "article": "das", "plural": "Viertel", "tags": ["time"], "exampleDe": "Es ist Viertel nach drei.", "exampleEn": "It is quarter past three." },
+    { "id": "a1-0336", "de": "morgens", "en": "in the mornings", "pos": "adv", "article": null, "plural": null, "tags": ["time"], "exampleDe": "Morgens trinke ich immer Kaffee.", "exampleEn": "In the mornings I always drink coffee." },
+    { "id": "a1-0337", "de": "mittags", "en": "at midday", "pos": "adv", "article": null, "plural": null, "tags": ["time"], "exampleDe": "Mittags essen wir in der Kantine.", "exampleEn": "At midday we eat in the cafeteria." },
+    { "id": "a1-0338", "de": "abends", "en": "in the evenings", "pos": "adv", "article": null, "plural": null, "tags": ["time"], "exampleDe": "Abends lese ich ein Buch.", "exampleEn": "In the evenings I read a book." },
+    { "id": "a1-0339", "de": "nachts", "en": "at night", "pos": "adv", "article": null, "plural": null, "tags": ["time"], "exampleDe": "Nachts ist die Straße ganz ruhig.", "exampleEn": "At night the street is completely quiet." },
+    { "id": "a1-0340", "de": "manchmal", "en": "sometimes", "pos": "adv", "article": null, "plural": null, "tags": ["time"], "exampleDe": "Manchmal kochen wir zusammen.", "exampleEn": "Sometimes we cook together." },
+    { "id": "a1-0341", "de": "nie", "en": "never", "pos": "adv", "article": null, "plural": null, "tags": ["time"], "exampleDe": "Ich trinke nie kalten Kaffee.", "exampleEn": "I never drink cold coffee." },
+    { "id": "a1-0342", "de": "selten", "en": "rarely", "pos": "adv", "article": null, "plural": null, "tags": ["time"], "exampleDe": "Wir sehen selten fern.", "exampleEn": "We rarely watch TV." },
+    { "id": "a1-0343", "de": "danach", "en": "afterward / after that", "pos": "adv", "article": null, "plural": null, "tags": ["time", "sequence"], "exampleDe": "Danach gehe ich nach Hause.", "exampleEn": "Afterward I go home." },
+    { "id": "a1-0344", "de": "zuerst", "en": "first", "pos": "adv", "article": null, "plural": null, "tags": ["sequence"], "exampleDe": "Zuerst dusche ich, dann frühstücke ich.", "exampleEn": "First I shower, then I eat breakfast." },
+    { "id": "a1-0345", "de": "dann", "en": "then", "pos": "adv", "article": null, "plural": null, "tags": ["sequence"], "exampleDe": "Wir arbeiten bis vier und gehen dann spazieren.", "exampleEn": "We work until four and then go for a walk." },
+    { "id": "a1-0346", "de": "sofort", "en": "immediately / right away", "pos": "adv", "article": null, "plural": null, "tags": ["time"], "exampleDe": "Ich komme sofort!", "exampleEn": "I am coming right away!" },
+    { "id": "a1-0347", "de": "schon", "en": "already", "pos": "adv", "article": null, "plural": null, "tags": ["time"], "exampleDe": "Bist du schon fertig?", "exampleEn": "Are you already finished?" },
+    { "id": "a1-0348", "de": "noch", "en": "still / yet", "pos": "adv", "article": null, "plural": null, "tags": ["time"], "exampleDe": "Ich habe noch zehn Minuten.", "exampleEn": "I still have ten minutes." },
+    { "id": "a1-0349", "de": "klingeln", "en": "to ring", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "daily"], "exampleDe": "Mein Handy klingelt laut.", "exampleEn": "My mobile phone is ringing loudly." },
+    { "id": "a1-0350", "de": "warten", "en": "to wait", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "daily"], "exampleDe": "Wir warten auf den Bus.", "exampleEn": "We are waiting for the bus." },
+    { "id": "a1-0351", "de": "beginnen", "en": "to begin", "pos": "verb", "article": null, "plural": null, "tags": ["verb"], "exampleDe": "Die Arbeit beginnt um acht.", "exampleEn": "Work begins at eight." },
+    { "id": "a1-0352", "de": "enden", "en": "to end", "pos": "verb", "article": null, "plural": null, "tags": ["verb"], "exampleDe": "Der Film endet um zehn Uhr.", "exampleEn": "The movie ends at ten o'clock." },
+    { "id": "a1-0353", "de": "ausgehen", "en": "to go out", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "social"], "exampleDe": "Am Freitag gehen wir aus.", "exampleEn": "On Friday we go out." },
+    { "id": "a1-0354", "de": "umsteigen", "en": "to transfer (trains/buses)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "travel"], "exampleDe": "In Köln müssen wir umsteigen.", "exampleEn": "In Cologne we have to transfer." },
+    { "id": "a1-0355", "de": "einsteigen", "en": "to board / get in", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "travel"], "exampleDe": "Bitte steigen Sie schnell ein!", "exampleEn": "Please get on quickly!" },
+    { "id": "a1-0356", "de": "aussteigen", "en": "to get off / exit", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "travel"], "exampleDe": "Am Bahnhof steige ich aus.", "exampleEn": "At the train station I get off." },
+    { "id": "a1-0357", "de": "mitbringen", "en": "to bring along", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable"], "exampleDe": "Bringst du einen Kuchen mit?", "exampleEn": "Are you bringing a cake along?" },
+    { "id": "a1-0358", "de": "vorstellen", "en": "to introduce / imagine", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable"], "exampleDe": "Darf ich meinen Freund vorstellen?", "exampleEn": "May I introduce my friend?" },
+    { "id": "a1-0359", "de": "abholen", "en": "to pick up", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable"], "exampleDe": "Ich hole dich vom Bahnhof ab.", "exampleEn": "I will pick you up from the station." },
+    { "id": "a1-0360", "de": "zumachen", "en": "to close / shut", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable"], "exampleDe": "Mach bitte das Fenster zu.", "exampleEn": "Please close the window." },
+    { "id": "a1-0361", "de": "aufmachen", "en": "to open", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable"], "exampleDe": "Wann macht der Laden auf?", "exampleEn": "When does the shop open?" },
+    { "id": "a1-0362", "de": "Kalender", "en": "calendar", "pos": "noun", "article": "der", "plural": "Kalender", "tags": ["time", "objects"], "exampleDe": "Der Termin steht im Kalender.", "exampleEn": "The appointment is in the calendar." },
+    { "id": "a1-0363", "de": "Uhrzeit", "en": "time of day", "pos": "noun", "article": "die", "plural": "Uhrzeiten", "tags": ["time"], "exampleDe": "Welche Uhrzeit passt dir gut?", "exampleEn": "Which time of day suits you well?" },
+    { "id": "a1-0364", "de": "planmäßig", "en": "as scheduled", "pos": "adj", "article": null, "plural": null, "tags": ["time", "travel"], "exampleDe": "Der Zug fährt planmäßig ab.", "exampleEn": "The train departs as scheduled." },
+    { "id": "a1-0365", "de": "meinen", "en": "to mean / think", "pos": "verb", "article": null, "plural": null, "tags": ["verb"], "exampleDe": "Was meinst du damit?", "exampleEn": "What do you mean by that?" },
+    { "id": "a1-0366", "de": "spazieren", "en": "to stroll / walk", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "hobby"], "exampleDe": "Wir gehen im Park spazieren.", "exampleEn": "We go for a walk in the park." }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u07-l1",
+      "title": "Morning Routine & Separable Prefixes",
+      "wordIds": ["a1-0301", "a1-0302", "a1-0303", "a1-0304", "a1-0305", "a1-0306", "a1-0307", "a1-0308", "a1-0309", "a1-0310", "a1-0311"],
+      "grammarNote": "Separable prefixes (auf-, an-, ein-, fern-, mit-) split off in present-tense sentences and jump to the very END: aufstehen → Ich stehe um 7 Uhr auf. Remember: the prefix carries the stress when spoken (AUFstehen).",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Wann stehst du morgens auf?", "en": "When do you get up in the morning?" },
+        { "speaker": "Lukas", "de": "Ich wache um sechs auf, dusche kurz und frühstücke.", "en": "I wake up at six, shower quickly, and eat breakfast." }
+      ]
+    },
+    {
+      "id": "a1-u07-l2",
+      "title": "Coming, Going & Transit Prefixes",
+      "wordIds": ["a1-0312", "a1-0313", "a1-0314", "a1-0315", "a1-0316", "a1-0317", "a1-0353", "a1-0354", "a1-0355", "a1-0356", "a1-0357"],
+      "grammarNote": "With modal verbs, separable verbs stay glued together at the END: Wir müssen umsteigen (We must transfer). Without a modal verb, they split: Der Bus fährt pünktlich ab.",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Wann kommt dein Zug an?", "en": "When does your train arrive?" },
+        { "speaker": "Max", "de": "Um neun Uhr, aber ich muss in Köln umsteigen.", "en": "At nine o'clock, but I have to transfer in Cologne." }
+      ]
+    },
+    {
+      "id": "a1-u07-l3",
+      "title": "Parts of the Day & Meals",
+      "wordIds": ["a1-0318", "a1-0319", "a1-0320", "a1-0321", "a1-0322", "a1-0323", "a1-0324", "a1-0325", "a1-0326", "a1-0327", "a1-0328"],
+      "grammarNote": "Parts of the day are mostly masculine (der Vormittag, der Mittag, der Nachmittag, der Abend)—use 'am': am Abend. Meals made from verbs are neuter: das Mittagessen, das Abendessen.",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Machen wir am Nachmittag eine Pause?", "en": "Shall we take a break in the afternoon?" },
+        { "speaker": "Lukas", "de": "Gern! Danach haben wir bald Feierabend.", "en": "Gladly! Afterward we will soon finish work." }
+      ]
+    },
+    {
+      "id": "a1-u07-l4",
+      "title": "Clock Time & Frequency Adverbs",
+      "wordIds": ["a1-0329", "a1-0330", "a1-0331", "a1-0332", "a1-0333", "a1-0334", "a1-0335", "a1-0336", "a1-0337", "a1-0338", "a1-0339"],
+      "grammarNote": "Careful with 'halb'! German looks forward to the NEXT hour: halb acht = 7:30 (halfway to eight!). Adverbs ending in -s (morgens, abends, nachts) mean 'regularly in the mornings/evenings/at night'.",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Wie spät ist es? Schon halb neun?", "en": "What time is it? Already 8:30?" },
+        { "speaker": "Max", "de": "Nein, es ist erst Viertel nach acht.", "en": "No, it is only quarter past eight." }
+      ]
+    },
+    {
+      "id": "a1-u07-l5",
+      "title": "Sequencing Your Day",
+      "wordIds": ["a1-0340", "a1-0341", "a1-0342", "a1-0343", "a1-0344", "a1-0345", "a1-0346", "a1-0347", "a1-0348", "a1-0349", "a1-0350"],
+      "grammarNote": "Putting sequence words first (Zuerst, Dann, Danach) puts the conjugated verb right in position 2: Zuerst dusche ich, dann frühstücke ich.",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Was machst du zuerst nach der Arbeit?", "en": "What do you do first after work?" },
+        { "speaker": "Lukas", "de": "Zuerst kaufe ich ein, danach koche ich sofort.", "en": "First I shop, afterward I cook right away." }
+      ]
+    },
+    {
+      "id": "a1-u07-l6",
+      "title": "Schedules & Everyday Actions",
+      "wordIds": ["a1-0351", "a1-0352", "a1-0358", "a1-0359", "a1-0360", "a1-0361", "a1-0362", "a1-0363", "a1-0364", "a1-0365", "a1-0366"],
+      "grammarNote": "Informal imperatives drop -en/-st: Mach das Fenster zu! (Close the window!) Bring einen Kuchen mit! Notice abholen (pick up) splits just like zumachen and aufmachen.",
+      "dialogue": [
+        { "speaker": "Max", "de": "Soll ich dich vom Bahnhof abholen?", "en": "Should I pick you up from the train station?" },
+        { "speaker": "Sofia", "de": "Ja bitte! Mein Zug kommt planmäßig um sechs an.", "en": "Yes please! My train arrives as scheduled at six." }
+      ]
+    }
+  ]
+}

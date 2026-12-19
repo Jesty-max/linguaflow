@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Linguaflow — German Learning</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="container header-inner">
+      <button id="brand-home-btn" type="button" class="brand-btn">
+        <span class="brand">Linguaflow</span>
+        <span class="subtitle">A1–B1 German PWA</span>
+      </button>
+      <div class="header-stats">
+        <span id="stat-streak" class="stat-pill" title="Daily streak">Streak: 0d</span>
+        <span id="stat-xp" class="stat-pill" title="Total XP">0 XP</span>
+        <button id="nav-progress-btn" type="button" class="header-action-pill">Progress</button>
+        <button id="theme-toggle-btn" type="button" class="header-action-pill" title="Toggle theme (Auto / Light / Dark)">Theme: Auto</button>
+        <span id="voice-status" class="voice-pill" aria-live="polite">Checking voice…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="voice-warning" class="alert-warning" hidden>
+      <strong>No German (de-DE) voice detected in this browser.</strong>
+      Listening quiz steps will be skipped automatically. For spoken audio, install a German voice in your device's Text-to-Speech settings.
+    </div>
+
+    <div id="sw-update-banner" class="alert-info" hidden>
+      <span>A new version of Linguaflow is available.</span>
+      <button id="sw-reload-btn" type="button" class="btn btn-sm btn-primary">Reload</button>
+    </div>
+
+    <div id="app-root">
+      <div class="card"><p class="muted">Loading Linguaflow…</p></div>
+    </div>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

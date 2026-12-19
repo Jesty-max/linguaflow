@@ -1,0 +1,624 @@
+{
+  "unit": "a1-u06",
+  "title": "Hobbies, Health & Feelings",
+  "grammarFocus": "Likes with gern, modal verb können (can), body parts & feelings",
+  "words": [
+    {
+      "id": "a1-0251",
+      "de": "Musik",
+      "en": "music",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Musiken",
+      "tags": ["hobby"],
+      "exampleDe": "Ich höre jeden Tag Musik.",
+      "exampleEn": "I listen to music every day."
+    },
+    {
+      "id": "a1-0252",
+      "de": "Sport",
+      "en": "sport / exercise",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Sportarten",
+      "tags": ["hobby"],
+      "exampleDe": "Machst du oft Sport?",
+      "exampleEn": "Do you often do sports?"
+    },
+    {
+      "id": "a1-0253",
+      "de": "Film",
+      "en": "movie / film",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Filme",
+      "tags": ["hobby"],
+      "exampleDe": "Der Film war sehr spannend.",
+      "exampleEn": "The movie was very exciting."
+    },
+    {
+      "id": "a1-0254",
+      "de": "Spiel",
+      "en": "game / match",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Spiele",
+      "tags": ["hobby"],
+      "exampleDe": "Das Spiel beginnt um drei Uhr.",
+      "exampleEn": "The game starts at three o'clock."
+    },
+    {
+      "id": "a1-0255",
+      "de": "Fahrrad",
+      "en": "bicycle",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Fahrräder",
+      "tags": ["hobby", "travel"],
+      "exampleDe": "Ich fahre gern Fahrrad.",
+      "exampleEn": "I like riding a bicycle."
+    },
+    {
+      "id": "a1-0256",
+      "de": "spielen",
+      "en": "to play",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "hobby"],
+      "exampleDe": "Sie spielt sehr gut Gitarre.",
+      "exampleEn": "She plays guitar very well."
+    },
+    {
+      "id": "a1-0257",
+      "de": "hören",
+      "en": "to hear / listen",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "hobby"],
+      "exampleDe": "Hörst du die Musik?",
+      "exampleEn": "Do you hear the music?"
+    },
+    {
+      "id": "a1-0258",
+      "de": "schwimmen",
+      "en": "to swim",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "hobby"],
+      "exampleDe": "Im Sommer schwimmen wir oft.",
+      "exampleEn": "In summer we often swim."
+    },
+    {
+      "id": "a1-0259",
+      "de": "tanzen",
+      "en": "to dance",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "hobby"],
+      "exampleDe": "Am Samstag gehen wir tanzen.",
+      "exampleEn": "On Saturday we are going dancing."
+    },
+    {
+      "id": "a1-0260",
+      "de": "wandern",
+      "en": "to hike",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "hobby", "nature"],
+      "exampleDe": "In den Bergen wandern wir gern.",
+      "exampleEn": "In the mountains we like to hike."
+    },
+    {
+      "id": "a1-0261",
+      "de": "gern",
+      "en": "gladly / like to",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["hobby", "core"],
+      "exampleDe": "Ich lese sehr gern.",
+      "exampleEn": "I really like reading."
+    },
+    {
+      "id": "a1-0262",
+      "de": "können",
+      "en": "can / to be able to",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "modal"],
+      "exampleDe": "Ich kann gut schwimmen.",
+      "exampleEn": "I can swim well."
+    },
+    {
+      "id": "a1-0263",
+      "de": "wollen",
+      "en": "to want to",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "modal"],
+      "exampleDe": "Wir wollen einen Film sehen.",
+      "exampleEn": "We want to watch a movie."
+    },
+    {
+      "id": "a1-0264",
+      "de": "sehen",
+      "en": "to see / watch",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "core"],
+      "exampleDe": "Siehst du das Haus dort?",
+      "exampleEn": "Do you see the house over there?"
+    },
+    {
+      "id": "a1-0265",
+      "de": "treffen",
+      "en": "to meet",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "social"],
+      "exampleDe": "Ich treffe meine Freundin im Café.",
+      "exampleEn": "I am meeting my friend at the café."
+    },
+    {
+      "id": "a1-0266",
+      "de": "singen",
+      "en": "to sing",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "hobby"],
+      "exampleDe": "Die Kinder singen ein Lied.",
+      "exampleEn": "The children are singing a song."
+    },
+    {
+      "id": "a1-0267",
+      "de": "reisen",
+      "en": "to travel",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "travel"],
+      "exampleDe": "Sie reist gern mit dem Zug.",
+      "exampleEn": "She likes traveling by train."
+    },
+    {
+      "id": "a1-0268",
+      "de": "fotografieren",
+      "en": "to take photos",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "hobby"],
+      "exampleDe": "Er fotografiert die alte Stadt.",
+      "exampleEn": "He photographs the old city."
+    },
+    {
+      "id": "a1-0269",
+      "de": "Freizeit",
+      "en": "free time / leisure",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Freizeiten",
+      "tags": ["hobby"],
+      "exampleDe": "Was machst du in deiner Freizeit?",
+      "exampleEn": "What do you do in your free time?"
+    },
+    {
+      "id": "a1-0270",
+      "de": "Hobby",
+      "en": "hobby",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Hobbys",
+      "tags": ["hobby"],
+      "exampleDe": "Mein Hobby ist Kochen.",
+      "exampleEn": "My hobby is cooking."
+    },
+    {
+      "id": "a1-0271",
+      "de": "Kopf",
+      "en": "head",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Köpfe",
+      "tags": ["body", "health"],
+      "exampleDe": "Mein Kopf tut heute weh.",
+      "exampleEn": "My head hurts today."
+    },
+    {
+      "id": "a1-0272",
+      "de": "Hand",
+      "en": "hand",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Hände",
+      "tags": ["body"],
+      "exampleDe": "Wasch bitte deine Hände!",
+      "exampleEn": "Please wash your hands!"
+    },
+    {
+      "id": "a1-0273",
+      "de": "Fuß",
+      "en": "foot",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Füße",
+      "tags": ["body"],
+      "exampleDe": "Wir gehen zu Fuß nach Hause.",
+      "exampleEn": "We walk home on foot."
+    },
+    {
+      "id": "a1-0274",
+      "de": "Auge",
+      "en": "eye",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Augen",
+      "tags": ["body"],
+      "exampleDe": "Sie hat braune Augen.",
+      "exampleEn": "She has brown eyes."
+    },
+    {
+      "id": "a1-0275",
+      "de": "Rücken",
+      "en": "back (body)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Rücken",
+      "tags": ["body", "health"],
+      "exampleDe": "Nach der Arbeit tut mein Rücken weh.",
+      "exampleEn": "After work my back hurts."
+    },
+    {
+      "id": "a1-0276",
+      "de": "Arzt",
+      "en": "doctor (male)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Ärzte",
+      "tags": ["health", "people"],
+      "exampleDe": "Ich habe einen Termin beim Arzt.",
+      "exampleEn": "I have an appointment with the doctor."
+    },
+    {
+      "id": "a1-0277",
+      "de": "Ärztin",
+      "en": "doctor (female)",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Ärztinnen",
+      "tags": ["health", "people"],
+      "exampleDe": "Die Ärztin ist sehr nett.",
+      "exampleEn": "The doctor is very kind."
+    },
+    {
+      "id": "a1-0278",
+      "de": "Apotheke",
+      "en": "pharmacy",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Apotheken",
+      "tags": ["health", "places"],
+      "exampleDe": "Die Apotheke ist gleich rechts.",
+      "exampleEn": "The pharmacy is right on the right."
+    },
+    {
+      "id": "a1-0279",
+      "de": "Krankenhaus",
+      "en": "hospital",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Krankenhäuser",
+      "tags": ["health", "places"],
+      "exampleDe": "Das Krankenhaus ist in der Stadt.",
+      "exampleEn": "The hospital is in the city."
+    },
+    {
+      "id": "a1-0280",
+      "de": "Schmerz",
+      "en": "pain / ache",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Schmerzen",
+      "tags": ["health"],
+      "exampleDe": "Haben Sie starke Schmerzen?",
+      "exampleEn": "Do you have strong pain?"
+    },
+    {
+      "id": "a1-0281",
+      "de": "Fieber",
+      "en": "fever",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Fieber",
+      "tags": ["health"],
+      "exampleDe": "Das Kind hat leider Fieber.",
+      "exampleEn": "The child unfortunately has a fever."
+    },
+    {
+      "id": "a1-0282",
+      "de": "Termin",
+      "en": "appointment",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Termine",
+      "tags": ["health", "work"],
+      "exampleDe": "Mein Termin ist um zehn Uhr.",
+      "exampleEn": "My appointment is at ten o'clock."
+    },
+    {
+      "id": "a1-0283",
+      "de": "helfen",
+      "en": "to help",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "health"],
+      "exampleDe": "Kann ich Ihnen helfen?",
+      "exampleEn": "Can I help you?"
+    },
+    {
+      "id": "a1-0284",
+      "de": "fühlen",
+      "en": "to feel",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "feelings"],
+      "exampleDe": "Wie fühlst du dich heute?",
+      "exampleEn": "How do you feel today?"
+    },
+    {
+      "id": "a1-0285",
+      "de": "lachen",
+      "en": "to laugh",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "feelings"],
+      "exampleDe": "Wir lachen viel zusammen.",
+      "exampleEn": "We laugh a lot together."
+    },
+    {
+      "id": "a1-0286",
+      "de": "gesund",
+      "en": "healthy",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "health"],
+      "exampleDe": "Obst und Wasser sind gesund.",
+      "exampleEn": "Fruit and water are healthy."
+    },
+    {
+      "id": "a1-0287",
+      "de": "krank",
+      "en": "sick / ill",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "health"],
+      "exampleDe": "Ich bin heute leider krank.",
+      "exampleEn": "Unfortunately I am sick today."
+    },
+    {
+      "id": "a1-0288",
+      "de": "müde",
+      "en": "tired",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "feelings"],
+      "exampleDe": "Nach der Reise bin ich müde.",
+      "exampleEn": "After the trip I am tired."
+    },
+    {
+      "id": "a1-0289",
+      "de": "glücklich",
+      "en": "happy / fortunate",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "feelings"],
+      "exampleDe": "Wir sind hier sehr glücklich.",
+      "exampleEn": "We are very happy here."
+    },
+    {
+      "id": "a1-0290",
+      "de": "traurig",
+      "en": "sad",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "feelings"],
+      "exampleDe": "Warum bist du traurig?",
+      "exampleEn": "Why are you sad?"
+    },
+    {
+      "id": "a1-0291",
+      "de": "nett",
+      "en": "nice / kind",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "people"],
+      "exampleDe": "Deine Kollegen sind sehr nett.",
+      "exampleEn": "Your colleagues are very nice."
+    },
+    {
+      "id": "a1-0292",
+      "de": "freundlich",
+      "en": "friendly",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "people"],
+      "exampleDe": "Der Kellner ist immer freundlich.",
+      "exampleEn": "The waiter is always friendly."
+    },
+    {
+      "id": "a1-0293",
+      "de": "stark",
+      "en": "strong",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Der Kaffee ist mir zu stark.",
+      "exampleEn": "The coffee is too strong for me."
+    },
+    {
+      "id": "a1-0294",
+      "de": "schwach",
+      "en": "weak",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Ich fühle mich heute schwach.",
+      "exampleEn": "I feel weak today."
+    },
+    {
+      "id": "a1-0295",
+      "de": "fertig",
+      "en": "ready / finished",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Bist du fertig mit der Arbeit?",
+      "exampleEn": "Are you finished with work?"
+    },
+    {
+      "id": "a1-0296",
+      "de": "immer noch",
+      "en": "still",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["time"],
+      "exampleDe": "Es regnet immer noch.",
+      "exampleEn": "It is still raining."
+    },
+    {
+      "id": "a1-0297",
+      "de": "zusammen",
+      "en": "together",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["social"],
+      "exampleDe": "Wollen wir zusammen kochen?",
+      "exampleEn": "Do we want to cook together?"
+    },
+    {
+      "id": "a1-0298",
+      "de": "allein",
+      "en": "alone",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["social"],
+      "exampleDe": "Er wohnt allein in einer Wohnung.",
+      "exampleEn": "He lives alone in an apartment."
+    },
+    {
+      "id": "a1-0299",
+      "de": "leider",
+      "en": "unfortunately",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["essentials"],
+      "exampleDe": "Ich habe heute leider keine Zeit.",
+      "exampleEn": "Unfortunately I have no time today."
+    },
+    {
+      "id": "a1-0300",
+      "de": "natürlich",
+      "en": "of course / naturally",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["essentials"],
+      "exampleDe": "Natürlich helfe ich dir gern!",
+      "exampleEn": "Of course I will gladly help you!"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u06-l1",
+      "title": "Hobbies & Free-Time Activities",
+      "wordIds": [
+        "a1-0251", "a1-0252", "a1-0253", "a1-0254", "a1-0255",
+        "a1-0256", "a1-0257", "a1-0258", "a1-0259", "a1-0260"
+      ],
+      "grammarNote": "To say you like an activity, German adds 'gern' after the verb instead of using a separate verb 'to like': Ich schwimme gern (I like swimming), Wir wandern gern (We like hiking).",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Machst du gern Sport?", "en": "Do you like doing sports?" },
+        { "speaker": "Lukas", "de": "Ja! Ich fahre Fahrrad und schwimme im Sommer.", "en": "Yes! I ride a bike and swim in summer." }
+      ]
+    },
+    {
+      "id": "a1-u06-l2",
+      "title": "Expressing Abilities & Wants (Modal Verbs)",
+      "wordIds": [
+        "a1-0261", "a1-0262", "a1-0263", "a1-0264", "a1-0265",
+        "a1-0266", "a1-0267", "a1-0268", "a1-0269", "a1-0270"
+      ],
+      "grammarNote": "Modal verbs like können (can) and wollen (want) sit in position 2, and push the second verb to the END as an infinitive: Ich kann gut schwimmen. Wir wollen einen Film sehen.",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Wollen wir am Abend einen Film sehen?", "en": "Do we want to watch a movie in the evening?" },
+        { "speaker": "Max", "de": "Gern! Danach können wir Musik hören.", "en": "Gladly! Afterward we can listen to music." }
+      ]
+    },
+    {
+      "id": "a1-u06-l3",
+      "title": "Body & At the Doctor",
+      "wordIds": [
+        "a1-0271", "a1-0272", "a1-0273", "a1-0274", "a1-0275",
+        "a1-0276", "a1-0277", "a1-0278", "a1-0279", "a1-0280"
+      ],
+      "grammarNote": "Female job titles add -in and are ALWAYS feminine: der Arzt → die Ärztin. Notice compound das Krankenhaus = krank (sick) + das Haus (house) → hospital!",
+      "dialogue": [
+        { "speaker": "Ärztin", "de": "Guten Tag! Wo haben Sie Schmerzen?", "en": "Hello! Where do you have pain?" },
+        { "speaker": "Lukas", "de": "Mein Kopf und mein Rücken tun weh.", "en": "My head and my back hurt." }
+      ]
+    },
+    {
+      "id": "a1-u06-l4",
+      "title": "Health & Feelings",
+      "wordIds": [
+        "a1-0281", "a1-0282", "a1-0283", "a1-0284", "a1-0285",
+        "a1-0286", "a1-0287", "a1-0288", "a1-0289", "a1-0290"
+      ],
+      "grammarNote": "helfen changes its vowel for du/er/sie (du hilfst, er hilft) and takes Dative: Kann ich Ihnen helfen? Opposites help memory: gesund (healthy) vs. krank (sick), glücklich (happy) vs. traurig (sad).",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Wie fühlst du dich heute? Bist du immer noch krank?", "en": "How do you feel today? Are you still sick?" },
+        { "speaker": "Max", "de": "Ich bin müde, aber ich habe kein Fieber mehr.", "en": "I am tired, but I do not have a fever anymore." }
+      ]
+    },
+    {
+      "id": "a1-u06-l5",
+      "title": "People, Social Words & Useful Adverbs",
+      "wordIds": [
+        "a1-0291", "a1-0292", "a1-0293", "a1-0294", "a1-0295",
+        "a1-0296", "a1-0297", "a1-0298", "a1-0299", "a1-0300"
+      ],
+      "grammarNote": "Adverbs like leider (unfortunately) and natürlich (of course) often start a sentence—remember V2 word order so the verb comes right next: Leider habe ich keine Zeit. Natürlich helfe ich dir!",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Wollen wir zusammen lernen?", "en": "Do we want to study together?" },
+        { "speaker": "Anna", "de": "Natürlich! Allein macht es weniger Spaß.", "en": "Of course! Alone it is less fun." }
+      ]
+    }
+  ]
+}

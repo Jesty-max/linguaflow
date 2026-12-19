@@ -1,0 +1,135 @@
+{
+  "unit": "a1-u10",
+  "title": "Work, Study & Communication",
+  "grammarFocus": "Professions (-er/-in), verb-second word order (V2), modal verbs müssen & dürfen",
+  "words": [
+    { "id": "a1-0501", "de": "Beruf", "en": "profession / job", "pos": "noun", "article": "der", "plural": "Berufe", "tags": ["work"], "exampleDe": "Was sind Sie von Beruf?", "exampleEn": "What is your profession?" },
+    { "id": "a1-0502", "de": "Firma", "en": "company / firm", "pos": "noun", "article": "die", "plural": "Firmen", "tags": ["work"], "exampleDe": "Ich arbeite bei einer kleinen Firma.", "exampleEn": "I work at a small company." },
+    { "id": "a1-0503", "de": "Chef", "en": "boss (male)", "pos": "noun", "article": "der", "plural": "Chefs", "tags": ["work", "people"], "exampleDe": "Mein Chef ist heute in Frankfurt.", "exampleEn": "My boss is in Frankfurt today." },
+    { "id": "a1-0504", "de": "Chefin", "en": "boss (female)", "pos": "noun", "article": "die", "plural": "Chefinnen", "tags": ["work", "people"], "exampleDe": "Unsere Chefin spricht drei Sprachen.", "exampleEn": "Our boss speaks three languages." },
+    { "id": "a1-0505", "de": "Kollege", "en": "colleague (male)", "pos": "noun", "article": "der", "plural": "Kollegen", "tags": ["work", "people"], "exampleDe": "Mein Kollege hilft mir oft.", "exampleEn": "My colleague helps me often." },
+    { "id": "a1-0506", "de": "Kollegin", "en": "colleague (female)", "pos": "noun", "article": "die", "plural": "Kolleginnen", "tags": ["work", "people"], "exampleDe": "Meine Kollegin kommt aus Basel.", "exampleEn": "My colleague comes from Basel." },
+    { "id": "a1-0507", "de": "Lehrer", "en": "teacher (male)", "pos": "noun", "article": "der", "plural": "Lehrer", "tags": ["work", "study"], "exampleDe": "Der Lehrer erklärt die Grammatik.", "exampleEn": "The teacher explains the grammar." },
+    { "id": "a1-0508", "de": "Lehrerin", "en": "teacher (female)", "pos": "noun", "article": "die", "plural": "Lehrerinnen", "tags": ["work", "study"], "exampleDe": "Unsere Lehrerin kommt aus Wien.", "exampleEn": "Our teacher comes from Vienna." },
+    { "id": "a1-0509", "de": "Student", "en": "university student (male)", "pos": "noun", "article": "der", "plural": "Studenten", "tags": ["study", "people"], "exampleDe": "Der Student lernt für die Prüfung.", "exampleEn": "The student is studying for the exam." },
+    { "id": "a1-0510", "de": "Studentin", "en": "university student (female)", "pos": "noun", "article": "die", "plural": "Studentinnen", "tags": ["study", "people"], "exampleDe": "Die Studentin liest in der Bibliothek.", "exampleEn": "The student is reading in the library." },
+    { "id": "a1-0511", "de": "Universität", "en": "university", "pos": "noun", "article": "die", "plural": "Universitäten", "tags": ["study", "places"], "exampleDe": "Sie studiert an der Universität.", "exampleEn": "She studies at the university." },
+    { "id": "a1-0512", "de": "Kurs", "en": "course / class", "pos": "noun", "article": "der", "plural": "Kurse", "tags": ["study"], "exampleDe": "Der Deutschkurs macht mir Spaß.", "exampleEn": "The German course is fun for me." },
+    { "id": "a1-0513", "de": "Prüfung", "en": "exam / test", "pos": "noun", "article": "die", "plural": "Prüfungen", "tags": ["study"], "exampleDe": "Am Freitag habe ich eine Prüfung.", "exampleEn": "On Friday I have an exam." },
+    { "id": "a1-0514", "de": "Hausaufgabe", "en": "homework", "pos": "noun", "article": "die", "plural": "Hausaufgaben", "tags": ["study"], "exampleDe": "Machst du abends deine Hausaufgaben?", "exampleEn": "Do you do your homework in the evening?" },
+    { "id": "a1-0515", "de": "Wort", "en": "word", "pos": "noun", "article": "das", "plural": "Wörter", "tags": ["study", "language"], "exampleDe": "Wie schreibt man dieses Wort?", "exampleEn": "How do you spell this word?" },
+    { "id": "a1-0516", "de": "Satz", "en": "sentence", "pos": "noun", "article": "der", "plural": "Sätze", "tags": ["study", "language"], "exampleDe": "Bitte lesen Sie den Satz laut.", "exampleEn": "Please read the sentence aloud." },
+    { "id": "a1-0517", "de": "Text", "en": "text / passage", "pos": "noun", "article": "der", "plural": "Texte", "tags": ["study"], "exampleDe": "Der Text ist kurz und leicht.", "exampleEn": "The text is short and easy." },
+    { "id": "a1-0518", "de": "Antwort", "en": "answer / reply", "pos": "noun", "article": "die", "plural": "Antworten", "tags": ["study", "communication"], "exampleDe": "Die Antwort ist richtig.", "exampleEn": "The answer is correct." },
+    { "id": "a1-0519", "de": "Beispiel", "en": "example", "pos": "noun", "article": "das", "plural": "Beispiele", "tags": ["study"], "exampleDe": "Können Sie ein Beispiel geben?", "exampleEn": "Can you give an example?" },
+    { "id": "a1-0520", "de": "Fehler", "en": "mistake / error", "pos": "noun", "article": "der", "plural": "Fehler", "tags": ["study"], "exampleDe": "Jeder macht am Anfang Fehler.", "exampleEn": "Everyone makes mistakes at the beginning." },
+    { "id": "a1-0521", "de": "Computer", "en": "computer", "pos": "noun", "article": "der", "plural": "Computer", "tags": ["work", "objects"], "exampleDe": "Mein Computer ist sehr schnell.", "exampleEn": "My computer is very fast." },
+    { "id": "a1-0522", "de": "Telefon", "en": "telephone", "pos": "noun", "article": "das", "plural": "Telefone", "tags": ["work", "communication"], "exampleDe": "Das Telefon klingelt im Büro.", "exampleEn": "The telephone is ringing in the office." },
+    { "id": "a1-0523", "de": "Nachricht", "en": "message / news", "pos": "noun", "article": "die", "plural": "Nachrichten", "tags": ["communication"], "exampleDe": "Ich schreibe dir eine Nachricht.", "exampleEn": "I am writing you a message." },
+    { "id": "a1-0524", "de": "Brief", "en": "letter", "pos": "noun", "article": "der", "plural": "Briefe", "tags": ["communication"], "exampleDe": "Heute kommt ein Brief von der Bank.", "exampleEn": "Today a letter arrives from the bank." },
+    { "id": "a1-0525", "de": "Zeitung", "en": "newspaper", "pos": "noun", "article": "die", "plural": "Zeitungen", "tags": ["communication"], "exampleDe": "Morgens liest er die Zeitung.", "exampleEn": "In the morning he reads the newspaper." },
+    { "id": "a1-0526", "de": "Papier", "en": "paper", "pos": "noun", "article": "das", "plural": "Papiere", "tags": ["study", "objects"], "exampleDe": "Haben Sie ein Blatt Papier?", "exampleEn": "Do you have a sheet of paper?" },
+    { "id": "a1-0527", "de": "Stift", "en": "pen / pencil", "pos": "noun", "article": "der", "plural": "Stifte", "tags": ["study", "objects"], "exampleDe": "Ich schreibe mit einem blauen Stift.", "exampleEn": "I am writing with a blue pen." },
+    { "id": "a1-0528", "de": "Heft", "en": "notebook", "pos": "noun", "article": "das", "plural": "Hefte", "tags": ["study", "objects"], "exampleDe": "Das Heft liegt auf dem Tisch.", "exampleEn": "The notebook is lying on the table." },
+    { "id": "a1-0529", "de": "Wörterbuch", "en": "dictionary", "pos": "noun", "article": "das", "plural": "Wörterbücher", "tags": ["study", "objects"], "exampleDe": "Im Wörterbuch stehen viele Beispiele.", "exampleEn": "There are many examples in the dictionary." },
+    { "id": "a1-0530", "de": "Internet", "en": "internet", "pos": "noun", "article": "das", "plural": "Internets", "tags": ["communication"], "exampleDe": "Das Internet funktioniert heute gut.", "exampleEn": "The internet is working well today." },
+    { "id": "a1-0531", "de": "müssen", "en": "must / to have to", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "modal"], "exampleDe": "Ich muss heute lange arbeiten.", "exampleEn": "I have to work late today." },
+    { "id": "a1-0532", "de": "dürfen", "en": "may / to be allowed to", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "modal"], "exampleDe": "Darf ich hier sitzen?", "exampleEn": "May I sit here?" },
+    { "id": "a1-0533", "de": "sollen", "en": "should / ought to", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "modal"], "exampleDe": "Wann soll ich anrufen?", "exampleEn": "When should I call?" },
+    { "id": "a1-0534", "de": "studieren", "en": "to study (at university)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "study"], "exampleDe": "Mein Bruder studiert Medizin.", "exampleEn": "My brother studies medicine." },
+    { "id": "a1-0535", "de": "erklären", "en": "to explain", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "study"], "exampleDe": "Können Sie das noch einmal erklären?", "exampleEn": "Can you explain that one more time?" },
+    { "id": "a1-0536", "de": "wiederholen", "en": "to repeat / review", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "study"], "exampleDe": "Wir wiederholen heute die Wörter.", "exampleEn": "Today we are reviewing the words." },
+    { "id": "a1-0537", "de": "üben", "en": "to practice", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "study"], "exampleDe": "Ich übe jeden Tag fünfzehn Minuten.", "exampleEn": "I practice fifteen minutes every day." },
+    { "id": "a1-0538", "de": "schicken", "en": "to send", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "communication"], "exampleDe": "Ich schicke Ihnen die E-Mail.", "exampleEn": "I will send you the email." },
+    { "id": "a1-0539", "de": "bekommen", "en": "to receive / get", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "core"], "exampleDe": "Hast du meine Nachricht bekommen?", "exampleEn": "Did you receive my message?" },
+    { "id": "a1-0540", "de": "vergessen", "en": "to forget", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "core"], "exampleDe": "Ich habe den Termin nicht vergessen.", "exampleEn": "I did not forget the appointment." },
+    { "id": "a1-0541", "de": "glauben", "en": "to believe / think", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "core"], "exampleDe": "Ich glaube, das ist richtig.", "exampleEn": "I think that is right." },
+    { "id": "a1-0542", "de": "denken", "en": "to think", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "core"], "exampleDe": "Woran denkst du gerade?", "exampleEn": "What are you thinking about right now?" },
+    { "id": "a1-0543", "de": "telefonieren", "en": "to talk on the phone", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "communication"], "exampleDe": "Sie telefoniert mit ihrer Mutter.", "exampleEn": "She is on the phone with her mother." },
+    { "id": "a1-0544", "de": "schaffen", "en": "to manage / achieve", "pos": "verb", "article": null, "plural": null, "tags": ["verb"], "exampleDe": "Wir schaffen das zusammen!", "exampleEn": "We can do it together!" },
+    { "id": "a1-0545", "de": "funktionieren", "en": "to work / function", "pos": "verb", "article": null, "plural": null, "tags": ["verb"], "exampleDe": "Der Drucker funktioniert wieder.", "exampleEn": "The printer is working again." },
+    { "id": "a1-0546", "de": "leicht", "en": "easy / light", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "study"], "exampleDe": "Diese Übung ist sehr leicht.", "exampleEn": "This exercise is very easy." },
+    { "id": "a1-0547", "de": "schwer", "en": "hard / heavy", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "study"], "exampleDe": "Deutsche Grammatik ist am Anfang schwer.", "exampleEn": "German grammar is hard at first." },
+    { "id": "a1-0548", "de": "richtig", "en": "correct / right", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "study"], "exampleDe": "Deine Antwort ist völlig richtig.", "exampleEn": "Your answer is completely right." },
+    { "id": "a1-0549", "de": "falsch", "en": "wrong / false", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "study"], "exampleDe": "Das ist leider falsch.", "exampleEn": "That is unfortunately wrong." },
+    { "id": "a1-0550", "de": "klar", "en": "clear / sure", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Alles klar, bis später!", "exampleEn": "All clear, see you later!" },
+    { "id": "a1-0551", "de": "interessant", "en": "interesting", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Der Beruf ist sehr interessant.", "exampleEn": "The job is very interesting." },
+    { "id": "a1-0552", "de": "langweilig", "en": "boring", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Das Treffen war nicht langweilig.", "exampleEn": "The meeting was not boring." },
+    { "id": "a1-0553", "de": "fertigmachen", "en": "to finish up / get ready", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable"], "exampleDe": "Ich mache die Aufgabe heute fertig.", "exampleEn": "I will finish the task today." },
+    { "id": "a1-0554", "de": "aufschreiben", "en": "to write down", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "study"], "exampleDe": "Schreiben Sie das neue Wort auf!", "exampleEn": "Write the new word down!" },
+    { "id": "a1-0555", "de": "vorlesen", "en": "to read aloud", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "study"], "exampleDe": "Der Lehrer liest den Text vor.", "exampleEn": "The teacher reads the text aloud." },
+    { "id": "a1-0556", "de": "zuhören", "en": "to listen closely", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable", "study"], "exampleDe": "Bitte hören Sie mir gut zu.", "exampleEn": "Please listen carefully to me." },
+    { "id": "a1-0557", "de": "nachfragen", "en": "to ask again / inquire", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "separable"], "exampleDe": "Bei Problemen frage ich kurz nach.", "exampleEn": "If there are problems I ask again briefly." },
+    { "id": "a1-0558", "de": "Ausbildung", "en": "vocational training", "pos": "noun", "article": "die", "plural": "Ausbildungen", "tags": ["work", "study"], "exampleDe": "Er macht eine Ausbildung in Berlin.", "exampleEn": "He is doing vocational training in Berlin." },
+    { "id": "a1-0559", "de": "Erfahrung", "en": "experience", "pos": "noun", "article": "die", "plural": "Erfahrungen", "tags": ["work"], "exampleDe": "Sie hat viel Erfahrung im Büro.", "exampleEn": "She has a lot of experience in the office." },
+    { "id": "a1-0560", "de": "Treffen", "en": "meeting / get-together", "pos": "noun", "article": "das", "plural": "Treffen", "tags": ["work", "social"], "exampleDe": "Das Treffen beginnt um zwei Uhr.", "exampleEn": "The meeting begins at two o'clock." },
+    { "id": "a1-0561", "de": "Aufgabe", "en": "task / exercise", "pos": "noun", "article": "die", "plural": "Aufgaben", "tags": ["study", "work"], "exampleDe": "Diese Aufgabe ist ganz leicht.", "exampleEn": "This task is very easy." },
+    { "id": "a1-0562", "de": "Seite", "en": "page / side", "pos": "noun", "article": "die", "plural": "Seiten", "tags": ["study"], "exampleDe": "Öffnen Sie das Buch auf Seite zehn.", "exampleEn": "Open the book on page ten." },
+    { "id": "a1-0563", "de": "Problem", "en": "problem", "pos": "noun", "article": "das", "plural": "Probleme", "tags": ["core"], "exampleDe": "Kein Problem, ich helfe dir!", "exampleEn": "No problem, I will help you!" },
+    { "id": "a1-0564", "de": "Idee", "en": "idea", "pos": "noun", "article": "die", "plural": "Ideen", "tags": ["core"], "exampleDe": "Das ist eine sehr gute Idee!", "exampleEn": "That is a very good idea!" },
+    { "id": "a1-0565", "de": "Grund", "en": "reason / ground", "pos": "noun", "article": "der", "plural": "Gründe", "tags": ["core"], "exampleDe": "Aus diesem Grund lerne ich Deutsch.", "exampleEn": "For this reason I am learning German." },
+    { "id": "a1-0566", "de": "Hilfe", "en": "help", "pos": "noun", "article": "die", "plural": "Hilfen", "tags": ["core"], "exampleDe": "Vielen Dank für deine Hilfe!", "exampleEn": "Many thanks for your help!" }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u10-l1",
+      "title": "Professions & Colleagues",
+      "wordIds": ["a1-0501", "a1-0502", "a1-0503", "a1-0504", "a1-0505", "a1-0506", "a1-0507", "a1-0508", "a1-0509", "a1-0510", "a1-0511"],
+      "grammarNote": "Add -in to male job nouns to make them feminine (der Lehrer → die Lehrerin, plural -innen). To ask someone's job politely: 'Was sind Sie von Beruf?'",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Was sind Sie von Beruf?", "en": "What is your profession?" },
+        { "speaker": "Herr Weber", "de": "Ich bin Lehrer. Meine Kollegin arbeitet auch an der Schule.", "en": "I am a teacher. My colleague also works at the school." }
+      ]
+    },
+    {
+      "id": "a1-u10-l2",
+      "title": "Class, Exams & Language",
+      "wordIds": ["a1-0512", "a1-0513", "a1-0514", "a1-0515", "a1-0516", "a1-0517", "a1-0518", "a1-0519", "a1-0520", "a1-0521", "a1-0522"],
+      "grammarNote": "Notice 'das Wort' has two plurals: Wörter (single vocabulary words) vs. Worte (connected words/speech). Remember -ung → die: die Prüfung (exam).",
+      "dialogue": [
+        { "speaker": "Lukas", "de": "Am Freitag habe ich eine Prüfung im Deutschkurs.", "en": "On Friday I have an exam in the German course." },
+        { "speaker": "Sofia", "de": "Keine Angst! Mach einfach jeden Abend eine kurze Aufgabe.", "en": "Don't worry! Just do a short exercise every evening." }
+      ]
+    },
+    {
+      "id": "a1-u10-l3",
+      "title": "Messages & Study Tools",
+      "wordIds": ["a1-0523", "a1-0524", "a1-0525", "a1-0526", "a1-0527", "a1-0528", "a1-0529", "a1-0530", "a1-0531", "a1-0532", "a1-0533"],
+      "grammarNote": "Modal verbs müssen (must), dürfen (may), and sollen (should) conjugate like irregular verbs in the singular (ich muss, ich darf, ich soll) and push the main verb to the END!",
+      "dialogue": [
+        { "speaker": "Max", "de": "Darf ich mir kurz dein Wörterbuch nehmen?", "en": "May I briefly borrow your dictionary?" },
+        { "speaker": "Anna", "de": "Klar! Ich muss noch eine Nachricht schreiben.", "en": "Sure! I still have to write a message." }
+      ]
+    },
+    {
+      "id": "a1-u10-l4",
+      "title": "Studying, Sending & Thinking",
+      "wordIds": ["a1-0534", "a1-0535", "a1-0536", "a1-0537", "a1-0538", "a1-0539", "a1-0540", "a1-0541", "a1-0542", "a1-0543", "a1-0544"],
+      "grammarNote": "False friend alert! 'bekommen' means 'to receive/get'—NOT 'to become' (which is werden)! 'studieren' specifically means studying at a university; for vocabulary or school skills use 'lernen' or 'üben'.",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Hast du meine E-Mail bekommen?", "en": "Did you receive my email?" },
+        { "speaker": "Lukas", "de": "Ja, danke! Ich glaube, wir schaffen das Projekt leicht.", "en": "Yes, thanks! I think we can easily manage the project." }
+      ]
+    },
+    {
+      "id": "a1-u10-l5",
+      "title": "Study Adjectives & Classroom Verbs",
+      "wordIds": ["a1-0545", "a1-0546", "a1-0547", "a1-0548", "a1-0549", "a1-0550", "a1-0551", "a1-0552", "a1-0553", "a1-0554", "a1-0555"],
+      "grammarNote": "Notice 'auf' + schreiben = aufschreiben (write down, separable), 'vor' + lesen = vorlesen (read aloud, separable). Contrast: wiederholen (repeat) is NOT separable when it means 'review'!",
+      "dialogue": [
+        { "speaker": "Lehrerin", "de": "Bitte lesen Sie den Text vor und schreiben Sie neue Wörter auf!", "en": "Please read the text aloud and write down new words!" },
+        { "speaker": "Max", "de": "Alles klar! Die Übung ist heute gar nicht schwer.", "en": "All clear! The exercise is not hard at all today." }
+      ]
+    },
+    {
+      "id": "a1-u10-l6",
+      "title": "Work Experience, Tasks & Reasons",
+      "wordIds": ["a1-0556", "a1-0557", "a1-0558", "a1-0559", "a1-0560", "a1-0561", "a1-0562", "a1-0563", "a1-0564", "a1-0565", "a1-0566"],
+      "grammarNote": "zuhören (to listen) takes a Dative person: Bitte hören Sie mir zu! Notice both die Ausbildung (training) and die Erfahrung (experience) end in -ung → feminine.",
+      "dialogue": [
+        { "speaker": "Chefin", "de": "Haben Sie noch Fragen zu der Aufgabe auf Seite zehn?", "en": "Do you have any questions about the task on page ten?" },
+        { "speaker": "Anna", "de": "Nein, vielen Dank für Ihre Hilfe!", "en": "No, many thanks for your help!" }
+      ]
+    }
+  ]
+}

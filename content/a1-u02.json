@@ -1,0 +1,624 @@
+{
+  "unit": "a1-u02",
+  "title": "Numbers, Café & Daily Essentials",
+  "grammarFocus": "Indefinite articles (ein/eine), accusative basic objects (haben/möchten), numbers 1-10",
+  "words": [
+    {
+      "id": "a1-0051",
+      "de": "eins",
+      "en": "one",
+      "pos": "num",
+      "article": null,
+      "plural": null,
+      "tags": ["number"],
+      "exampleDe": "Eins, zwei, drei — los!",
+      "exampleEn": "One, two, three — go!"
+    },
+    {
+      "id": "a1-0052",
+      "de": "zwei",
+      "en": "two",
+      "pos": "num",
+      "article": null,
+      "plural": null,
+      "tags": ["number"],
+      "exampleDe": "Ich nehme zwei Kaffee, bitte.",
+      "exampleEn": "I will take two coffees, please."
+    },
+    {
+      "id": "a1-0053",
+      "de": "drei",
+      "en": "three",
+      "pos": "num",
+      "article": null,
+      "plural": null,
+      "tags": ["number"],
+      "exampleDe": "Drei Brötchen kosten zwei Euro.",
+      "exampleEn": "Three bread rolls cost two euros."
+    },
+    {
+      "id": "a1-0054",
+      "de": "vier",
+      "en": "four",
+      "pos": "num",
+      "article": null,
+      "plural": null,
+      "tags": ["number"],
+      "exampleDe": "Wir haben vier Tassen.",
+      "exampleEn": "We have four cups."
+    },
+    {
+      "id": "a1-0055",
+      "de": "fünf",
+      "en": "five",
+      "pos": "num",
+      "article": null,
+      "plural": null,
+      "tags": ["number"],
+      "exampleDe": "Das Café öffnet um fünf Uhr.",
+      "exampleEn": "The café opens at five o'clock."
+    },
+    {
+      "id": "a1-0056",
+      "de": "sechs",
+      "en": "six",
+      "pos": "num",
+      "article": null,
+      "plural": null,
+      "tags": ["number"],
+      "exampleDe": "Ich trinke um sechs Uhr Tee.",
+      "exampleEn": "I drink tea at six o'clock."
+    },
+    {
+      "id": "a1-0057",
+      "de": "sieben",
+      "en": "seven",
+      "pos": "num",
+      "article": null,
+      "plural": null,
+      "tags": ["number"],
+      "exampleDe": "Es ist sieben Uhr.",
+      "exampleEn": "It is seven o'clock."
+    },
+    {
+      "id": "a1-0058",
+      "de": "acht",
+      "en": "eight",
+      "pos": "num",
+      "article": null,
+      "plural": null,
+      "tags": ["number"],
+      "exampleDe": "Der Zug fährt um acht Uhr.",
+      "exampleEn": "The train leaves at eight o'clock."
+    },
+    {
+      "id": "a1-0059",
+      "de": "neun",
+      "en": "nine",
+      "pos": "num",
+      "article": null,
+      "plural": null,
+      "tags": ["number"],
+      "exampleDe": "Das Buch kostet neun Euro.",
+      "exampleEn": "The book costs nine euros."
+    },
+    {
+      "id": "a1-0060",
+      "de": "zehn",
+      "en": "ten",
+      "pos": "num",
+      "article": null,
+      "plural": null,
+      "tags": ["number"],
+      "exampleDe": "Ich habe zehn Minuten Zeit.",
+      "exampleEn": "I have ten minutes of time."
+    },
+    {
+      "id": "a1-0061",
+      "de": "Kaffee",
+      "en": "coffee",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Kaffees",
+      "tags": ["drink", "cafe"],
+      "exampleDe": "Der Kaffee ist heiß.",
+      "exampleEn": "The coffee is hot."
+    },
+    {
+      "id": "a1-0062",
+      "de": "Tee",
+      "en": "tea",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Tees",
+      "tags": ["drink", "cafe"],
+      "exampleDe": "Ich trinke gern Tee.",
+      "exampleEn": "I like drinking tea."
+    },
+    {
+      "id": "a1-0063",
+      "de": "Wasser",
+      "en": "water",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Wässer",
+      "tags": ["drink"],
+      "exampleDe": "Ein Glas Wasser, bitte.",
+      "exampleEn": "A glass of water, please."
+    },
+    {
+      "id": "a1-0064",
+      "de": "Milch",
+      "en": "milk",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Milchsorten",
+      "tags": ["drink"],
+      "exampleDe": "Trinkst du Kaffee mit Milch?",
+      "exampleEn": "Do you drink coffee with milk?"
+    },
+    {
+      "id": "a1-0065",
+      "de": "Saft",
+      "en": "juice",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Säfte",
+      "tags": ["drink"],
+      "exampleDe": "Der Saft ist sehr frisch.",
+      "exampleEn": "The juice is very fresh."
+    },
+    {
+      "id": "a1-0066",
+      "de": "Brot",
+      "en": "bread",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Brote",
+      "tags": ["food"],
+      "exampleDe": "Wir kaufen ein Brot.",
+      "exampleEn": "We buy a loaf of bread."
+    },
+    {
+      "id": "a1-0067",
+      "de": "Brötchen",
+      "en": "bread roll",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Brötchen",
+      "tags": ["food", "cafe"],
+      "exampleDe": "Das Brötchen ist noch warm.",
+      "exampleEn": "The bread roll is still warm."
+    },
+    {
+      "id": "a1-0068",
+      "de": "Käse",
+      "en": "cheese",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Käse",
+      "tags": ["food"],
+      "exampleDe": "Ich esse Brot mit Käse.",
+      "exampleEn": "I eat bread with cheese."
+    },
+    {
+      "id": "a1-0069",
+      "de": "Kuchen",
+      "en": "cake",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Kuchen",
+      "tags": ["food", "cafe"],
+      "exampleDe": "Der Kuchen schmeckt gut.",
+      "exampleEn": "The cake tastes good."
+    },
+    {
+      "id": "a1-0070",
+      "de": "Apfel",
+      "en": "apple",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Äpfel",
+      "tags": ["food"],
+      "exampleDe": "Ich esse einen Apfel.",
+      "exampleEn": "I eat an apple."
+    },
+    {
+      "id": "a1-0071",
+      "de": "haben",
+      "en": "to have",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "core"],
+      "exampleDe": "Ich habe eine Tasse Kaffee.",
+      "exampleEn": "I have a cup of coffee."
+    },
+    {
+      "id": "a1-0072",
+      "de": "trinken",
+      "en": "to drink",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "food"],
+      "exampleDe": "Wir trinken zusammen Wasser.",
+      "exampleEn": "We drink water together."
+    },
+    {
+      "id": "a1-0073",
+      "de": "essen",
+      "en": "to eat",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "food"],
+      "exampleDe": "Was essen Sie gern?",
+      "exampleEn": "What do you like to eat?"
+    },
+    {
+      "id": "a1-0074",
+      "de": "möchten",
+      "en": "would like",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "politeness", "cafe"],
+      "exampleDe": "Ich möchte einen Tee, bitte.",
+      "exampleEn": "I would like a tea, please."
+    },
+    {
+      "id": "a1-0075",
+      "de": "bestellen",
+      "en": "to order",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "cafe"],
+      "exampleDe": "Wir bestellen jetzt das Frühstück.",
+      "exampleEn": "We are ordering breakfast now."
+    },
+    {
+      "id": "a1-0076",
+      "de": "bezahlen",
+      "en": "to pay",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "shopping"],
+      "exampleDe": "Ich möchte bitte bezahlen.",
+      "exampleEn": "I would like to pay, please."
+    },
+    {
+      "id": "a1-0077",
+      "de": "kosten",
+      "en": "to cost",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "shopping"],
+      "exampleDe": "Wie viel kostet der Kaffee?",
+      "exampleEn": "How much does the coffee cost?"
+    },
+    {
+      "id": "a1-0078",
+      "de": "nehmen",
+      "en": "to take",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "cafe"],
+      "exampleDe": "Ich nehme ein Brötchen.",
+      "exampleEn": "I will take a bread roll."
+    },
+    {
+      "id": "a1-0079",
+      "de": "kaufen",
+      "en": "to buy",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "shopping"],
+      "exampleDe": "Er kauft Brot und Käse.",
+      "exampleEn": "He buys bread and cheese."
+    },
+    {
+      "id": "a1-0080",
+      "de": "schmecken",
+      "en": "to taste",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "food"],
+      "exampleDe": "Der Apfel schmeckt sehr gut.",
+      "exampleEn": "The apple tastes very good."
+    },
+    {
+      "id": "a1-0081",
+      "de": "Tasse",
+      "en": "cup",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Tassen",
+      "tags": ["cafe"],
+      "exampleDe": "Eine Tasse Tee kostet drei Euro.",
+      "exampleEn": "A cup of tea costs three euros."
+    },
+    {
+      "id": "a1-0082",
+      "de": "Glas",
+      "en": "glass",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Gläser",
+      "tags": ["cafe"],
+      "exampleDe": "Das Glas ist voll mit Wasser.",
+      "exampleEn": "The glass is full of water."
+    },
+    {
+      "id": "a1-0083",
+      "de": "Tisch",
+      "en": "table",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Tische",
+      "tags": ["home", "cafe"],
+      "exampleDe": "Der Tisch ist frei.",
+      "exampleEn": "The table is free."
+    },
+    {
+      "id": "a1-0084",
+      "de": "Rechnung",
+      "en": "bill / invoice",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Rechnungen",
+      "tags": ["cafe", "shopping"],
+      "exampleDe": "Die Rechnung, bitte!",
+      "exampleEn": "The bill, please!"
+    },
+    {
+      "id": "a1-0085",
+      "de": "Geld",
+      "en": "money",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Gelder",
+      "tags": ["shopping"],
+      "exampleDe": "Ich habe genug Geld dabei.",
+      "exampleEn": "I have enough money with me."
+    },
+    {
+      "id": "a1-0086",
+      "de": "Euro",
+      "en": "euro",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Euro",
+      "tags": ["shopping"],
+      "exampleDe": "Das kostet vier Euro.",
+      "exampleEn": "That costs four euros."
+    },
+    {
+      "id": "a1-0087",
+      "de": "Preis",
+      "en": "price",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Preise",
+      "tags": ["shopping"],
+      "exampleDe": "Der Preis ist klein.",
+      "exampleEn": "The price is low."
+    },
+    {
+      "id": "a1-0088",
+      "de": "Café",
+      "en": "café",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Cafés",
+      "tags": ["places", "cafe"],
+      "exampleDe": "Das Café ist in der Stadt.",
+      "exampleEn": "The café is in the city."
+    },
+    {
+      "id": "a1-0089",
+      "de": "Frühstück",
+      "en": "breakfast",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Frühstücke",
+      "tags": ["food"],
+      "exampleDe": "Das Frühstück ist um acht Uhr.",
+      "exampleEn": "Breakfast is at eight o'clock."
+    },
+    {
+      "id": "a1-0090",
+      "de": "Zucker",
+      "en": "sugar",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Zucker",
+      "tags": ["food", "cafe"],
+      "exampleDe": "Ich trinke Tee ohne Zucker.",
+      "exampleEn": "I drink tea without sugar."
+    },
+    {
+      "id": "a1-0091",
+      "de": "heiß",
+      "en": "hot",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Achtung, die Tasse ist heiß!",
+      "exampleEn": "Careful, the cup is hot!"
+    },
+    {
+      "id": "a1-0092",
+      "de": "kalt",
+      "en": "cold",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Das Wasser ist schön kalt.",
+      "exampleEn": "The water is nice and cold."
+    },
+    {
+      "id": "a1-0093",
+      "de": "frisch",
+      "en": "fresh",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "food"],
+      "exampleDe": "Das Brot ist ganz frisch.",
+      "exampleEn": "The bread is completely fresh."
+    },
+    {
+      "id": "a1-0094",
+      "de": "groß",
+      "en": "big / tall",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Ich möchte einen großen Kaffee.",
+      "exampleEn": "I would like a large coffee."
+    },
+    {
+      "id": "a1-0095",
+      "de": "klein",
+      "en": "small / little",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Das Café ist klein, aber gemütlich.",
+      "exampleEn": "The café is small, but cozy."
+    },
+    {
+      "id": "a1-0096",
+      "de": "viel",
+      "en": "much / a lot",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["quantity"],
+      "exampleDe": "Wie viel kostet das?",
+      "exampleEn": "How much does that cost?"
+    },
+    {
+      "id": "a1-0097",
+      "de": "mit",
+      "en": "with",
+      "pos": "prep",
+      "article": null,
+      "plural": null,
+      "tags": ["preposition"],
+      "exampleDe": "Ein Kaffee mit Milch, bitte.",
+      "exampleEn": "A coffee with milk, please."
+    },
+    {
+      "id": "a1-0098",
+      "de": "ohne",
+      "en": "without",
+      "pos": "prep",
+      "article": null,
+      "plural": null,
+      "tags": ["preposition"],
+      "exampleDe": "Ich nehme Wasser ohne Gas.",
+      "exampleEn": "I'll take still water (without fizz)."
+    },
+    {
+      "id": "a1-0099",
+      "de": "und",
+      "en": "and",
+      "pos": "conj",
+      "article": null,
+      "plural": null,
+      "tags": ["conjunction"],
+      "exampleDe": "Ich möchte Brot und Käse.",
+      "exampleEn": "I would like bread and cheese."
+    },
+    {
+      "id": "a1-0100",
+      "de": "oder",
+      "en": "or",
+      "pos": "conj",
+      "article": null,
+      "plural": null,
+      "tags": ["conjunction"],
+      "exampleDe": "Möchten Sie Kaffee oder Tee?",
+      "exampleEn": "Would you like coffee or tea?"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u02-l1",
+      "title": "Numbers 1 to 10",
+      "wordIds": [
+        "a1-0051", "a1-0052", "a1-0053", "a1-0054", "a1-0055",
+        "a1-0056", "a1-0057", "a1-0058", "a1-0059", "a1-0060"
+      ],
+      "grammarNote": "German numbers 1–10 are simple to memorize. Notice eins drops its -s before a noun: eins, zwei, drei — but ein Kaffee (one coffee), ein Euro. With time, use Uhr: um acht Uhr (at eight o'clock).",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Wie spät ist es?", "en": "What time is it?" },
+        { "speaker": "Lukas", "de": "Es ist acht Uhr. Wir haben zehn Minuten Zeit.", "en": "It is eight o'clock. We have ten minutes." }
+      ]
+    },
+    {
+      "id": "a1-u02-l2",
+      "title": "Food & Drinks at the Café",
+      "wordIds": [
+        "a1-0061", "a1-0062", "a1-0063", "a1-0064", "a1-0065",
+        "a1-0066", "a1-0067", "a1-0068", "a1-0069", "a1-0070"
+      ],
+      "grammarNote": "Notice the gender clues: nouns ending in -chen (das Brötchen) are ALWAYS neuter (das)! Indefinite articles: ein for der/das words (ein Kaffee, ein Brot), eine for die words (eine Tasse).",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Ich trinke gern Kaffee mit Milch und esse ein Brötchen.", "en": "I like drinking coffee with milk and eating a roll." },
+        { "speaker": "Max", "de": "Der Kuchen hier schmeckt auch sehr gut!", "en": "The cake here tastes very good too!" }
+      ]
+    },
+    {
+      "id": "a1-u02-l3",
+      "title": "Ordering & Paying",
+      "wordIds": [
+        "a1-0071", "a1-0072", "a1-0073", "a1-0074", "a1-0075",
+        "a1-0076", "a1-0077", "a1-0078", "a1-0079", "a1-0080"
+      ],
+      "grammarNote": "Use möchten (would like) to order politely: Ich möchte einen Kaffee, bitte. Masculine der words change from ein to einen when they are the direct object (accusative): Ich habe einen Apfel (der Apfel).",
+      "dialogue": [
+        { "speaker": "Kellner", "de": "Was möchten Sie bestellen?", "en": "What would you like to order?" },
+        { "speaker": "Anna", "de": "Ich nehme einen Tee und möchte bitte gleich bezahlen.", "en": "I will take a tea and would like to pay right away, please." }
+      ]
+    },
+    {
+      "id": "a1-u02-l4",
+      "title": "Money, Cups & Café Objects",
+      "wordIds": [
+        "a1-0081", "a1-0082", "a1-0083", "a1-0084", "a1-0085",
+        "a1-0086", "a1-0087", "a1-0088", "a1-0089", "a1-0090"
+      ],
+      "grammarNote": "Nouns ending in -ung (die Rechnung, die Entschuldigung) are ALWAYS feminine (die)! To ask for the bill smoothly in Germany, simply say: Die Rechnung, bitte! or Zahlen, bitte!",
+      "dialogue": [
+        { "speaker": "Lukas", "de": "Ist der Tisch frei? Das Café ist super.", "en": "Is the table free? The café is great." },
+        { "speaker": "Sofia", "de": "Ja! Eine Tasse Kaffee und das Frühstück kosten sieben Euro.", "en": "Yes! A cup of coffee and breakfast cost seven euros." }
+      ]
+    },
+    {
+      "id": "a1-u02-l5",
+      "title": "Descriptions & Connectors",
+      "wordIds": [
+        "a1-0091", "a1-0092", "a1-0093", "a1-0094", "a1-0095",
+        "a1-0096", "a1-0097", "a1-0098", "a1-0099", "a1-0100"
+      ],
+      "grammarNote": "When an adjective comes after sein (Der Kaffee ist heiß), it takes no ending. Useful pairs: mit (with) vs. ohne (without), und (and) vs. oder (or). Ask prices with: Wie viel kostet das?",
+      "dialogue": [
+        { "speaker": "Kellner", "de": "Möchten Sie Kaffee oder Tee? Mit Milch oder ohne?", "en": "Would you like coffee or tea? With milk or without?" },
+        { "speaker": "Max", "de": "Einen großen Kaffee mit Milch, bitte. Wie viel kostet das?", "en": "A large coffee with milk, please. How much does that cost?" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+{
+  "unit": "a1-u05",
+  "title": "Days, Weather & Clothing",
+  "grammarFocus": "Days of the week (am Montag), impersonal es (es regnet), colors & clothes",
+  "words": [
+    {
+      "id": "a1-0201",
+      "de": "Montag",
+      "en": "Monday",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Montage",
+      "tags": ["time", "day"],
+      "exampleDe": "Am Montag beginnt die Woche.",
+      "exampleEn": "The week starts on Monday."
+    },
+    {
+      "id": "a1-0202",
+      "de": "Dienstag",
+      "en": "Tuesday",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Dienstage",
+      "tags": ["time", "day"],
+      "exampleDe": "Am Dienstag habe ich Deutschkurs.",
+      "exampleEn": "On Tuesday I have German class."
+    },
+    {
+      "id": "a1-0203",
+      "de": "Mittwoch",
+      "en": "Wednesday",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Mittwoche",
+      "tags": ["time", "day"],
+      "exampleDe": "Am Mittwoch arbeite ich im Büro.",
+      "exampleEn": "On Wednesday I work in the office."
+    },
+    {
+      "id": "a1-0204",
+      "de": "Donnerstag",
+      "en": "Thursday",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Donnerstage",
+      "tags": ["time", "day"],
+      "exampleDe": "Am Donnerstag gehen wir einkaufen.",
+      "exampleEn": "On Thursday we go shopping."
+    },
+    {
+      "id": "a1-0205",
+      "de": "Freitag",
+      "en": "Friday",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Freitage",
+      "tags": ["time", "day"],
+      "exampleDe": "Am Freitagabend treffe ich Freunde.",
+      "exampleEn": "On Friday evening I meet friends."
+    },
+    {
+      "id": "a1-0206",
+      "de": "Samstag",
+      "en": "Saturday",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Samstage",
+      "tags": ["time", "day"],
+      "exampleDe": "Am Samstag schlafe ich lange.",
+      "exampleEn": "On Saturday I sleep late."
+    },
+    {
+      "id": "a1-0207",
+      "de": "Sonntag",
+      "en": "Sunday",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Sonntage",
+      "tags": ["time", "day"],
+      "exampleDe": "Am Sonntag sind Geschäfte geschlossen.",
+      "exampleEn": "On Sunday shops are closed."
+    },
+    {
+      "id": "a1-0208",
+      "de": "Wochenende",
+      "en": "weekend",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Wochenenden",
+      "tags": ["time"],
+      "exampleDe": "Schönes Wochenende!",
+      "exampleEn": "Have a nice weekend!"
+    },
+    {
+      "id": "a1-0209",
+      "de": "Monat",
+      "en": "month",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Monate",
+      "tags": ["time"],
+      "exampleDe": "Ein Jahr hat zwölf Monate.",
+      "exampleEn": "A year has twelve months."
+    },
+    {
+      "id": "a1-0210",
+      "de": "Jahr",
+      "en": "year",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Jahre",
+      "tags": ["time"],
+      "exampleDe": "Dieses Jahr reise ich viel.",
+      "exampleEn": "This year I am traveling a lot."
+    },
+    {
+      "id": "a1-0211",
+      "de": "Wetter",
+      "en": "weather",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Wetter",
+      "tags": ["weather"],
+      "exampleDe": "Wie ist das Wetter heute?",
+      "exampleEn": "How is the weather today?"
+    },
+    {
+      "id": "a1-0212",
+      "de": "Sonne",
+      "en": "sun",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Sonnen",
+      "tags": ["weather", "nature"],
+      "exampleDe": "Heute scheint die Sonne.",
+      "exampleEn": "Today the sun is shining."
+    },
+    {
+      "id": "a1-0213",
+      "de": "Regen",
+      "en": "rain",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Regen",
+      "tags": ["weather"],
+      "exampleDe": "Bei Regen bleibe ich zu Hause.",
+      "exampleEn": "When it rains I stay at home."
+    },
+    {
+      "id": "a1-0214",
+      "de": "Schnee",
+      "en": "snow",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Schnees",
+      "tags": ["weather"],
+      "exampleDe": "Im Winter liegt viel Schnee.",
+      "exampleEn": "In winter there is a lot of snow."
+    },
+    {
+      "id": "a1-0215",
+      "de": "Wind",
+      "en": "wind",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Winde",
+      "tags": ["weather"],
+      "exampleDe": "Am Meer weht starker Wind.",
+      "exampleEn": "At the sea strong wind blows."
+    },
+    {
+      "id": "a1-0216",
+      "de": "regnen",
+      "en": "to rain",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "weather"],
+      "exampleDe": "Es regnet den ganzen Tag.",
+      "exampleEn": "It is raining all day."
+    },
+    {
+      "id": "a1-0217",
+      "de": "schneien",
+      "en": "to snow",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "weather"],
+      "exampleDe": "Im Januar schneit es oft.",
+      "exampleEn": "In January it often snows."
+    },
+    {
+      "id": "a1-0218",
+      "de": "scheinen",
+      "en": "to shine / seem",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "weather"],
+      "exampleDe": "Die Sonne scheint sehr warm.",
+      "exampleEn": "The sun is shining very warmly."
+    },
+    {
+      "id": "a1-0219",
+      "de": "warm",
+      "en": "warm",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "weather"],
+      "exampleDe": "Im Juli ist es meistens warm.",
+      "exampleEn": "In July it is mostly warm."
+    },
+    {
+      "id": "a1-0220",
+      "de": "kühl",
+      "en": "cool",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "weather"],
+      "exampleDe": "Am Abend wird es kühl.",
+      "exampleEn": "In the evening it gets cool."
+    },
+    {
+      "id": "a1-0221",
+      "de": "Frühling",
+      "en": "spring",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Frühlinge",
+      "tags": ["season"],
+      "exampleDe": "Im Frühling blühen die Blumen.",
+      "exampleEn": "In spring the flowers bloom."
+    },
+    {
+      "id": "a1-0222",
+      "de": "Sommer",
+      "en": "summer",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Sommer",
+      "tags": ["season"],
+      "exampleDe": "Im Sommer fahren wir ans Meer.",
+      "exampleEn": "In summer we travel to the sea."
+    },
+    {
+      "id": "a1-0223",
+      "de": "Herbst",
+      "en": "autumn / fall",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Herbste",
+      "tags": ["season"],
+      "exampleDe": "Im Herbst sind die Blätter bunt.",
+      "exampleEn": "In autumn the leaves are colorful."
+    },
+    {
+      "id": "a1-0224",
+      "de": "Winter",
+      "en": "winter",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Winter",
+      "tags": ["season"],
+      "exampleDe": "Im Winter ist es oft kalt.",
+      "exampleEn": "In winter it is often cold."
+    },
+    {
+      "id": "a1-0225",
+      "de": "Kleidung",
+      "en": "clothing",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Kleidungen",
+      "tags": ["clothing"],
+      "exampleDe": "Ich kaufe warme Kleidung.",
+      "exampleEn": "I am buying warm clothing."
+    },
+    {
+      "id": "a1-0226",
+      "de": "Jacke",
+      "en": "jacket",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Jacken",
+      "tags": ["clothing"],
+      "exampleDe": "Nimm eine Jacke mit!",
+      "exampleEn": "Take a jacket with you!"
+    },
+    {
+      "id": "a1-0227",
+      "de": "Mantel",
+      "en": "coat",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Mäntel",
+      "tags": ["clothing"],
+      "exampleDe": "Dieser Mantel hält sehr warm.",
+      "exampleEn": "This coat keeps very warm."
+    },
+    {
+      "id": "a1-0228",
+      "de": "Hose",
+      "en": "trousers / pants",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Hosen",
+      "tags": ["clothing"],
+      "exampleDe": "Die blaue Hose passt gut.",
+      "exampleEn": "The blue trousers fit well."
+    },
+    {
+      "id": "a1-0229",
+      "de": "Hemd",
+      "en": "shirt (button-up)",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Hemden",
+      "tags": ["clothing"],
+      "exampleDe": "Er trägt ein weißes Hemd.",
+      "exampleEn": "He wears a white shirt."
+    },
+    {
+      "id": "a1-0230",
+      "de": "Pullover",
+      "en": "sweater / pullover",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Pullover",
+      "tags": ["clothing"],
+      "exampleDe": "Der Pullover ist aus Wolle.",
+      "exampleEn": "The sweater is made of wool."
+    },
+    {
+      "id": "a1-0231",
+      "de": "Kleid",
+      "en": "dress",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Kleider",
+      "tags": ["clothing"],
+      "exampleDe": "Das rote Kleid ist schön.",
+      "exampleEn": "The red dress is pretty."
+    },
+    {
+      "id": "a1-0232",
+      "de": "Schuh",
+      "en": "shoe",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Schuhe",
+      "tags": ["clothing"],
+      "exampleDe": "Meine neuen Schuhe sind bequem.",
+      "exampleEn": "My new shoes are comfortable."
+    },
+    {
+      "id": "a1-0233",
+      "de": "Hut",
+      "en": "hat",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Hüte",
+      "tags": ["clothing"],
+      "exampleDe": "Im Sommer trage ich einen Hut.",
+      "exampleEn": "In summer I wear a hat."
+    },
+    {
+      "id": "a1-0234",
+      "de": "Brille",
+      "en": "glasses",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Brillen",
+      "tags": ["clothing", "objects"],
+      "exampleDe": "Ohne Brille kann ich schlecht lesen.",
+      "exampleEn": "Without glasses I cannot read well."
+    },
+    {
+      "id": "a1-0235",
+      "de": "Regenschirm",
+      "en": "umbrella",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Regenschirme",
+      "tags": ["weather", "objects"],
+      "exampleDe": "Vergiss den Regenschirm nicht!",
+      "exampleEn": "Do not forget the umbrella!"
+    },
+    {
+      "id": "a1-0236",
+      "de": "tragen",
+      "en": "to wear / carry",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "clothing"],
+      "exampleDe": "Sie trägt heute eine rote Jacke.",
+      "exampleEn": "She is wearing a red jacket today."
+    },
+    {
+      "id": "a1-0237",
+      "de": "passen",
+      "en": "to fit / suit",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "clothing"],
+      "exampleDe": "Die Schuhe passen mir perfekt.",
+      "exampleEn": "The shoes fit me perfectly."
+    },
+    {
+      "id": "a1-0238",
+      "de": "waschen",
+      "en": "to wash",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "clothing"],
+      "exampleDe": "Ich wasche heute mein Hemd.",
+      "exampleEn": "I am washing my shirt today."
+    },
+    {
+      "id": "a1-0239",
+      "de": "Farbe",
+      "en": "color",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Farben",
+      "tags": ["color"],
+      "exampleDe": "Welche Farbe magst du?",
+      "exampleEn": "Which color do you like?"
+    },
+    {
+      "id": "a1-0240",
+      "de": "schwarz",
+      "en": "black",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["color"],
+      "exampleDe": "Ich trage gern schwarze Schuhe.",
+      "exampleEn": "I like wearing black shoes."
+    },
+    {
+      "id": "a1-0241",
+      "de": "weiß",
+      "en": "white",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["color"],
+      "exampleDe": "Der Schnee ist ganz weiß.",
+      "exampleEn": "The snow is completely white."
+    },
+    {
+      "id": "a1-0242",
+      "de": "rot",
+      "en": "red",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["color"],
+      "exampleDe": "Der Apfel ist rot.",
+      "exampleEn": "The apple is red."
+    },
+    {
+      "id": "a1-0243",
+      "de": "blau",
+      "en": "blue",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["color"],
+      "exampleDe": "Der Himmel ist heute blau.",
+      "exampleEn": "The sky is blue today."
+    },
+    {
+      "id": "a1-0244",
+      "de": "grün",
+      "en": "green",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["color"],
+      "exampleDe": "Im Frühling ist alles grün.",
+      "exampleEn": "In spring everything is green."
+    },
+    {
+      "id": "a1-0245",
+      "de": "gelb",
+      "en": "yellow",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["color"],
+      "exampleDe": "Die Sonne ist gelb.",
+      "exampleEn": "The sun is yellow."
+    },
+    {
+      "id": "a1-0246",
+      "de": "braun",
+      "en": "brown",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["color"],
+      "exampleDe": "Mein Mantel ist braun.",
+      "exampleEn": "My coat is brown."
+    },
+    {
+      "id": "a1-0247",
+      "de": "grau",
+      "en": "gray",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["color"],
+      "exampleDe": "Heute ist der Himmel grau.",
+      "exampleEn": "Today the sky is gray."
+    },
+    {
+      "id": "a1-0248",
+      "de": "schön",
+      "en": "beautiful / nice",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Heute ist ein schöner Tag.",
+      "exampleEn": "Today is a beautiful day."
+    },
+    {
+      "id": "a1-0249",
+      "de": "schlecht",
+      "en": "bad",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Das Wetter ist leider schlecht.",
+      "exampleEn": "The weather is unfortunately bad."
+    },
+    {
+      "id": "a1-0250",
+      "de": "meistens",
+      "en": "mostly / usually",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["time"],
+      "exampleDe": "Am Wochenende bleibe ich meistens hier.",
+      "exampleEn": "On the weekend I usually stay here."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u05-l1",
+      "title": "Days of the Week & Calendar",
+      "wordIds": [
+        "a1-0201", "a1-0202", "a1-0203", "a1-0204", "a1-0205",
+        "a1-0206", "a1-0207", "a1-0208", "a1-0209", "a1-0210"
+      ],
+      "grammarNote": "ALL days of the week are masculine (der Montag, der Dienstag...), and you say 'am Montag' (on Monday). Notice das Wochenende (weekend) and das Jahr (year) are neuter.",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Wann kommst du nach Berlin?", "en": "When are you coming to Berlin?" },
+        { "speaker": "Lukas", "de": "Am Freitag! Ich bleibe das ganze Wochenende.", "en": "On Friday! I am staying the whole weekend." }
+      ]
+    },
+    {
+      "id": "a1-u05-l2",
+      "title": "Talking About the Weather",
+      "wordIds": [
+        "a1-0211", "a1-0212", "a1-0213", "a1-0214", "a1-0215",
+        "a1-0216", "a1-0217", "a1-0218", "a1-0219", "a1-0220"
+      ],
+      "grammarNote": "Weather verbs use impersonal 'es' (it): Es regnet (It is raining), Es schneit (It is snowing), Es ist warm/kühl. Notice das Wetter is neuter while die Sonne is feminine.",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Wie ist das Wetter heute? Regnet es?", "en": "How is the weather today? Is it raining?" },
+        { "speaker": "Max", "de": "Nein, heute scheint die Sonne, aber es ist kühl.", "en": "No, today the sun is shining, but it is cool." }
+      ]
+    },
+    {
+      "id": "a1-u05-l3",
+      "title": "Seasons & Everyday Clothing",
+      "wordIds": [
+        "a1-0221", "a1-0222", "a1-0223", "a1-0224", "a1-0225",
+        "a1-0226", "a1-0227", "a1-0228", "a1-0229", "a1-0230"
+      ],
+      "grammarNote": "ALL four seasons are masculine (der Frühling, der Sommer, der Herbst, der Winter) and use 'im': im Sommer, im Winter. Remember die Kleidung (-ung → feminine!).",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Im Herbst trage ich gern einen Pullover und eine Jacke.", "en": "In autumn I like wearing a sweater and a jacket." },
+        { "speaker": "Lukas", "de": "Und im Winter braucht man einen warmen Mantel.", "en": "And in winter you need a warm coat." }
+      ]
+    },
+    {
+      "id": "a1-u05-l4",
+      "title": "More Clothes, Fit & Accessories",
+      "wordIds": [
+        "a1-0231", "a1-0232", "a1-0233", "a1-0234", "a1-0235",
+        "a1-0236", "a1-0237", "a1-0238", "a1-0239", "a1-0240"
+      ],
+      "grammarNote": "tragen has a stem vowel change for du/er/sie: du trägst, er trägt (wears/carries). Also note: in German, die Brille (glasses) and die Hose (pants) are SINGULAR nouns!",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Sie trägt heute ein schönes Kleid und eine Sonnenbrille.", "en": "She is wearing a pretty dress and sunglasses today." },
+        { "speaker": "Max", "de": "Und bei Regen nehmen wir den Regenschirm mit.", "en": "And when it rains we take the umbrella along." }
+      ]
+    },
+    {
+      "id": "a1-u05-l5",
+      "title": "Colors & Describing Things",
+      "wordIds": [
+        "a1-0241", "a1-0242", "a1-0243", "a1-0244", "a1-0245",
+        "a1-0246", "a1-0247", "a1-0248", "a1-0249", "a1-0250"
+      ],
+      "grammarNote": "Colors after 'ist/sind' take no ending: Der Himmel ist blau. Notice the contrast pair schön (beautiful/nice) vs. schlecht (bad), and weiß (white) uses ß after the diphthong ei.",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Welche Farbe hat dein Mantel?", "en": "What color is your coat?" },
+        { "speaker": "Lukas", "de": "Er ist grau. Meine Schuhe sind braun.", "en": "It is gray. My shoes are brown." }
+      ]
+    }
+  ]
+}

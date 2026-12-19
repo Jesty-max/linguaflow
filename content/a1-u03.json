@@ -1,0 +1,624 @@
+{
+  "unit": "a1-u03",
+  "title": "Everyday Actions, Places & Getting Around",
+  "grammarFocus": "Common present-tense verbs, locations (in/nach/zu), time words",
+  "words": [
+    {
+      "id": "a1-0101",
+      "de": "gehen",
+      "en": "to go / walk",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "movement"],
+      "exampleDe": "Wir gehen heute ins Café.",
+      "exampleEn": "We are going to the café today."
+    },
+    {
+      "id": "a1-0102",
+      "de": "fahren",
+      "en": "to drive / travel",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "movement"],
+      "exampleDe": "Ich fahre mit dem Zug.",
+      "exampleEn": "I travel by train."
+    },
+    {
+      "id": "a1-0103",
+      "de": "arbeiten",
+      "en": "to work",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "work"],
+      "exampleDe": "Sie arbeitet in Berlin.",
+      "exampleEn": "She works in Berlin."
+    },
+    {
+      "id": "a1-0104",
+      "de": "machen",
+      "en": "to do / make",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "core"],
+      "exampleDe": "Was machst du heute?",
+      "exampleEn": "What are you doing today?"
+    },
+    {
+      "id": "a1-0105",
+      "de": "lesen",
+      "en": "to read",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "study"],
+      "exampleDe": "Ich lese gern ein Buch.",
+      "exampleEn": "I like reading a book."
+    },
+    {
+      "id": "a1-0106",
+      "de": "schreiben",
+      "en": "to write",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "study"],
+      "exampleDe": "Er schreibt eine Nachricht.",
+      "exampleEn": "He writes a message."
+    },
+    {
+      "id": "a1-0107",
+      "de": "schlafen",
+      "en": "to sleep",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "daily"],
+      "exampleDe": "Das Kind schläft acht Stunden.",
+      "exampleEn": "The child sleeps eight hours."
+    },
+    {
+      "id": "a1-0108",
+      "de": "suchen",
+      "en": "to search / look for",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "daily"],
+      "exampleDe": "Ich suche den Bahnhof.",
+      "exampleEn": "I am looking for the train station."
+    },
+    {
+      "id": "a1-0109",
+      "de": "finden",
+      "en": "to find",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "core"],
+      "exampleDe": "Ich finde die Straße nicht.",
+      "exampleEn": "I cannot find the street."
+    },
+    {
+      "id": "a1-0110",
+      "de": "brauchen",
+      "en": "to need",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "core"],
+      "exampleDe": "Wir brauchen ein Ticket.",
+      "exampleEn": "We need a ticket."
+    },
+    {
+      "id": "a1-0111",
+      "de": "Bahnhof",
+      "en": "train station",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Bahnhöfe",
+      "tags": ["places", "travel"],
+      "exampleDe": "Der Bahnhof ist nicht weit.",
+      "exampleEn": "The train station is not far."
+    },
+    {
+      "id": "a1-0112",
+      "de": "Flughafen",
+      "en": "airport",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Flughäfen",
+      "tags": ["places", "travel"],
+      "exampleDe": "Der Bus fährt zum Flughafen.",
+      "exampleEn": "The bus goes to the airport."
+    },
+    {
+      "id": "a1-0113",
+      "de": "Straße",
+      "en": "street",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Straßen",
+      "tags": ["places"],
+      "exampleDe": "Die Straße ist sehr lang.",
+      "exampleEn": "The street is very long."
+    },
+    {
+      "id": "a1-0114",
+      "de": "Schule",
+      "en": "school",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Schulen",
+      "tags": ["places", "study"],
+      "exampleDe": "Die Schule beginnt um acht Uhr.",
+      "exampleEn": "School starts at eight o'clock."
+    },
+    {
+      "id": "a1-0115",
+      "de": "Büro",
+      "en": "office",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Büros",
+      "tags": ["places", "work"],
+      "exampleDe": "Mein Büro ist in der Stadt.",
+      "exampleEn": "My office is in the city."
+    },
+    {
+      "id": "a1-0116",
+      "de": "Supermarkt",
+      "en": "supermarket",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Supermärkte",
+      "tags": ["places", "shopping"],
+      "exampleDe": "Der Supermarkt ist bis neun offen.",
+      "exampleEn": "The supermarket is open until nine."
+    },
+    {
+      "id": "a1-0117",
+      "de": "Zug",
+      "en": "train",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Züge",
+      "tags": ["travel"],
+      "exampleDe": "Der Zug nach München kommt gleich.",
+      "exampleEn": "The train to Munich is coming soon."
+    },
+    {
+      "id": "a1-0118",
+      "de": "Bus",
+      "en": "bus",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Busse",
+      "tags": ["travel"],
+      "exampleDe": "Ich nehme heute den Bus.",
+      "exampleEn": "I am taking the bus today."
+    },
+    {
+      "id": "a1-0119",
+      "de": "Auto",
+      "en": "car",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Autos",
+      "tags": ["travel"],
+      "exampleDe": "Das Auto ist neu.",
+      "exampleEn": "The car is new."
+    },
+    {
+      "id": "a1-0120",
+      "de": "Ticket",
+      "en": "ticket",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Tickets",
+      "tags": ["travel"],
+      "exampleDe": "Das Ticket kostet fünf Euro.",
+      "exampleEn": "The ticket costs five euros."
+    },
+    {
+      "id": "a1-0121",
+      "de": "Buch",
+      "en": "book",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Bücher",
+      "tags": ["study", "objects"],
+      "exampleDe": "Das Buch ist sehr interessant.",
+      "exampleEn": "The book is very interesting."
+    },
+    {
+      "id": "a1-0122",
+      "de": "Handy",
+      "en": "mobile phone",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Handys",
+      "tags": ["objects", "daily"],
+      "exampleDe": "Wo ist mein Handy?",
+      "exampleEn": "Where is my mobile phone?"
+    },
+    {
+      "id": "a1-0123",
+      "de": "Schlüssel",
+      "en": "key",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Schlüssel",
+      "tags": ["objects", "home"],
+      "exampleDe": "Ich finde meinen Schlüssel nicht.",
+      "exampleEn": "I cannot find my key."
+    },
+    {
+      "id": "a1-0124",
+      "de": "Tasche",
+      "en": "bag",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Taschen",
+      "tags": ["objects"],
+      "exampleDe": "Meine Tasche ist schwer.",
+      "exampleEn": "My bag is heavy."
+    },
+    {
+      "id": "a1-0125",
+      "de": "Zimmer",
+      "en": "room",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Zimmer",
+      "tags": ["home"],
+      "exampleDe": "Das Zimmer ist hell und ruhig.",
+      "exampleEn": "The room is bright and quiet."
+    },
+    {
+      "id": "a1-0126",
+      "de": "Arbeit",
+      "en": "work / job",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Arbeiten",
+      "tags": ["work"],
+      "exampleDe": "Die Arbeit macht Spaß.",
+      "exampleEn": "The work is fun."
+    },
+    {
+      "id": "a1-0127",
+      "de": "Zeit",
+      "en": "time",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Zeiten",
+      "tags": ["time"],
+      "exampleDe": "Ich habe heute keine Zeit.",
+      "exampleEn": "I have no time today."
+    },
+    {
+      "id": "a1-0128",
+      "de": "Uhr",
+      "en": "clock / watch / o'clock",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Uhren",
+      "tags": ["time", "objects"],
+      "exampleDe": "Die Uhr zeigt neun Uhr.",
+      "exampleEn": "The clock shows nine o'clock."
+    },
+    {
+      "id": "a1-0129",
+      "de": "Stunde",
+      "en": "hour",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Stunden",
+      "tags": ["time"],
+      "exampleDe": "Wir warten eine Stunde.",
+      "exampleEn": "We wait for one hour."
+    },
+    {
+      "id": "a1-0130",
+      "de": "Woche",
+      "en": "week",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Wochen",
+      "tags": ["time"],
+      "exampleDe": "Nächste Woche fahre ich nach Wien.",
+      "exampleEn": "Next week I am traveling to Vienna."
+    },
+    {
+      "id": "a1-0131",
+      "de": "heute",
+      "en": "today",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["time"],
+      "exampleDe": "Heute lerne ich Deutsch.",
+      "exampleEn": "Today I am learning German."
+    },
+    {
+      "id": "a1-0132",
+      "de": "morgen",
+      "en": "tomorrow",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["time"],
+      "exampleDe": "Morgen fahren wir nach Hamburg.",
+      "exampleEn": "Tomorrow we are traveling to Hamburg."
+    },
+    {
+      "id": "a1-0133",
+      "de": "jetzt",
+      "en": "now",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["time"],
+      "exampleDe": "Ich gehe jetzt nach Hause.",
+      "exampleEn": "I am going home now."
+    },
+    {
+      "id": "a1-0134",
+      "de": "immer",
+      "en": "always",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["time"],
+      "exampleDe": "Sie trinkt immer Tee.",
+      "exampleEn": "She always drinks tea."
+    },
+    {
+      "id": "a1-0135",
+      "de": "oft",
+      "en": "often",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["time"],
+      "exampleDe": "Wir gehen oft ins Café.",
+      "exampleEn": "We often go to the café."
+    },
+    {
+      "id": "a1-0136",
+      "de": "hier",
+      "en": "here",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["location"],
+      "exampleDe": "Hier ist der Bahnhof.",
+      "exampleEn": "Here is the train station."
+    },
+    {
+      "id": "a1-0137",
+      "de": "dort",
+      "en": "there",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["location"],
+      "exampleDe": "Dort ist das Büro.",
+      "exampleEn": "There is the office."
+    },
+    {
+      "id": "a1-0138",
+      "de": "links",
+      "en": "left",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["direction"],
+      "exampleDe": "Gehen Sie hier links.",
+      "exampleEn": "Go left here."
+    },
+    {
+      "id": "a1-0139",
+      "de": "rechts",
+      "en": "right",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["direction"],
+      "exampleDe": "Der Supermarkt ist rechts.",
+      "exampleEn": "The supermarket is on the right."
+    },
+    {
+      "id": "a1-0140",
+      "de": "geradeaus",
+      "en": "straight ahead",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["direction"],
+      "exampleDe": "Gehen Sie immer geradeaus.",
+      "exampleEn": "Keep going straight ahead."
+    },
+    {
+      "id": "a1-0141",
+      "de": "neu",
+      "en": "new",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Mein Handy ist neu.",
+      "exampleEn": "My mobile phone is new."
+    },
+    {
+      "id": "a1-0142",
+      "de": "alt",
+      "en": "old",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Die Stadt ist sehr alt.",
+      "exampleEn": "The city is very old."
+    },
+    {
+      "id": "a1-0143",
+      "de": "schnell",
+      "en": "fast / quick",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Der Zug ist sehr schnell.",
+      "exampleEn": "The train is very fast."
+    },
+    {
+      "id": "a1-0144",
+      "de": "weit",
+      "en": "far",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "direction"],
+      "exampleDe": "Ist der Flughafen weit?",
+      "exampleEn": "Is the airport far?"
+    },
+    {
+      "id": "a1-0145",
+      "de": "wichtig",
+      "en": "important",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Das Wort ist sehr wichtig.",
+      "exampleEn": "The word is very important."
+    },
+    {
+      "id": "a1-0146",
+      "de": "in",
+      "en": "in / into",
+      "pos": "prep",
+      "article": null,
+      "plural": null,
+      "tags": ["preposition"],
+      "exampleDe": "Ich wohne in München.",
+      "exampleEn": "I live in Munich."
+    },
+    {
+      "id": "a1-0147",
+      "de": "nach",
+      "en": "to (cities/countries) / after",
+      "pos": "prep",
+      "article": null,
+      "plural": null,
+      "tags": ["preposition"],
+      "exampleDe": "Der Zug fährt nach Köln.",
+      "exampleEn": "The train goes to Cologne."
+    },
+    {
+      "id": "a1-0148",
+      "de": "zu",
+      "en": "to (places/people)",
+      "pos": "prep",
+      "article": null,
+      "plural": null,
+      "tags": ["preposition"],
+      "exampleDe": "Ich gehe zu Fuß zur Schule.",
+      "exampleEn": "I walk on foot to school."
+    },
+    {
+      "id": "a1-0149",
+      "de": "wann",
+      "en": "when",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["question"],
+      "exampleDe": "Wann fährt der Bus?",
+      "exampleEn": "When does the bus leave?"
+    },
+    {
+      "id": "a1-0150",
+      "de": "warum",
+      "en": "why",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["question"],
+      "exampleDe": "Warum lernst du Deutsch?",
+      "exampleEn": "Why are you learning German?"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u03-l1",
+      "title": "Daily Verbs & Routines",
+      "wordIds": [
+        "a1-0101", "a1-0102", "a1-0103", "a1-0104", "a1-0105",
+        "a1-0106", "a1-0107", "a1-0108", "a1-0109", "a1-0110"
+      ],
+      "grammarNote": "Some common verbs change their stem vowel for du and er/sie: fahren → du fährst, er fährt; lesen → du liest, er liest; schlafen → du schläfst, er schläft. For regular verbs like arbeiten, add -et for er/sie: sie arbeitet.",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Was machst du heute?", "en": "What are you doing today?" },
+        { "speaker": "Lukas", "de": "Ich arbeite bis fünf Uhr, dann lese ich ein Buch.", "en": "I work until five o'clock, then I read a book." }
+      ]
+    },
+    {
+      "id": "a1-u03-l2",
+      "title": "Places & Transport",
+      "wordIds": [
+        "a1-0111", "a1-0112", "a1-0113", "a1-0114", "a1-0115",
+        "a1-0116", "a1-0117", "a1-0118", "a1-0119", "a1-0120"
+      ],
+      "grammarNote": "Notice that many vehicles and transit nouns are masculine (der Zug, der Bus, der Bahnhof, der Flughafen) while das Auto and das Ticket are neuter. Say mit dem Zug (by train) or mit dem Bus (by bus).",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Fährst du mit dem Bus oder mit dem Zug?", "en": "Are you going by bus or by train?" },
+        { "speaker": "Max", "de": "Ich nehme den Zug zum Flughafen.", "en": "I am taking the train to the airport." }
+      ]
+    },
+    {
+      "id": "a1-u03-l3",
+      "title": "Everyday Objects & Time Units",
+      "wordIds": [
+        "a1-0121", "a1-0122", "a1-0123", "a1-0124", "a1-0125",
+        "a1-0126", "a1-0127", "a1-0128", "a1-0129", "a1-0130"
+      ],
+      "grammarNote": "Notice lowercase morgen (tomorrow) vs. capitalized der Morgen (the morning)! Many short feminine nouns end in -e: die Tasche, die Stunde, die Woche, die Straße, die Schule.",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Wo ist mein Schlüssel? Ist er in der Tasche?", "en": "Where is my key? Is it in the bag?" },
+        { "speaker": "Lukas", "de": "Ja! Und dein Handy liegt hier auf dem Tisch.", "en": "Yes! And your phone is lying here on the table." }
+      ]
+    },
+    {
+      "id": "a1-u03-l4",
+      "title": "Time & Directions",
+      "wordIds": [
+        "a1-0131", "a1-0132", "a1-0133", "a1-0134", "a1-0135",
+        "a1-0136", "a1-0137", "a1-0138", "a1-0139", "a1-0140"
+      ],
+      "grammarNote": "German uses Verb-Second (V2) word order: if you put a time word like Heute or Morgen first, the verb STILL stays in position 2! Heute lerne ich Deutsch (Today learn I German).",
+      "dialogue": [
+        { "speaker": "Passant", "de": "Entschuldigung, wo ist der Bahnhof?", "en": "Excuse me, where is the train station?" },
+        { "speaker": "Sofia", "de": "Gehen Sie geradeaus und dann links.", "en": "Go straight ahead and then left." }
+      ]
+    },
+    {
+      "id": "a1-u03-l5",
+      "title": "Prepositions & Question Words",
+      "wordIds": [
+        "a1-0141", "a1-0142", "a1-0143", "a1-0144", "a1-0145",
+        "a1-0146", "a1-0147", "a1-0148", "a1-0149", "a1-0150"
+      ],
+      "grammarNote": "Use nach for cities and countries without articles (nach Berlin, nach Österreich). Use zu for local places (zum Bahnhof = zu dem Bahnhof, zur Schule = zu der Schule).",
+      "dialogue": [
+        { "speaker": "Max", "de": "Wann fährt der Zug nach Wien?", "en": "When does the train to Vienna leave?" },
+        { "speaker": "Anna", "de": "In zehn Minuten! Warum fragst du?", "en": "In ten minutes! Why do you ask?" }
+      ]
+    }
+  ]
+}

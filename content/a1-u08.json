@@ -1,0 +1,136 @@
+{
+  "unit": "a1-u08",
+  "title": "Shopping, Groceries & Quantities",
+  "grammarFocus": "Accusative case (der→den, ein→einen), accusative prepositions (für, durch, gegen), food nouns",
+  "words": [
+    { "id": "a1-0367", "de": "Obst", "en": "fruit", "pos": "noun", "article": "das", "plural": "Obstsorten", "tags": ["food", "shopping"], "exampleDe": "Wir kaufen frisches Obst.", "exampleEn": "We are buying fresh fruit." },
+    { "id": "a1-0368", "de": "Gemüse", "en": "vegetables", "pos": "noun", "article": "das", "plural": "Gemüse", "tags": ["food", "shopping"], "exampleDe": "Gemüse ist sehr gesund.", "exampleEn": "Vegetables are very healthy." },
+    { "id": "a1-0369", "de": "Banane", "en": "banana", "pos": "noun", "article": "die", "plural": "Bananen", "tags": ["food"], "exampleDe": "Ich esse eine Banane zum Frühstück.", "exampleEn": "I eat a banana for breakfast." },
+    { "id": "a1-0370", "de": "Tomate", "en": "tomato", "pos": "noun", "article": "die", "plural": "Tomaten", "tags": ["food"], "exampleDe": "Die Tomaten sind schön rot.", "exampleEn": "The tomatoes are nicely red." },
+    { "id": "a1-0371", "de": "Kartoffel", "en": "potato", "pos": "noun", "article": "die", "plural": "Kartoffeln", "tags": ["food"], "exampleDe": "Wir kochen heute Kartoffeln.", "exampleEn": "Today we are cooking potatoes." },
+    { "id": "a1-0372", "de": "Zwiebel", "en": "onion", "pos": "noun", "article": "die", "plural": "Zwiebeln", "tags": ["food"], "exampleDe": "Für die Suppe brauche ich eine Zwiebel.", "exampleEn": "For the soup I need an onion." },
+    { "id": "a1-0373", "de": "Fleisch", "en": "meat", "pos": "noun", "article": "das", "plural": "Fleischsorten", "tags": ["food"], "exampleDe": "Er isst kein Fleisch.", "exampleEn": "He eats no meat." },
+    { "id": "a1-0374", "de": "Fisch", "en": "fish", "pos": "noun", "article": "der", "plural": "Fische", "tags": ["food"], "exampleDe": "Am Freitag essen wir Fisch.", "exampleEn": "On Friday we eat fish." },
+    { "id": "a1-0375", "de": "Ei", "en": "egg", "pos": "noun", "article": "das", "plural": "Eier", "tags": ["food"], "exampleDe": "Möchtest du ein Ei?", "exampleEn": "Would you like an egg?" },
+    { "id": "a1-0376", "de": "Butter", "en": "butter", "pos": "noun", "article": "die", "plural": "Buttersorten", "tags": ["food"], "exampleDe": "Gib mir bitte die Butter.", "exampleEn": "Please pass me the butter." },
+    { "id": "a1-0377", "de": "Salz", "en": "salt", "pos": "noun", "article": "das", "plural": "Salze", "tags": ["food"], "exampleDe": "Die Suppe braucht etwas Salz.", "exampleEn": "The soup needs a little salt." },
+    { "id": "a1-0378", "de": "Pfeffer", "en": "pepper", "pos": "noun", "article": "der", "plural": "Pfeffer", "tags": ["food"], "exampleDe": "Salz und Pfeffer stehen auf dem Tisch.", "exampleEn": "Salt and pepper are on the table." },
+    { "id": "a1-0379", "de": "Reis", "en": "rice", "pos": "noun", "article": "der", "plural": "Reissorten", "tags": ["food"], "exampleDe": "Wir essen Reis mit Gemüse.", "exampleEn": "We eat rice with vegetables." },
+    { "id": "a1-0380", "de": "Nudel", "en": "noodle / pasta", "pos": "noun", "article": "die", "plural": "Nudeln", "tags": ["food"], "exampleDe": "Kinder essen sehr gern Nudeln.", "exampleEn": "Children really like eating pasta." },
+    { "id": "a1-0381", "de": "Suppe", "en": "soup", "pos": "noun", "article": "die", "plural": "Suppen", "tags": ["food"], "exampleDe": "Die Suppe ist schön warm.", "exampleEn": "The soup is nice and warm." },
+    { "id": "a1-0382", "de": "Salat", "en": "salad / lettuce", "pos": "noun", "article": "der", "plural": "Salate", "tags": ["food"], "exampleDe": "Ich bestelle einen großen Salat.", "exampleEn": "I am ordering a large salad." },
+    { "id": "a1-0383", "de": "Schokolade", "en": "chocolate", "pos": "noun", "article": "die", "plural": "Schokoladen", "tags": ["food"], "exampleDe": "Kaufst du Schokolade?", "exampleEn": "Are you buying chocolate?" },
+    { "id": "a1-0384", "de": "Flasche", "en": "bottle", "pos": "noun", "article": "die", "plural": "Flaschen", "tags": ["shopping", "cafe"], "exampleDe": "Ich kaufe eine Flasche Wasser.", "exampleEn": "I am buying a bottle of water." },
+    { "id": "a1-0385", "de": "Packung", "en": "pack / package", "pos": "noun", "article": "die", "plural": "Packungen", "tags": ["shopping"], "exampleDe": "Wir brauchen eine Packung Tee.", "exampleEn": "We need a pack of tea." },
+    { "id": "a1-0386", "de": "Dose", "en": "can / tin", "pos": "noun", "article": "die", "plural": "Dosen", "tags": ["shopping"], "exampleDe": "Hier ist eine Dose Tomaten.", "exampleEn": "Here is a can of tomatoes." },
+    { "id": "a1-0387", "de": "Kilo", "en": "kilogram", "pos": "noun", "article": "das", "plural": "Kilos", "tags": ["quantity", "shopping"], "exampleDe": "Ich möchte ein Kilo Äpfel.", "exampleEn": "I would like a kilo of apples." },
+    { "id": "a1-0388", "de": "Gramm", "en": "gram", "pos": "noun", "article": "das", "plural": "Gramm", "tags": ["quantity", "shopping"], "exampleDe": "Ich nehme zweihundert Gramm Käse.", "exampleEn": "I will take two hundred grams of cheese." },
+    { "id": "a1-0389", "de": "Liter", "en": "liter", "pos": "noun", "article": "der", "plural": "Liter", "tags": ["quantity", "shopping"], "exampleDe": "Wir brauchen einen Liter Milch.", "exampleEn": "We need one liter of milk." },
+    { "id": "a1-0390", "de": "Stück", "en": "piece", "pos": "noun", "article": "das", "plural": "Stücke", "tags": ["quantity"], "exampleDe": "Ein Stück Kuchen, bitte!", "exampleEn": "One piece of cake, please!" },
+    { "id": "a1-0391", "de": "Markt", "en": "market", "pos": "noun", "article": "der", "plural": "Märkte", "tags": ["places", "shopping"], "exampleDe": "Am Samstag gehen wir auf den Markt.", "exampleEn": "On Saturday we go to the market." },
+    { "id": "a1-0392", "de": "Bäckerei", "en": "bakery", "pos": "noun", "article": "die", "plural": "Bäckereien", "tags": ["places", "shopping"], "exampleDe": "In der Bäckerei gibt es frisches Brot.", "exampleEn": "In the bakery there is fresh bread." },
+    { "id": "a1-0393", "de": "Laden", "en": "shop / store", "pos": "noun", "article": "der", "plural": "Läden", "tags": ["places", "shopping"], "exampleDe": "Der Laden schließt um acht Uhr.", "exampleEn": "The shop closes at eight o'clock." },
+    { "id": "a1-0394", "de": "Kasse", "en": "cash register / checkout", "pos": "noun", "article": "die", "plural": "Kassen", "tags": ["shopping"], "exampleDe": "Die Kasse ist dort vorn.", "exampleEn": "The checkout is up ahead there." },
+    { "id": "a1-0395", "de": "Tüte", "en": "shopping bag", "pos": "noun", "article": "die", "plural": "Tüten", "tags": ["shopping"], "exampleDe": "Brauchen Sie eine Tüte?", "exampleEn": "Do you need a bag?" },
+    { "id": "a1-0396", "de": "Kunde", "en": "customer (male)", "pos": "noun", "article": "der", "plural": "Kunden", "tags": ["shopping", "people"], "exampleDe": "Der Kunde bezahlt bar.", "exampleEn": "The customer pays in cash." },
+    { "id": "a1-0397", "de": "Kundin", "en": "customer (female)", "pos": "noun", "article": "die", "plural": "Kundinnen", "tags": ["shopping", "people"], "exampleDe": "Die Kundin sucht frisches Obst.", "exampleEn": "The customer is looking for fresh fruit." },
+    { "id": "a1-0398", "de": "Verkäufer", "en": "salesperson (male)", "pos": "noun", "article": "der", "plural": "Verkäufer", "tags": ["shopping", "work"], "exampleDe": "Der Verkäufer hilft uns gern.", "exampleEn": "The salesperson gladly helps us." },
+    { "id": "a1-0399", "de": "Karte", "en": "card / menu", "pos": "noun", "article": "die", "plural": "Karten", "tags": ["shopping", "cafe"], "exampleDe": "Kann ich mit Karte bezahlen?", "exampleEn": "Can I pay by card?" },
+    { "id": "a1-0400", "de": "Einkaufsliste", "en": "shopping list", "pos": "noun", "article": "die", "plural": "Einkaufslisten", "tags": ["shopping"], "exampleDe": "Ich schreibe eine Einkaufsliste.", "exampleEn": "I am writing a shopping list." },
+    { "id": "a1-0401", "de": "Angebot", "en": "offer / special deal", "pos": "noun", "article": "das", "plural": "Angebote", "tags": ["shopping"], "exampleDe": "Äpfel sind heute im Angebot.", "exampleEn": "Apples are on special offer today." },
+    { "id": "a1-0402", "de": "Quittung", "en": "receipt", "pos": "noun", "article": "die", "plural": "Quittungen", "tags": ["shopping"], "exampleDe": "Möchten Sie eine Quittung?", "exampleEn": "Would you like a receipt?" },
+    { "id": "a1-0403", "de": "verkaufen", "en": "to sell", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "shopping"], "exampleDe": "Dieser Laden verkauft Bücher.", "exampleEn": "This shop sells books." },
+    { "id": "a1-0404", "de": "geben", "en": "to give", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "core"], "exampleDe": "Es gibt heute frischen Fisch.", "exampleEn": "There is fresh fish today." },
+    { "id": "a1-0405", "de": "zeigen", "en": "to show", "pos": "verb", "article": null, "plural": null, "tags": ["verb"], "exampleDe": "Können Sie mir das zeigen?", "exampleEn": "Can you show me that?" },
+    { "id": "a1-0406", "de": "wünschen", "en": "to wish / want", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "politeness"], "exampleDe": "Was wünschen Sie, bitte?", "exampleEn": "What would you like, please?" },
+    { "id": "a1-0407", "de": "probieren", "en": "to try / taste", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "food"], "exampleDe": "Möchten Sie den Käse probieren?", "exampleEn": "Would you like to taste the cheese?" },
+    { "id": "a1-0408", "de": "für", "en": "for", "pos": "prep", "article": null, "plural": null, "tags": ["preposition", "accusative"], "exampleDe": "Das Geschenk ist für meinen Freund.", "exampleEn": "The gift is for my friend." },
+    { "id": "a1-0409", "de": "durch", "en": "through", "pos": "prep", "article": null, "plural": null, "tags": ["preposition", "accusative"], "exampleDe": "Wir gehen durch den Park.", "exampleEn": "We walk through the park." },
+    { "id": "a1-0410", "de": "gegen", "en": "against / around", "pos": "prep", "article": null, "plural": null, "tags": ["preposition", "accusative"], "exampleDe": "Ich komme gegen acht Uhr.", "exampleEn": "I will arrive around eight o'clock." },
+    { "id": "a1-0411", "de": "um", "en": "at (time) / around", "pos": "prep", "article": null, "plural": null, "tags": ["preposition", "accusative"], "exampleDe": "Der Markt öffnet um sieben Uhr.", "exampleEn": "The market opens at seven o'clock." },
+    { "id": "a1-0412", "de": "bar", "en": "in cash", "pos": "adv", "article": null, "plural": null, "tags": ["shopping"], "exampleDe": "Ich bezahle heute bar.", "exampleEn": "I am paying in cash today." },
+    { "id": "a1-0413", "de": "etwas", "en": "something / a little", "pos": "pron", "article": null, "plural": null, "tags": ["quantity"], "exampleDe": "Möchtest du etwas trinken?", "exampleEn": "Would you like something to drink?" },
+    { "id": "a1-0414", "de": "nichts", "en": "nothing", "pos": "pron", "article": null, "plural": null, "tags": ["negation"], "exampleDe": "Heute kaufe ich nichts.", "exampleEn": "Today I am buying nothing." },
+    { "id": "a1-0415", "de": "alles", "en": "everything / all", "pos": "pron", "article": null, "plural": null, "tags": ["quantity"], "exampleDe": "Ist das alles, bitte?", "exampleEn": "Is that everything, please?" },
+    { "id": "a1-0416", "de": "mehr", "en": "more", "pos": "adv", "article": null, "plural": null, "tags": ["quantity"], "exampleDe": "Wir haben keine Milch mehr.", "exampleEn": "We have no more milk." },
+    { "id": "a1-0417", "de": "wenig", "en": "little / few", "pos": "adj", "article": null, "plural": null, "tags": ["quantity"], "exampleDe": "Ich habe nur wenig Zeit.", "exampleEn": "I have only a little time." },
+    { "id": "a1-0418", "de": "genug", "en": "enough", "pos": "adv", "article": null, "plural": null, "tags": ["quantity"], "exampleDe": "Haben wir genug Brot?", "exampleEn": "Do we have enough bread?" },
+    { "id": "a1-0419", "de": "lecker", "en": "delicious", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "food"], "exampleDe": "Die Nudeln sind sehr lecker!", "exampleEn": "The pasta is very delicious!" },
+    { "id": "a1-0420", "de": "süß", "en": "sweet", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "food"], "exampleDe": "Der Kuchen ist mir zu süß.", "exampleEn": "The cake is too sweet for me." },
+    { "id": "a1-0421", "de": "sauer", "en": "sour", "pos": "adj", "article": null, "plural": null, "tags": ["adjective", "food"], "exampleDe": "Die Milch ist leider sauer.", "exampleEn": "The milk is unfortunately sour." },
+    { "id": "a1-0422", "de": "voll", "en": "full", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Der Supermarkt ist heute voll.", "exampleEn": "The supermarket is crowded today." },
+    { "id": "a1-0423", "de": "leer", "en": "empty", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Die Flasche ist schon leer.", "exampleEn": "The bottle is already empty." },
+    { "id": "a1-0424", "de": "offen", "en": "open", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Die Bäckerei ist sonntags offen.", "exampleEn": "The bakery is open on Sundays." },
+    { "id": "a1-0425", "de": "geschlossen", "en": "closed", "pos": "adj", "article": null, "plural": null, "tags": ["adjective"], "exampleDe": "Am Montag ist der Laden geschlossen.", "exampleEn": "On Monday the shop is closed." },
+    { "id": "a1-0426", "de": "sonst", "en": "else / otherwise", "pos": "adv", "article": null, "plural": null, "tags": ["shopping"], "exampleDe": "Brauchen Sie sonst noch etwas?", "exampleEn": "Do you need anything else?" },
+    { "id": "a1-0427", "de": "zwanzig", "en": "twenty", "pos": "num", "article": null, "plural": null, "tags": ["number"], "exampleDe": "Das kostet zwanzig Euro.", "exampleEn": "That costs twenty euros." },
+    { "id": "a1-0428", "de": "fünfzig", "en": "fifty", "pos": "num", "article": null, "plural": null, "tags": ["number"], "exampleDe": "Ich zahle mit fünfzig Euro.", "exampleEn": "I am paying with fifty euros." },
+    { "id": "a1-0429", "de": "hundert", "en": "hundred", "pos": "num", "article": null, "plural": null, "tags": ["number"], "exampleDe": "Ein Kilo hat tausend Gramm, nicht hundert.", "exampleEn": "A kilo has a thousand grams, not a hundred." },
+    { "id": "a1-0430", "de": "wiegen", "en": "to weigh", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "shopping"], "exampleDe": "Der Verkäufer wiegt die Äpfel.", "exampleEn": "The salesperson weighs the apples." },
+    { "id": "a1-0431", "de": "zahlen", "en": "to pay", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "shopping"], "exampleDe": "Zahlen Sie bar oder mit Karte?", "exampleEn": "Are you paying cash or by card?" },
+    { "id": "a1-0432", "de": "sparen", "en": "to save (money)", "pos": "verb", "article": null, "plural": null, "tags": ["verb", "shopping"], "exampleDe": "Wir sparen Geld für den Urlaub.", "exampleEn": "We are saving money for vacation." },
+    { "id": "a1-0433", "de": "Cent", "en": "cent", "pos": "noun", "article": "der", "plural": "Cent", "tags": ["shopping"], "exampleDe": "Das Brötchen kostet fünfzig Cent.", "exampleEn": "The bread roll costs fifty cents." }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u08-l1",
+      "title": "Fruits, Vegetables & Basics",
+      "wordIds": ["a1-0367", "a1-0368", "a1-0369", "a1-0370", "a1-0371", "a1-0372", "a1-0373", "a1-0374", "a1-0375", "a1-0376", "a1-0377"],
+      "grammarNote": "Notice das Obst (fruit) and das Gemüse (vegetables) are uncountable singular nouns in German. Many individual produce words ending in -e are feminine: die Banane, die Tomate.",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Was kaufen wir für das Abendessen?", "en": "What are we buying for dinner?" },
+        { "speaker": "Lukas", "de": "Wir nehmen Kartoffeln, Tomaten und einen frischen Fisch.", "en": "We will take potatoes, tomatoes, and a fresh fish." }
+      ]
+    },
+    {
+      "id": "a1-u08-l2",
+      "title": "Pantry, Meals & Containers",
+      "wordIds": ["a1-0378", "a1-0379", "a1-0380", "a1-0381", "a1-0382", "a1-0383", "a1-0384", "a1-0385", "a1-0386", "a1-0387", "a1-0388"],
+      "grammarNote": "Quantities do not add 'of' in German: eine Flasche Wasser (a bottle of water), ein Kilo Äpfel (a kilo of apples), zweihundert Gramm Käse.",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Ich möchte eine Packung Nudeln und eine Dose Tomaten.", "en": "I would like a pack of pasta and a can of tomatoes." },
+        { "speaker": "Max", "de": "Und ich hole noch eine Flasche Wasser.", "en": "And I will also grab a bottle of water." }
+      ]
+    },
+    {
+      "id": "a1-u08-l3",
+      "title": "At the Market & Bakery",
+      "wordIds": ["a1-0389", "a1-0390", "a1-0391", "a1-0392", "a1-0393", "a1-0394", "a1-0395", "a1-0396", "a1-0397", "a1-0398", "a1-0399"],
+      "grammarNote": "In the Accusative case (direct object), ONLY masculine nouns change: der Laden → Ich suche den Laden; ein Liter → Wir brauchen einen Liter Milch. Feminine (die) and neuter (das) stay identical!",
+      "dialogue": [
+        { "speaker": "Verkäufer", "de": "Guten Tag! Brauchen Sie eine Tüte?", "en": "Hello! Do you need a bag?" },
+        { "speaker": "Kundin", "de": "Nein danke, ich habe meine Tasche. Kann ich mit Karte zahlen?", "en": "No thanks, I have my bag. Can I pay by card?" }
+      ]
+    },
+    {
+      "id": "a1-u08-l4",
+      "title": "Accusative Prepositions & Deals",
+      "wordIds": ["a1-0400", "a1-0401", "a1-0402", "a1-0403", "a1-0404", "a1-0405", "a1-0406", "a1-0407", "a1-0408", "a1-0409", "a1-0410"],
+      "grammarNote": "The prepositions für (for), durch (through), gegen (against), ohne (without), and um (around) ALWAYS take Accusative: für meinen Freund, durch den Park.",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Das Geschenk ist für meinen Bruder.", "en": "The gift is for my brother." },
+        { "speaker": "Lukas", "de": "Super! Gehen wir danach noch durch den Markt?", "en": "Great! Shall we walk through the market afterward?" }
+      ]
+    },
+    {
+      "id": "a1-u08-l5",
+      "title": "Quantities & Describing Food",
+      "wordIds": ["a1-0411", "a1-0412", "a1-0413", "a1-0414", "a1-0415", "a1-0416", "a1-0417", "a1-0418", "a1-0419", "a1-0420", "a1-0421"],
+      "grammarNote": "Use 'es gibt' (there is/are) + Accusative: Es gibt heute einen frischen Salat. Notice etwas (something) vs. nichts (nothing) vs. alles (everything).",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Wie schmeckt die Suppe?", "en": "How does the soup taste?" },
+        { "speaker": "Max", "de": "Sehr lecker, und gar nicht zu salzig!", "en": "Very delicious, and not too salty at all!" }
+      ]
+    },
+    {
+      "id": "a1-u08-l6",
+      "title": "At the Checkout & Numbers",
+      "wordIds": ["a1-0422", "a1-0423", "a1-0424", "a1-0425", "a1-0426", "a1-0427", "a1-0428", "a1-0429", "a1-0430", "a1-0431", "a1-0432", "a1-0433"],
+      "grammarNote": "At checkout you will always hear: 'Brauchen Sie sonst noch etwas?' (Do you need anything else?) and 'Bar oder mit Karte?' (Cash or card?).",
+      "dialogue": [
+        { "speaker": "Kassiererin", "de": "Das macht zwanzig Euro und fünfzig Cent. Möchten Sie eine Quittung?", "en": "That comes to twenty euros and fifty cents. Would you like a receipt?" },
+        { "speaker": "Anna", "de": "Ja, bitte. Ich zahle bar.", "en": "Yes, please. I am paying in cash." }
+      ]
+    }
+  ]
+}

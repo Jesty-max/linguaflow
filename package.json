@@ -1,0 +1,12 @@
+{
+  "name": "linguaflow",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first German learning PWA (A1-B1)",
+  "scripts": {
+    "validate": "node tools/validate.js",
+    "enrich": "node tools/enrich.js",
+    "test": "node --test"
+  }
+}

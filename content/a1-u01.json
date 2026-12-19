@@ -1,0 +1,624 @@
+{
+  "unit": "a1-u01",
+  "title": "Greetings & Introductions",
+  "grammarFocus": "sein (present), personal pronouns, polite Sie vs. du",
+  "words": [
+    {
+      "id": "a1-0001",
+      "de": "Hallo",
+      "en": "hello",
+      "pos": "interj",
+      "article": null,
+      "plural": null,
+      "tags": ["greeting"],
+      "exampleDe": "Hallo, ich bin Anna.",
+      "exampleEn": "Hello, I am Anna."
+    },
+    {
+      "id": "a1-0002",
+      "de": "Guten Morgen",
+      "en": "good morning",
+      "pos": "phrase",
+      "article": null,
+      "plural": null,
+      "tags": ["greeting"],
+      "exampleDe": "Guten Morgen, Frau Weber!",
+      "exampleEn": "Good morning, Ms. Weber!"
+    },
+    {
+      "id": "a1-0003",
+      "de": "Guten Tag",
+      "en": "good day / hello",
+      "pos": "phrase",
+      "article": null,
+      "plural": null,
+      "tags": ["greeting", "formal"],
+      "exampleDe": "Guten Tag, Herr Müller!",
+      "exampleEn": "Hello, Mr. Müller!"
+    },
+    {
+      "id": "a1-0004",
+      "de": "Guten Abend",
+      "en": "good evening",
+      "pos": "phrase",
+      "article": null,
+      "plural": null,
+      "tags": ["greeting"],
+      "exampleDe": "Guten Abend, Lukas!",
+      "exampleEn": "Good evening, Lukas!"
+    },
+    {
+      "id": "a1-0005",
+      "de": "Gute Nacht",
+      "en": "good night",
+      "pos": "phrase",
+      "article": null,
+      "plural": null,
+      "tags": ["farewell"],
+      "exampleDe": "Gute Nacht, bis morgen!",
+      "exampleEn": "Good night, see you tomorrow!"
+    },
+    {
+      "id": "a1-0006",
+      "de": "Tschüss",
+      "en": "bye",
+      "pos": "interj",
+      "article": null,
+      "plural": null,
+      "tags": ["farewell", "informal"],
+      "exampleDe": "Tschüss, Anna!",
+      "exampleEn": "Bye, Anna!"
+    },
+    {
+      "id": "a1-0007",
+      "de": "Auf Wiedersehen",
+      "en": "goodbye",
+      "pos": "phrase",
+      "article": null,
+      "plural": null,
+      "tags": ["farewell", "formal"],
+      "exampleDe": "Auf Wiedersehen, Frau Klein!",
+      "exampleEn": "Goodbye, Ms. Klein!"
+    },
+    {
+      "id": "a1-0008",
+      "de": "Morgen",
+      "en": "morning",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Morgen",
+      "tags": ["time"],
+      "exampleDe": "Der Morgen ist ruhig.",
+      "exampleEn": "The morning is quiet."
+    },
+    {
+      "id": "a1-0009",
+      "de": "Tag",
+      "en": "day",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Tage",
+      "tags": ["time"],
+      "exampleDe": "Der Tag ist gut.",
+      "exampleEn": "The day is good."
+    },
+    {
+      "id": "a1-0010",
+      "de": "Nacht",
+      "en": "night",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Nächte",
+      "tags": ["time"],
+      "exampleDe": "Die Nacht ist ruhig.",
+      "exampleEn": "The night is quiet."
+    },
+    {
+      "id": "a1-0011",
+      "de": "ja",
+      "en": "yes",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["essentials"],
+      "exampleDe": "Ja, ich spreche Deutsch.",
+      "exampleEn": "Yes, I speak German."
+    },
+    {
+      "id": "a1-0012",
+      "de": "nein",
+      "en": "no",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["essentials"],
+      "exampleDe": "Nein, ich wohne in Wien.",
+      "exampleEn": "No, I live in Vienna."
+    },
+    {
+      "id": "a1-0013",
+      "de": "bitte",
+      "en": "please / you're welcome",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["politeness"],
+      "exampleDe": "Sprechen Sie bitte langsam.",
+      "exampleEn": "Please speak slowly."
+    },
+    {
+      "id": "a1-0014",
+      "de": "danke",
+      "en": "thank you",
+      "pos": "interj",
+      "article": null,
+      "plural": null,
+      "tags": ["politeness"],
+      "exampleDe": "Danke, es geht mir gut!",
+      "exampleEn": "Thank you, I am doing well!"
+    },
+    {
+      "id": "a1-0015",
+      "de": "Entschuldigung",
+      "en": "excuse me / apology",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Entschuldigungen",
+      "tags": ["politeness"],
+      "exampleDe": "Entschuldigung, wie heißen Sie?",
+      "exampleEn": "Excuse me, what is your name?"
+    },
+    {
+      "id": "a1-0016",
+      "de": "gut",
+      "en": "good / well",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["essentials"],
+      "exampleDe": "Ich verstehe Sie gut.",
+      "exampleEn": "I understand you well."
+    },
+    {
+      "id": "a1-0017",
+      "de": "nicht",
+      "en": "not",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["grammar", "negation"],
+      "exampleDe": "Ich komme nicht aus Berlin.",
+      "exampleEn": "I do not come from Berlin."
+    },
+    {
+      "id": "a1-0018",
+      "de": "auch",
+      "en": "also / too",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["essentials"],
+      "exampleDe": "Ich lerne auch Deutsch.",
+      "exampleEn": "I am also learning German."
+    },
+    {
+      "id": "a1-0019",
+      "de": "langsam",
+      "en": "slow / slowly",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["essentials"],
+      "exampleDe": "Bitte sprechen Sie langsam.",
+      "exampleEn": "Please speak slowly."
+    },
+    {
+      "id": "a1-0020",
+      "de": "bis morgen",
+      "en": "see you tomorrow",
+      "pos": "phrase",
+      "article": null,
+      "plural": null,
+      "tags": ["farewell"],
+      "exampleDe": "Tschüss, Anna, bis morgen!",
+      "exampleEn": "Bye, Anna, see you tomorrow!"
+    },
+    {
+      "id": "a1-0021",
+      "de": "ich",
+      "en": "I",
+      "pos": "pron",
+      "article": null,
+      "plural": null,
+      "tags": ["pronoun"],
+      "exampleDe": "Ich bin Lukas.",
+      "exampleEn": "I am Lukas."
+    },
+    {
+      "id": "a1-0022",
+      "de": "du",
+      "en": "you (informal)",
+      "pos": "pron",
+      "article": null,
+      "plural": null,
+      "tags": ["pronoun", "informal"],
+      "exampleDe": "Woher kommst du?",
+      "exampleEn": "Where do you come from?"
+    },
+    {
+      "id": "a1-0023",
+      "de": "Sie",
+      "en": "you (formal)",
+      "pos": "pron",
+      "article": null,
+      "plural": null,
+      "tags": ["pronoun", "formal"],
+      "exampleDe": "Wie heißen Sie?",
+      "exampleEn": "What is your name?"
+    },
+    {
+      "id": "a1-0024",
+      "de": "er",
+      "en": "he",
+      "pos": "pron",
+      "article": null,
+      "plural": null,
+      "tags": ["pronoun"],
+      "exampleDe": "Er heißt Max.",
+      "exampleEn": "His name is Max."
+    },
+    {
+      "id": "a1-0025",
+      "de": "sie",
+      "en": "she / they",
+      "pos": "pron",
+      "article": null,
+      "plural": null,
+      "tags": ["pronoun"],
+      "exampleDe": "Sie wohnt in München.",
+      "exampleEn": "She lives in Munich."
+    },
+    {
+      "id": "a1-0026",
+      "de": "wir",
+      "en": "we",
+      "pos": "pron",
+      "article": null,
+      "plural": null,
+      "tags": ["pronoun"],
+      "exampleDe": "Wir lernen Deutsch.",
+      "exampleEn": "We are learning German."
+    },
+    {
+      "id": "a1-0027",
+      "de": "sein",
+      "en": "to be",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "core"],
+      "exampleDe": "Ich bin aus Deutschland.",
+      "exampleEn": "I am from Germany."
+    },
+    {
+      "id": "a1-0028",
+      "de": "heißen",
+      "en": "to be called",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "introductions"],
+      "exampleDe": "Ich heiße Sofia.",
+      "exampleEn": "My name is Sofia."
+    },
+    {
+      "id": "a1-0029",
+      "de": "kommen",
+      "en": "to come",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "origin"],
+      "exampleDe": "Ich komme aus Österreich.",
+      "exampleEn": "I come from Austria."
+    },
+    {
+      "id": "a1-0030",
+      "de": "wohnen",
+      "en": "to live (reside)",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "location"],
+      "exampleDe": "Wir wohnen in Hamburg.",
+      "exampleEn": "We live in Hamburg."
+    },
+    {
+      "id": "a1-0031",
+      "de": "wer",
+      "en": "who",
+      "pos": "pron",
+      "article": null,
+      "plural": null,
+      "tags": ["question"],
+      "exampleDe": "Wer bist du?",
+      "exampleEn": "Who are you?"
+    },
+    {
+      "id": "a1-0032",
+      "de": "wie",
+      "en": "how / what (name)",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["question"],
+      "exampleDe": "Wie heißt du?",
+      "exampleEn": "What is your name?"
+    },
+    {
+      "id": "a1-0033",
+      "de": "wo",
+      "en": "where",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["question"],
+      "exampleDe": "Wo wohnen Sie?",
+      "exampleEn": "Where do you live?"
+    },
+    {
+      "id": "a1-0034",
+      "de": "woher",
+      "en": "where from",
+      "pos": "adv",
+      "article": null,
+      "plural": null,
+      "tags": ["question"],
+      "exampleDe": "Woher kommen Sie?",
+      "exampleEn": "Where do you come from?"
+    },
+    {
+      "id": "a1-0035",
+      "de": "sprechen",
+      "en": "to speak",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "language"],
+      "exampleDe": "Sprechen Sie Deutsch?",
+      "exampleEn": "Do you speak German?"
+    },
+    {
+      "id": "a1-0036",
+      "de": "lernen",
+      "en": "to learn",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "study"],
+      "exampleDe": "Ich lerne Deutsch.",
+      "exampleEn": "I am learning German."
+    },
+    {
+      "id": "a1-0037",
+      "de": "verstehen",
+      "en": "to understand",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "study"],
+      "exampleDe": "Ich verstehe das nicht.",
+      "exampleEn": "I do not understand that."
+    },
+    {
+      "id": "a1-0038",
+      "de": "Sprache",
+      "en": "language",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Sprachen",
+      "tags": ["language"],
+      "exampleDe": "Deutsch ist eine Sprache.",
+      "exampleEn": "German is a language."
+    },
+    {
+      "id": "a1-0039",
+      "de": "Land",
+      "en": "country",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Länder",
+      "tags": ["geography"],
+      "exampleDe": "Deutschland ist ein Land.",
+      "exampleEn": "Germany is a country."
+    },
+    {
+      "id": "a1-0040",
+      "de": "Stadt",
+      "en": "city / town",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Städte",
+      "tags": ["geography"],
+      "exampleDe": "Berlin ist eine Stadt.",
+      "exampleEn": "Berlin is a city."
+    },
+    {
+      "id": "a1-0041",
+      "de": "Name",
+      "en": "name",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Namen",
+      "tags": ["introductions"],
+      "exampleDe": "Mein Name ist Lukas.",
+      "exampleEn": "My name is Lukas."
+    },
+    {
+      "id": "a1-0042",
+      "de": "Herr",
+      "en": "Mr. / gentleman",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Herren",
+      "tags": ["people", "formal"],
+      "exampleDe": "Guten Tag, Herr Weber!",
+      "exampleEn": "Hello, Mr. Weber!"
+    },
+    {
+      "id": "a1-0043",
+      "de": "Frau",
+      "en": "Mrs. / Ms. / woman",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Frauen",
+      "tags": ["people", "formal"],
+      "exampleDe": "Guten Morgen, Frau Klein!",
+      "exampleEn": "Good morning, Ms. Klein!"
+    },
+    {
+      "id": "a1-0044",
+      "de": "Mann",
+      "en": "man / husband",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Männer",
+      "tags": ["people"],
+      "exampleDe": "Der Mann kommt aus Wien.",
+      "exampleEn": "The man comes from Vienna."
+    },
+    {
+      "id": "a1-0045",
+      "de": "Kind",
+      "en": "child",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Kinder",
+      "tags": ["people", "family"],
+      "exampleDe": "Das Kind lernt Deutsch.",
+      "exampleEn": "The child is learning German."
+    },
+    {
+      "id": "a1-0046",
+      "de": "Freund",
+      "en": "friend (male)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Freunde",
+      "tags": ["people"],
+      "exampleDe": "Max ist mein Freund.",
+      "exampleEn": "Max is my friend."
+    },
+    {
+      "id": "a1-0047",
+      "de": "Freundin",
+      "en": "friend (female)",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Freundinnen",
+      "tags": ["people"],
+      "exampleDe": "Anna ist meine Freundin.",
+      "exampleEn": "Anna is my friend."
+    },
+    {
+      "id": "a1-0048",
+      "de": "Familie",
+      "en": "family",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Familien",
+      "tags": ["family"],
+      "exampleDe": "Meine Familie wohnt in Köln.",
+      "exampleEn": "My family lives in Cologne."
+    },
+    {
+      "id": "a1-0049",
+      "de": "Haus",
+      "en": "house",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Häuser",
+      "tags": ["home"],
+      "exampleDe": "Das Haus ist in Berlin.",
+      "exampleEn": "The house is in Berlin."
+    },
+    {
+      "id": "a1-0050",
+      "de": "Frage",
+      "en": "question",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Fragen",
+      "tags": ["study"],
+      "exampleDe": "Ich habe eine Frage, bitte.",
+      "exampleEn": "I have a question, please."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u01-l1",
+      "title": "Greetings & Times of Day",
+      "wordIds": [
+        "a1-0001", "a1-0002", "a1-0003", "a1-0004", "a1-0005",
+        "a1-0006", "a1-0007", "a1-0008", "a1-0009", "a1-0010"
+      ],
+      "grammarNote": "German greets by time of day: Guten Morgen (morning), Guten Tag (daytime), Guten Abend (evening). Use Tschüss with friends and Auf Wiedersehen in formal situations. All German nouns—like der Morgen, der Tag, die Nacht—are always capitalized.",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Hallo, guten Morgen!", "en": "Hello, good morning!" },
+        { "speaker": "Lukas", "de": "Guten Morgen, Anna! Tschüss, bis morgen!", "en": "Good morning, Anna! Bye, see you tomorrow!" }
+      ]
+    },
+    {
+      "id": "a1-u01-l2",
+      "title": "Politeness & Everyday Basics",
+      "wordIds": [
+        "a1-0011", "a1-0012", "a1-0013", "a1-0014", "a1-0015",
+        "a1-0016", "a1-0017", "a1-0018", "a1-0019", "a1-0020"
+      ],
+      "grammarNote": "bitte means both 'please' and 'you're welcome'. Place nicht after the verb to negate a sentence: Ich komme nicht aus Berlin. Note that Entschuldigung is a feminine noun (die Entschuldigung), so it starts with a capital E.",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Entschuldigung, sprechen Sie bitte langsam?", "en": "Excuse me, could you please speak slowly?" },
+        { "speaker": "Herr Weber", "de": "Ja, natürlich. Bitte!", "en": "Yes, of course. Here you go!" }
+      ]
+    },
+    {
+      "id": "a1-u01-l3",
+      "title": "Pronouns & Introducing Yourself",
+      "wordIds": [
+        "a1-0021", "a1-0022", "a1-0023", "a1-0024", "a1-0025",
+        "a1-0026", "a1-0027", "a1-0028", "a1-0029", "a1-0030"
+      ],
+      "grammarNote": "Use du with friends/family and capitalized Sie for formal 'you' (strangers, teachers, work). The verb sein (to be) is irregular: ich bin, du bist, er/sie ist, wir sind, Sie sind. Regular verbs like wohnen end in -e for ich (ich wohne) and -en for wir/Sie (wir wohnen).",
+      "dialogue": [
+        { "speaker": "Lukas", "de": "Hallo, ich heiße Lukas. Woher kommst du?", "en": "Hello, my name is Lukas. Where do you come from?" },
+        { "speaker": "Sofia", "de": "Ich bin Sofia. Ich komme aus Österreich.", "en": "I am Sofia. I come from Austria." }
+      ]
+    },
+    {
+      "id": "a1-u01-l4",
+      "title": "Questions, Origins & Languages",
+      "wordIds": [
+        "a1-0031", "a1-0032", "a1-0033", "a1-0034", "a1-0035",
+        "a1-0036", "a1-0037", "a1-0038", "a1-0039", "a1-0040"
+      ],
+      "grammarNote": "Question words start with W (W-Fragen): wer (who), wie (how), wo (where), woher (where from). The conjugated verb always sits in position 2: Wo wohnen Sie? To ask a yes/no question, put the verb first: Sprechen Sie Deutsch?",
+      "dialogue": [
+        { "speaker": "Frau Klein", "de": "Woher kommen Sie, und wo wohnen Sie?", "en": "Where do you come from, and where do you live?" },
+        { "speaker": "Max", "de": "Ich komme aus Österreich, aber Berlin ist meine Stadt.", "en": "I come from Austria, but Berlin is my city." }
+      ]
+    },
+    {
+      "id": "a1-u01-l5",
+      "title": "People & Family",
+      "wordIds": [
+        "a1-0041", "a1-0042", "a1-0043", "a1-0044", "a1-0045",
+        "a1-0046", "a1-0047", "a1-0048", "a1-0049", "a1-0050"
+      ],
+      "grammarNote": "Every German noun has one of three grammatical genders: masculine (der Mann, der Freund), feminine (die Frau, die Freundin), or neuter (das Kind, das Haus). Always learn the article together with the noun—for example, der Name, die Stadt, das Land.",
+      "dialogue": [
+        { "speaker": "Max", "de": "Hallo! Mein Name ist Max. Das ist meine Freundin Anna.", "en": "Hello! My name is Max. This is my friend Anna." },
+        { "speaker": "Anna", "de": "Guten Tag! Meine Familie wohnt in Köln.", "en": "Hello! My family lives in Cologne." }
+      ]
+    }
+  ]
+}

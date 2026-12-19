@@ -1,0 +1,624 @@
+{
+  "unit": "a1-u04",
+  "title": "Home, Rooms & Furniture",
+  "grammarFocus": "Definite vs. indefinite articles, plural forms, negation with kein/keine",
+  "words": [
+    {
+      "id": "a1-0151",
+      "de": "Wohnung",
+      "en": "apartment / flat",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Wohnungen",
+      "tags": ["home"],
+      "exampleDe": "Unsere Wohnung ist sehr hell.",
+      "exampleEn": "Our apartment is very bright."
+    },
+    {
+      "id": "a1-0152",
+      "de": "Küche",
+      "en": "kitchen",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Küchen",
+      "tags": ["home", "rooms"],
+      "exampleDe": "Wir kochen in der Küche.",
+      "exampleEn": "We cook in the kitchen."
+    },
+    {
+      "id": "a1-0153",
+      "de": "Bad",
+      "en": "bathroom",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Bäder",
+      "tags": ["home", "rooms"],
+      "exampleDe": "Das Bad ist neben dem Zimmer.",
+      "exampleEn": "The bathroom is next to the room."
+    },
+    {
+      "id": "a1-0154",
+      "de": "Schlafzimmer",
+      "en": "bedroom",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Schlafzimmer",
+      "tags": ["home", "rooms"],
+      "exampleDe": "Im Schlafzimmer steht ein Bett.",
+      "exampleEn": "There is a bed in the bedroom."
+    },
+    {
+      "id": "a1-0155",
+      "de": "Wohnzimmer",
+      "en": "living room",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Wohnzimmer",
+      "tags": ["home", "rooms"],
+      "exampleDe": "Wir sitzen im Wohnzimmer.",
+      "exampleEn": "We are sitting in the living room."
+    },
+    {
+      "id": "a1-0156",
+      "de": "Balkon",
+      "en": "balcony",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Balkone",
+      "tags": ["home"],
+      "exampleDe": "Der Balkon hat viel Sonne.",
+      "exampleEn": "The balcony has a lot of sun."
+    },
+    {
+      "id": "a1-0157",
+      "de": "Garten",
+      "en": "garden",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Gärten",
+      "tags": ["home", "nature"],
+      "exampleDe": "Die Kinder spielen im Garten.",
+      "exampleEn": "The children are playing in the garden."
+    },
+    {
+      "id": "a1-0158",
+      "de": "Tür",
+      "en": "door",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Türen",
+      "tags": ["home"],
+      "exampleDe": "Mach bitte die Tür zu.",
+      "exampleEn": "Please close the door."
+    },
+    {
+      "id": "a1-0159",
+      "de": "Fenster",
+      "en": "window",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Fenster",
+      "tags": ["home"],
+      "exampleDe": "Ich öffne das Fenster.",
+      "exampleEn": "I open the window."
+    },
+    {
+      "id": "a1-0160",
+      "de": "Treppe",
+      "en": "stairs",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Treppen",
+      "tags": ["home"],
+      "exampleDe": "Die Treppe ist links.",
+      "exampleEn": "The stairs are on the left."
+    },
+    {
+      "id": "a1-0161",
+      "de": "Bett",
+      "en": "bed",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Betten",
+      "tags": ["furniture"],
+      "exampleDe": "Das Bett ist sehr bequem.",
+      "exampleEn": "The bed is very comfortable."
+    },
+    {
+      "id": "a1-0162",
+      "de": "Stuhl",
+      "en": "chair",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Stühle",
+      "tags": ["furniture"],
+      "exampleDe": "Hier ist noch ein Stuhl frei.",
+      "exampleEn": "There is still a chair free here."
+    },
+    {
+      "id": "a1-0163",
+      "de": "Sofa",
+      "en": "sofa / couch",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Sofas",
+      "tags": ["furniture"],
+      "exampleDe": "Das Sofa ist groß und weich.",
+      "exampleEn": "The sofa is big and soft."
+    },
+    {
+      "id": "a1-0164",
+      "de": "Schrank",
+      "en": "wardrobe / cupboard",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Schränke",
+      "tags": ["furniture"],
+      "exampleDe": "Meine Jacke hängt im Schrank.",
+      "exampleEn": "My jacket is hanging in the wardrobe."
+    },
+    {
+      "id": "a1-0165",
+      "de": "Lampe",
+      "en": "lamp",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Lampen",
+      "tags": ["furniture"],
+      "exampleDe": "Die Lampe steht auf dem Tisch.",
+      "exampleEn": "The lamp is standing on the table."
+    },
+    {
+      "id": "a1-0166",
+      "de": "Kühlschrank",
+      "en": "refrigerator",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Kühlschränke",
+      "tags": ["home", "kitchen"],
+      "exampleDe": "Die Milch ist im Kühlschrank.",
+      "exampleEn": "The milk is in the refrigerator."
+    },
+    {
+      "id": "a1-0167",
+      "de": "Herd",
+      "en": "stove",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Herde",
+      "tags": ["home", "kitchen"],
+      "exampleDe": "Der Topf steht auf dem Herd.",
+      "exampleEn": "The pot is on the stove."
+    },
+    {
+      "id": "a1-0168",
+      "de": "Teller",
+      "en": "plate",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Teller",
+      "tags": ["kitchen"],
+      "exampleDe": "Wir brauchen vier Teller.",
+      "exampleEn": "We need four plates."
+    },
+    {
+      "id": "a1-0169",
+      "de": "Messer",
+      "en": "knife",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Messer",
+      "tags": ["kitchen"],
+      "exampleDe": "Das Messer ist sehr scharf.",
+      "exampleEn": "The knife is very sharp."
+    },
+    {
+      "id": "a1-0170",
+      "de": "Löffel",
+      "en": "spoon",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Löffel",
+      "tags": ["kitchen"],
+      "exampleDe": "Ich esse Suppe mit dem Löffel.",
+      "exampleEn": "I eat soup with the spoon."
+    },
+    {
+      "id": "a1-0171",
+      "de": "kochen",
+      "en": "to cook",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "home"],
+      "exampleDe": "Heute koche ich für uns.",
+      "exampleEn": "Today I am cooking for us."
+    },
+    {
+      "id": "a1-0172",
+      "de": "putzen",
+      "en": "to clean",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "home"],
+      "exampleDe": "Am Samstag putzen wir die Wohnung.",
+      "exampleEn": "On Saturday we clean the apartment."
+    },
+    {
+      "id": "a1-0173",
+      "de": "öffnen",
+      "en": "to open",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "core"],
+      "exampleDe": "Bitte öffnen Sie das Fenster.",
+      "exampleEn": "Please open the window."
+    },
+    {
+      "id": "a1-0174",
+      "de": "schließen",
+      "en": "to close",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "core"],
+      "exampleDe": "Er schließt die Tür leise.",
+      "exampleEn": "He closes the door quietly."
+    },
+    {
+      "id": "a1-0175",
+      "de": "stehen",
+      "en": "to stand",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "position"],
+      "exampleDe": "Der Tisch steht im Wohnzimmer.",
+      "exampleEn": "The table stands in the living room."
+    },
+    {
+      "id": "a1-0176",
+      "de": "liegen",
+      "en": "to lie (be located)",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "position"],
+      "exampleDe": "Das Buch liegt auf dem Sofa.",
+      "exampleEn": "The book is lying on the sofa."
+    },
+    {
+      "id": "a1-0177",
+      "de": "sitzen",
+      "en": "to sit",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "position"],
+      "exampleDe": "Wir sitzen am Tisch.",
+      "exampleEn": "We are sitting at the table."
+    },
+    {
+      "id": "a1-0178",
+      "de": "mieten",
+      "en": "to rent",
+      "pos": "verb",
+      "article": null,
+      "plural": null,
+      "tags": ["verb", "home"],
+      "exampleDe": "Sie mieten eine Wohnung in Köln.",
+      "exampleEn": "They are renting an apartment in Cologne."
+    },
+    {
+      "id": "a1-0179",
+      "de": "hell",
+      "en": "bright / light",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "home"],
+      "exampleDe": "Das Zimmer ist schön hell.",
+      "exampleEn": "The room is nice and bright."
+    },
+    {
+      "id": "a1-0180",
+      "de": "dunkel",
+      "en": "dark",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Im Flur ist es dunkel.",
+      "exampleEn": "It is dark in the hallway."
+    },
+    {
+      "id": "a1-0181",
+      "de": "ruhig",
+      "en": "quiet / calm",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "home"],
+      "exampleDe": "Die Straße ist nachts ruhig.",
+      "exampleEn": "The street is quiet at night."
+    },
+    {
+      "id": "a1-0182",
+      "de": "laut",
+      "en": "loud",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective"],
+      "exampleDe": "Die Musik ist zu laut.",
+      "exampleEn": "The music is too loud."
+    },
+    {
+      "id": "a1-0183",
+      "de": "sauber",
+      "en": "clean",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "home"],
+      "exampleDe": "Die Küche ist jetzt sauber.",
+      "exampleEn": "The kitchen is clean now."
+    },
+    {
+      "id": "a1-0184",
+      "de": "gemütlich",
+      "en": "cozy / comfortable",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "home"],
+      "exampleDe": "Unser Wohnzimmer ist gemütlich.",
+      "exampleEn": "Our living room is cozy."
+    },
+    {
+      "id": "a1-0185",
+      "de": "teuer",
+      "en": "expensive",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "shopping"],
+      "exampleDe": "Die Miete ist leider teuer.",
+      "exampleEn": "The rent is unfortunately expensive."
+    },
+    {
+      "id": "a1-0186",
+      "de": "billig",
+      "en": "cheap / inexpensive",
+      "pos": "adj",
+      "article": null,
+      "plural": null,
+      "tags": ["adjective", "shopping"],
+      "exampleDe": "Der Stuhl war sehr billig.",
+      "exampleEn": "The chair was very cheap."
+    },
+    {
+      "id": "a1-0187",
+      "de": "kein",
+      "en": "no / not a",
+      "pos": "pron",
+      "article": null,
+      "plural": null,
+      "tags": ["grammar", "negation"],
+      "exampleDe": "Wir haben keinen Balkon.",
+      "exampleEn": "We do not have a balcony."
+    },
+    {
+      "id": "a1-0188",
+      "de": "Miete",
+      "en": "rent",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Mieten",
+      "tags": ["home"],
+      "exampleDe": "Wie hoch ist die Miete?",
+      "exampleEn": "How high is the rent?"
+    },
+    {
+      "id": "a1-0189",
+      "de": "Nachbar",
+      "en": "neighbor (male)",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Nachbarn",
+      "tags": ["people", "home"],
+      "exampleDe": "Mein Nachbar ist sehr freundlich.",
+      "exampleEn": "My neighbor is very friendly."
+    },
+    {
+      "id": "a1-0190",
+      "de": "Bild",
+      "en": "picture / painting",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Bilder",
+      "tags": ["home"],
+      "exampleDe": "Ein Bild hängt an der Wand.",
+      "exampleEn": "A picture is hanging on the wall."
+    },
+    {
+      "id": "a1-0191",
+      "de": "Wand",
+      "en": "wall",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Wände",
+      "tags": ["home"],
+      "exampleDe": "Die Wand ist weiß.",
+      "exampleEn": "The wall is white."
+    },
+    {
+      "id": "a1-0192",
+      "de": "Boden",
+      "en": "floor / ground",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Böden",
+      "tags": ["home"],
+      "exampleDe": "Der Boden ist aus Holz.",
+      "exampleEn": "The floor is made of wood."
+    },
+    {
+      "id": "a1-0193",
+      "de": "Spiegel",
+      "en": "mirror",
+      "pos": "noun",
+      "article": "der",
+      "plural": "Spiegel",
+      "tags": ["home"],
+      "exampleDe": "Der Spiegel hängt im Bad.",
+      "exampleEn": "The mirror hangs in the bathroom."
+    },
+    {
+      "id": "a1-0194",
+      "de": "Handtuch",
+      "en": "towel",
+      "pos": "noun",
+      "article": "das",
+      "plural": "Handtücher",
+      "tags": ["home"],
+      "exampleDe": "Hier ist ein frisches Handtuch.",
+      "exampleEn": "Here is a fresh towel."
+    },
+    {
+      "id": "a1-0195",
+      "de": "Seife",
+      "en": "soap",
+      "pos": "noun",
+      "article": "die",
+      "plural": "Seifen",
+      "tags": ["home"],
+      "exampleDe": "Wo ist die Seife?",
+      "exampleEn": "Where is the soap?"
+    },
+    {
+      "id": "a1-0196",
+      "de": "auf",
+      "en": "on / onto",
+      "pos": "prep",
+      "article": null,
+      "plural": null,
+      "tags": ["preposition"],
+      "exampleDe": "Die Tasse steht auf dem Tisch.",
+      "exampleEn": "The cup is on the table."
+    },
+    {
+      "id": "a1-0197",
+      "de": "unter",
+      "en": "under",
+      "pos": "prep",
+      "article": null,
+      "plural": null,
+      "tags": ["preposition"],
+      "exampleDe": "Die Tasche liegt unter dem Stuhl.",
+      "exampleEn": "The bag is under the chair."
+    },
+    {
+      "id": "a1-0198",
+      "de": "neben",
+      "en": "next to",
+      "pos": "prep",
+      "article": null,
+      "plural": null,
+      "tags": ["preposition"],
+      "exampleDe": "Die Lampe steht neben dem Bett.",
+      "exampleEn": "The lamp is next to the bed."
+    },
+    {
+      "id": "a1-0199",
+      "de": "über",
+      "en": "above / over / about",
+      "pos": "prep",
+      "article": null,
+      "plural": null,
+      "tags": ["preposition"],
+      "exampleDe": "Die Lampe hängt über dem Tisch.",
+      "exampleEn": "The lamp hangs above the table."
+    },
+    {
+      "id": "a1-0200",
+      "de": "zwischen",
+      "en": "between",
+      "pos": "prep",
+      "article": null,
+      "plural": null,
+      "tags": ["preposition"],
+      "exampleDe": "Der Stuhl steht zwischen Sofa und Wand.",
+      "exampleEn": "The chair is between the sofa and the wall."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-u04-l1",
+      "title": "Rooms & Parts of a Home",
+      "wordIds": [
+        "a1-0151", "a1-0152", "a1-0153", "a1-0154", "a1-0155",
+        "a1-0156", "a1-0157", "a1-0158", "a1-0159", "a1-0160"
+      ],
+      "grammarNote": "Remember: -ung words like die Wohnung are always feminine (die). Notice im is short for in dem: im Schlafzimmer (in the bedroom), im Garten (in the garden).",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Wie ist deine neue Wohnung?", "en": "How is your new apartment?" },
+        { "speaker": "Lukas", "de": "Die Küche ist klein, aber der Balkon ist groß!", "en": "The kitchen is small, but the balcony is big!" }
+      ]
+    },
+    {
+      "id": "a1-u04-l2",
+      "title": "Furniture & Kitchen Items",
+      "wordIds": [
+        "a1-0161", "a1-0162", "a1-0163", "a1-0164", "a1-0165",
+        "a1-0166", "a1-0167", "a1-0168", "a1-0169", "a1-0170"
+      ],
+      "grammarNote": "Compound nouns take the gender of the LAST word: der Schrank → der Kühlschrank (refrigerator). Many furniture items are masculine (der Stuhl, der Schrank, der Herd) or neuter (das Bett, das Sofa).",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Wo sind die Teller und die Löffel?", "en": "Where are the plates and the spoons?" },
+        { "speaker": "Max", "de": "Im Schrank neben dem Kühlschrank.", "en": "In the cupboard next to the refrigerator." }
+      ]
+    },
+    {
+      "id": "a1-u04-l3",
+      "title": "Home Actions & Positions",
+      "wordIds": [
+        "a1-0171", "a1-0172", "a1-0173", "a1-0174", "a1-0175",
+        "a1-0176", "a1-0177", "a1-0178", "a1-0179", "a1-0180"
+      ],
+      "grammarNote": "German distinguishes upright stehen (stand: Die Lampe steht) from flat liegen (lie: Das Buch liegt). Contrast adjectives help memory: hell (bright) vs. dunkel (dark).",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Kannst du bitte das Fenster öffnen?", "en": "Can you please open the window?" },
+        { "speaker": "Lukas", "de": "Gern! Danach koche ich in der Küche.", "en": "Gladly! Afterward I will cook in the kitchen." }
+      ]
+    },
+    {
+      "id": "a1-u04-l4",
+      "title": "Describing Places & kein",
+      "wordIds": [
+        "a1-0181", "a1-0182", "a1-0183", "a1-0184", "a1-0185",
+        "a1-0186", "a1-0187", "a1-0188", "a1-0189", "a1-0190"
+      ],
+      "grammarNote": "Use kein/keine to negate nouns (instead of nicht): Ich habe kein Auto (neuter), keine Wohnung (feminine), keinen Balkon (masculine accusative).",
+      "dialogue": [
+        { "speaker": "Sofia", "de": "Die Wohnung ist ruhig und gemütlich, aber leider teuer.", "en": "The apartment is quiet and cozy, but unfortunately expensive." },
+        { "speaker": "Max", "de": "Habt ihr keinen Garten?", "en": "Don't you have a garden?" }
+      ]
+    },
+    {
+      "id": "a1-u04-l5",
+      "title": "Household Details & Location Prepositions",
+      "wordIds": [
+        "a1-0191", "a1-0192", "a1-0193", "a1-0194", "a1-0195",
+        "a1-0196", "a1-0197", "a1-0198", "a1-0199", "a1-0200"
+      ],
+      "grammarNote": "Location prepositions (auf, unter, neben, über, zwischen) answer 'Where?' using Dative: auf dem Tisch (der→dem), an der Wand (die→der). Notice compound das Handtuch (hand + cloth = towel).",
+      "dialogue": [
+        { "speaker": "Anna", "de": "Wo ist mein Handtuch?", "en": "Where is my towel?" },
+        { "speaker": "Lukas", "de": "Es liegt auf dem Bett, neben der Lampe.", "en": "It is lying on the bed, next to the lamp." }
+      ]
+    }
+  ]
+}
